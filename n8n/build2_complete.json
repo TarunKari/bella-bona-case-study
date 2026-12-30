@@ -1,0 +1,2023 @@
+{
+ "id": "bbBuild200000001",
+ "name": "Build 2 - Outreach, approval, voice call, CRM",
+ "nodes": [
+  {
+   "id": "step-note-1",
+   "name": "Step note 1",
+   "type": "n8n-nodes-base.stickyNote",
+   "typeVersion": 1,
+   "position": [
+    -60,
+    -160
+   ],
+   "parameters": {
+    "content": "## 1. Start\nPick the city. **Write new messages** runs steps 2 to 6. **Use the saved messages** jumps straight to your approval in step 7.",
+    "width": 480,
+    "height": 400,
+    "color": 7
+   }
+  },
+  {
+   "id": "step-note-2",
+   "name": "Step note 2",
+   "type": "n8n-nodes-base.stickyNote",
+   "typeVersion": 1,
+   "position": [
+    440,
+    -160
+   ],
+   "parameters": {
+    "content": "## 2. Top 10 from Build 1\nReads the companies from Google Sheets, keeps the best 10, and Python collects the checked facts about each one. Contact names are not sent to Lemlist or Gemini.",
+    "width": 680,
+    "height": 400,
+    "color": 4
+   }
+  },
+  {
+   "id": "step-note-3",
+   "name": "Step note 3",
+   "type": "n8n-nodes-base.stickyNote",
+   "typeVersion": 1,
+   "position": [
+    1140,
+    -160
+   ],
+   "parameters": {
+    "content": "## 3. Lemlist + Gemini write\nEach company gets 5 steps: 3 emails and 2 LinkedIn messages. Lemlist only sees fake addresses, and its campaign is paused without a sender, so nothing can go out.",
+    "width": 1100,
+    "height": 400,
+    "color": 5
+   }
+  },
+  {
+   "id": "step-note-4",
+   "name": "Step note 4",
+   "type": "n8n-nodes-base.stickyNote",
+   "typeVersion": 1,
+   "position": [
+    2260,
+    -160
+   ],
+   "parameters": {
+    "content": "## 4. Claude checks\nClaude compares every sentence with the facts, corrects mistakes and polishes the German. Python looks for forbidden claims before and after.",
+    "width": 680,
+    "height": 400,
+    "color": 6
+   }
+  },
+  {
+   "id": "step-note-5",
+   "name": "Step note 5",
+   "type": "n8n-nodes-base.stickyNote",
+   "typeVersion": 1,
+   "position": [
+    2960,
+    -160
+   ],
+   "parameters": {
+    "content": "## 5. Save the drafts\nAll messages go to the tab **Outreach** with the status `draft`. Messages you already decided on are never overwritten.",
+    "width": 680,
+    "height": 400,
+    "color": 3
+   }
+  },
+  {
+   "id": "step-note-6",
+   "name": "Step note 6",
+   "type": "n8n-nodes-base.stickyNote",
+   "typeVersion": 1,
+   "position": [
+    3660,
+    -160
+   ],
+   "parameters": {
+    "content": "## 6. Copy to Lemlist\nPuts the checked text into the paused sequence.",
+    "width": 480,
+    "height": 400,
+    "color": 5
+   }
+  },
+  {
+   "id": "start-build-2",
+   "name": "Start Build 2",
+   "type": "n8n-nodes-base.formTrigger",
+   "typeVersion": 2.2,
+   "position": [
+    0,
+    40
+   ],
+   "parameters": {
+    "formTitle": "Bella&Bona: start Build 2",
+    "formDescription": "Messages, your approval, voice call and CRM in one run. Nothing is ever sent to a company.",
+    "formFields": {
+     "values": [
+      {
+       "fieldLabel": "City",
+       "fieldType": "dropdown",
+       "fieldOptions": {
+        "values": [
+         {
+          "option": "Nürnberg"
+         },
+         {
+          "option": "Leipzig"
+         },
+         {
+          "option": "Other city"
+         }
+        ]
+       },
+       "requiredField": true
+      },
+      {
+       "fieldLabel": "Messages",
+       "fieldType": "dropdown",
+       "fieldOptions": {
+        "values": [
+         {
+          "option": "Write new messages"
+         },
+         {
+          "option": "Use the saved messages"
+         }
+        ]
+       },
+       "requiredField": true
+      },
+      {
+       "fieldLabel": "Other city",
+       "placeholder": "only if you chose Other city; run Build 1 for it first"
+      },
+      {
+       "fieldLabel": "Extra wish",
+       "placeholder": "optional, e.g. write for office managers"
+      }
+     ]
+    },
+    "options": {}
+   },
+   "webhookId": "bb-outreach"
+  },
+  {
+   "id": "write-new-messages",
+   "name": "Write new messages?",
+   "type": "n8n-nodes-base.if",
+   "typeVersion": 2.2,
+   "position": [
+    220,
+    40
+   ],
+   "parameters": {
+    "conditions": {
+     "options": {
+      "caseSensitive": true,
+      "leftValue": "",
+      "typeValidation": "strict",
+      "version": 2
+     },
+     "conditions": [
+      {
+       "id": "1",
+       "leftValue": "={{ $json.Messages }}",
+       "rightValue": "Write new messages",
+       "operator": {
+        "type": "string",
+        "operation": "equals"
+       }
+      }
+     ],
+     "combinator": "and"
+    },
+    "options": {}
+   }
+  },
+  {
+   "id": "read-leads",
+   "name": "Read leads",
+   "type": "n8n-nodes-base.googleSheets",
+   "typeVersion": 4.5,
+   "position": [
+    500,
+    40
+   ],
+   "parameters": {
+    "operation": "read",
+    "documentId": {
+     "__rl": true,
+     "mode": "id",
+     "value": "1RHSIYCmK0Vsz-V86mjilx9Box4-56Vho5o7YCXP9iyQ"
+    },
+    "sheetName": {
+     "__rl": true,
+     "mode": "name",
+     "value": "Leads"
+    },
+    "options": {}
+   },
+   "credentials": {
+    "googleSheetsOAuth2Api": {
+     "id": "hohkEhKiMxEQJCSi",
+     "name": "Google Sheets account"
+    }
+   }
+  },
+  {
+   "id": "top-10",
+   "name": "Top 10",
+   "type": "n8n-nodes-base.code",
+   "typeVersion": 2,
+   "position": [
+    720,
+    40
+   ],
+   "parameters": {
+    "jsCode": "// Best 10 companies of the chosen city, straight from the Leads tab\nconst form = { ...$('Start Build 2').first().json };\nif (form.City === 'Other city') form.City = form['Other city'];\nconst names = { nuremberg: 'nürnberg', munich: 'münchen', cologne: 'köln' };\n// Nürnberg, nurnberg and Nuernberg are the same city\nconst plain = s => String(s || '').trim().toLowerCase().normalize('NFD').replace(/[\\u0300-\\u036f]/g, '').replace(/([aou])e/g, '$1');\nconst city = plain(names[plain(form.City)] || form.City);\nconst score = l => Number(String(l.score).replace(',', '.')) || 0;\nconst leads = $input.all().map(i => i.json)\n  .filter(l => l.lead_id && plain(l.city) === city && ['yes', 'likely'].includes(l.fit))\n  .sort((a, b) => (b.fit === 'yes') - (a.fit === 'yes') || score(b) - score(a)).slice(0, 10);   // confirmed size first, as in Build 1\nif (!leads.length) throw new Error('No companies for this city in the Leads tab. Run Build 1 for it first.');\nreturn [{ json: { leads, extra: form['Extra wish'] || '' } }];"
+   }
+  },
+  {
+   "id": "python-collect-the-facts",
+   "name": "Python: collect the facts",
+   "type": "n8n-nodes-base.httpRequest",
+   "typeVersion": 4.2,
+   "position": [
+    940,
+    40
+   ],
+   "parameters": {
+    "method": "POST",
+    "url": "http://127.0.0.1:8765/outreach/prepare",
+    "sendBody": true,
+    "specifyBody": "json",
+    "jsonBody": "={{ JSON.stringify($json) }}",
+    "options": {
+     "timeout": 120000
+    }
+   }
+  },
+  {
+   "id": "one-company-each",
+   "name": "One company each",
+   "type": "n8n-nodes-base.splitOut",
+   "typeVersion": 1,
+   "position": [
+    1200,
+    40
+   ],
+   "parameters": {
+    "fieldToSplitOut": "leads",
+    "options": {}
+   }
+  },
+  {
+   "id": "lemlist-clear-old-draft",
+   "name": "Lemlist: clear old draft",
+   "type": "n8n-nodes-base.httpRequest",
+   "typeVersion": 4.2,
+   "position": [
+    1410,
+    40
+   ],
+   "parameters": {
+    "method": "DELETE",
+    "url": "=https://api.lemlist.com/api/campaigns/cam_Nt37Yk5PqitQAEzrj/leads/{{ $json.lemlist_email }}?action=remove",
+    "authentication": "genericCredentialType",
+    "genericAuthType": "httpBasicAuth",
+    "options": {
+     "batching": {
+      "batch": {
+       "batchSize": 2,
+       "batchInterval": 600
+      }
+     },
+     "timeout": 30000
+    }
+   },
+   "credentials": {
+    "httpBasicAuth": {
+     "id": "bbLemlistKey0001",
+     "name": "Lemlist API key"
+    }
+   },
+   "onError": "continueRegularOutput"
+  },
+  {
+   "id": "lemlist-add-company",
+   "name": "Lemlist: add company",
+   "type": "n8n-nodes-base.httpRequest",
+   "typeVersion": 4.2,
+   "position": [
+    1620,
+    40
+   ],
+   "parameters": {
+    "method": "POST",
+    "url": "https://api.lemlist.com/api/campaigns/cam_Nt37Yk5PqitQAEzrj/leads/",
+    "authentication": "genericCredentialType",
+    "genericAuthType": "httpBasicAuth",
+    "sendBody": true,
+    "specifyBody": "json",
+    "jsonBody": "={{ JSON.stringify((l => ({ email: l.lemlist_email, firstName: 'Test', lastName: 'Lead', companyName: l.company, brief: l.brief }))($('One company each').itemMatching($itemIndex).json)) }}",
+    "options": {
+     "batching": {
+      "batch": {
+       "batchSize": 2,
+       "batchInterval": 600
+      }
+     },
+     "timeout": 30000
+    }
+   },
+   "credentials": {
+    "httpBasicAuth": {
+     "id": "bbLemlistKey0001",
+     "name": "Lemlist API key"
+    }
+   }
+  },
+  {
+   "id": "gemini-writes",
+   "name": "Gemini writes",
+   "type": "n8n-nodes-base.wait",
+   "typeVersion": 1.1,
+   "position": [
+    1830,
+    40
+   ],
+   "parameters": {
+    "amount": 45
+   },
+   "webhookId": "bb-outreach-wait"
+  },
+  {
+   "id": "lemlist-get-messages",
+   "name": "Lemlist: get messages",
+   "type": "n8n-nodes-base.httpRequest",
+   "typeVersion": 4.2,
+   "position": [
+    2040,
+    40
+   ],
+   "parameters": {
+    "url": "=https://api.lemlist.com/api/leads/{{ $('One company each').itemMatching($itemIndex).json.lemlist_email }}?version=v2",
+    "authentication": "genericCredentialType",
+    "genericAuthType": "httpBasicAuth",
+    "options": {
+     "batching": {
+      "batch": {
+       "batchSize": 2,
+       "batchInterval": 600
+      }
+     },
+     "timeout": 30000
+    }
+   },
+   "credentials": {
+    "httpBasicAuth": {
+     "id": "bbLemlistKey0001",
+     "name": "Lemlist API key"
+    }
+   }
+  },
+  {
+   "id": "put-together",
+   "name": "Put together",
+   "type": "n8n-nodes-base.code",
+   "typeVersion": 2,
+   "position": [
+    2320,
+    40
+   ],
+   "parameters": {
+    "jsCode": "// Lemlist's text goes back to the company it was written for\nconst texts = Object.fromEntries($input.all().flatMap(i => Array.isArray(i.json) ? i.json : [i.json])\n  .filter(l => l.variables).map(l => [l.variables.email, l.variables.aiSequence]));\nconst top = $('Top 10').first().json.leads.map(l => l.lead_id);\nconst leads = $('One company each').all().map(i => ({ ...i.json, ai_sequence: texts[i.json.lemlist_email] || '' }));\nreturn [{ json: { top, leads } }];"
+   }
+  },
+  {
+   "id": "claude-check-and-correct",
+   "name": "Claude: check and correct",
+   "type": "n8n-nodes-base.httpRequest",
+   "typeVersion": 4.2,
+   "position": [
+    2540,
+    40
+   ],
+   "parameters": {
+    "method": "POST",
+    "url": "http://127.0.0.1:8765/outreach/check",
+    "sendBody": true,
+    "specifyBody": "json",
+    "jsonBody": "={{ JSON.stringify($json) }}",
+    "options": {
+     "timeout": 900000
+    }
+   }
+  },
+  {
+   "id": "one-row-per-message",
+   "name": "One row per message",
+   "type": "n8n-nodes-base.splitOut",
+   "typeVersion": 1,
+   "position": [
+    2760,
+    40
+   ],
+   "parameters": {
+    "fieldToSplitOut": "messages",
+    "options": {}
+   }
+  },
+  {
+   "id": "read-decisions",
+   "name": "Read decisions",
+   "type": "n8n-nodes-base.googleSheets",
+   "typeVersion": 4.5,
+   "position": [
+    3020,
+    40
+   ],
+   "parameters": {
+    "operation": "read",
+    "documentId": {
+     "__rl": true,
+     "mode": "id",
+     "value": "1RHSIYCmK0Vsz-V86mjilx9Box4-56Vho5o7YCXP9iyQ"
+    },
+    "sheetName": {
+     "__rl": true,
+     "mode": "name",
+     "value": "Outreach"
+    },
+    "options": {}
+   },
+   "credentials": {
+    "googleSheetsOAuth2Api": {
+     "id": "hohkEhKiMxEQJCSi",
+     "name": "Google Sheets account"
+    }
+   },
+   "executeOnce": true,
+   "alwaysOutputData": true
+  },
+  {
+   "id": "keep-my-decisions",
+   "name": "Keep my decisions",
+   "type": "n8n-nodes-base.code",
+   "typeVersion": 2,
+   "position": [
+    3240,
+    40
+   ],
+   "parameters": {
+    "jsCode": "// A message with any other status than draft was already decided by a human\nconst old = $input.all().map(i => i.json).filter(r => r.message_id && r.status && r.status !== 'draft');\nconst decided = new Set(old.map(r => r.message_id));\nconst open = $('One row per message').all().filter(i => !decided.has(i.json.message_id));\n// Everything already decided: rewrite one status with itself, so the run still reaches the approval\nreturn open.length ? open : old.slice(0, 1).map(r => ({ json: { message_id: r.message_id, status: r.status } }));"
+   }
+  },
+  {
+   "id": "google-sheets-save-drafts",
+   "name": "Google Sheets: save drafts",
+   "type": "n8n-nodes-base.googleSheets",
+   "typeVersion": 4.5,
+   "position": [
+    3460,
+    40
+   ],
+   "parameters": {
+    "operation": "appendOrUpdate",
+    "documentId": {
+     "__rl": true,
+     "mode": "id",
+     "value": "1RHSIYCmK0Vsz-V86mjilx9Box4-56Vho5o7YCXP9iyQ"
+    },
+    "sheetName": {
+     "__rl": true,
+     "mode": "name",
+     "value": "Outreach"
+    },
+    "columns": {
+     "mappingMode": "autoMapInputData",
+     "value": {},
+     "matchingColumns": [
+      "message_id"
+     ],
+     "schema": []
+    },
+    "options": {}
+   },
+   "credentials": {
+    "googleSheetsOAuth2Api": {
+     "id": "hohkEhKiMxEQJCSi",
+     "name": "Google Sheets account"
+    }
+   }
+  },
+  {
+   "id": "one-company-per-item",
+   "name": "One company per item",
+   "type": "n8n-nodes-base.code",
+   "typeVersion": 2,
+   "position": [
+    3720,
+    40
+   ],
+   "parameters": {
+    "jsCode": "// The five checked messages of a company become the variables used in the Lemlist sequence\nconst byLead = {};\nfor (const { json: m } of $('Keep my decisions').all()) {\n  if (!m.lead_id) continue;\n  const l = byLead[m.lead_id] ??= { email: m.lead_id.toLowerCase().replace(/[^a-z0-9]+/g, '-') + '@example.com', texts: {} };\n  l.texts['message' + m.step] = m.message;\n  if (m.subject) l.texts['subject' + m.step] = m.subject;\n}\nreturn Object.values(byLead).map(json => ({ json }));"
+   }
+  },
+  {
+   "id": "lemlist-save-checked-text",
+   "name": "Lemlist: save checked text",
+   "type": "n8n-nodes-base.httpRequest",
+   "typeVersion": 4.2,
+   "position": [
+    3940,
+    40
+   ],
+   "parameters": {
+    "method": "PATCH",
+    "url": "=https://api.lemlist.com/api/campaigns/cam_Nt37Yk5PqitQAEzrj/leads/{{ $json.email }}",
+    "authentication": "genericCredentialType",
+    "genericAuthType": "httpBasicAuth",
+    "sendBody": true,
+    "specifyBody": "json",
+    "jsonBody": "={{ JSON.stringify($json.texts) }}",
+    "options": {
+     "batching": {
+      "batch": {
+       "batchSize": 2,
+       "batchInterval": 600
+      }
+     },
+     "timeout": 30000
+    }
+   },
+   "credentials": {
+    "httpBasicAuth": {
+     "id": "bbLemlistKey0001",
+     "name": "Lemlist API key"
+    }
+   }
+  },
+  {
+   "id": "step-note-7",
+   "name": "Step note 7",
+   "type": "n8n-nodes-base.stickyNote",
+   "typeVersion": 1,
+   "position": [
+    -60,
+    240
+   ],
+   "parameters": {
+    "content": "## 7. STOP: human approval\nThe run waits here. Read the messages in the tab **Outreach**, set the good ones to `approved`, then answer the form. Without your OK, nothing moves on.",
+    "width": 480,
+    "height": 720,
+    "color": 2
+   }
+  },
+  {
+   "id": "step-note-8",
+   "name": "Step note 8",
+   "type": "n8n-nodes-base.stickyNote",
+   "typeVersion": 1,
+   "position": [
+    440,
+    240
+   ],
+   "parameters": {
+    "content": "## 8. Test sending, only to my own inbox\nTakes the next approved message per company. Emails go through **Make** to one fixed address: mine. LinkedIn messages are only marked `copy by hand`.",
+    "width": 1360,
+    "height": 440,
+    "color": 5
+   }
+  },
+  {
+   "id": "step-note-9",
+   "name": "Step note 9",
+   "type": "n8n-nodes-base.stickyNote",
+   "typeVersion": 1,
+   "position": [
+    440,
+    700
+   ],
+   "parameters": {
+    "content": "## 9a. Mocked calls for the other companies\nOnly 2 companies get a live call. The rest get made-up results, clearly marked `MOCK`. Companies with a real test result are left alone.",
+    "width": 1360,
+    "height": 260,
+    "color": 4
+   }
+  },
+  {
+   "id": "step-note-10",
+   "name": "Step note 10",
+   "type": "n8n-nodes-base.stickyNote",
+   "typeVersion": 1,
+   "position": [
+    1820,
+    240
+   ],
+   "parameters": {
+    "content": "## 9. AI voice call, played by me\nThe run waits again. Open **http://127.0.0.1:8765/call**, click **Start voice call** and play the customer. A second call can follow right after. The agent (Google Gemini Live, free) introduces Bella&Bona, answers objections and books a demo. No phone number, so no company can be called.",
+    "width": 700,
+    "height": 720,
+    "color": 7
+   }
+  },
+  {
+   "id": "step-note-11",
+   "name": "Step note 11",
+   "type": "n8n-nodes-base.stickyNote",
+   "typeVersion": 1,
+   "position": [
+    2540,
+    240
+   ],
+   "parameters": {
+    "content": "## 10. Claude writes the call notes\nSummary, objections and a check for wrong claims. Fixed rules set the status: a booking counts only if the agent really stored it.",
+    "width": 480,
+    "height": 720,
+    "color": 6
+   }
+  },
+  {
+   "id": "step-note-12",
+   "name": "Step note 12",
+   "type": "n8n-nodes-base.stickyNote",
+   "typeVersion": 1,
+   "position": [
+    3040,
+    240
+   ],
+   "parameters": {
+    "content": "## 11. Update the CRM\nSaves the call in the tab **Calls**, sets **status** and **next step** in **Leads**, and stops the company's remaining messages.",
+    "width": 620,
+    "height": 720,
+    "color": 3
+   }
+  },
+  {
+   "id": "your-approval",
+   "name": "Your approval",
+   "type": "n8n-nodes-base.wait",
+   "typeVersion": 1.1,
+   "position": [
+    140,
+    520
+   ],
+   "parameters": {
+    "resume": "form",
+    "formTitle": "Your approval",
+    "formDescription": "1. Open the tab Outreach in the Google Sheet and read the messages.\n2. Set the status of the good ones to approved.\n3. Choose below. Test emails only go to your own inbox.",
+    "formFields": {
+     "values": [
+      {
+       "fieldLabel": "Decision",
+       "fieldType": "dropdown",
+       "fieldOptions": {
+        "values": [
+         {
+          "option": "Continue with the messages I approved"
+         },
+         {
+          "option": "Send nothing"
+         }
+        ]
+       },
+       "requiredField": true
+      }
+     ]
+    },
+    "responseMode": "onReceived",
+    "options": {
+     "respondWithOptions": {
+      "values": {
+       "respondWith": "redirect",
+       "redirectUrl": "http://127.0.0.1:8765/call"
+      }
+     }
+    }
+   },
+   "webhookId": "bb-approval"
+  },
+  {
+   "id": "read-messages",
+   "name": "Read messages",
+   "type": "n8n-nodes-base.googleSheets",
+   "typeVersion": 4.5,
+   "position": [
+    500,
+    440
+   ],
+   "parameters": {
+    "operation": "read",
+    "documentId": {
+     "__rl": true,
+     "mode": "id",
+     "value": "1RHSIYCmK0Vsz-V86mjilx9Box4-56Vho5o7YCXP9iyQ"
+    },
+    "sheetName": {
+     "__rl": true,
+     "mode": "name",
+     "value": "Outreach"
+    },
+    "options": {}
+   },
+   "credentials": {
+    "googleSheetsOAuth2Api": {
+     "id": "hohkEhKiMxEQJCSi",
+     "name": "Google Sheets account"
+    }
+   }
+  },
+  {
+   "id": "next-approved-message",
+   "name": "Next approved message",
+   "type": "n8n-nodes-base.code",
+   "typeVersion": 2,
+   "position": [
+    720,
+    440
+   ],
+   "parameters": {
+    "jsCode": "if ($('Your approval').first().json.Decision === 'Send nothing') return [];\n// One message per company: the first one that is not done yet, and only if a human approved it\nconst done = ['test sent', 'copy by hand', 'rejected'];\nconst byLead = {};\nfor (const { json: m } of $input.all()) if (m.message_id) (byLead[m.lead_id] ??= []).push(m);\nconst esc = s => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/\\n/g, '<br>');\nconst out = [];\nfor (const list of Object.values(byLead)) {\n  const m = list.sort((a, b) => a.step - b.step).find(x => !done.includes(x.status));\n  if (!m || m.status !== 'approved') continue;\n  out.push({ json: { message_id: m.message_id, channel: m.channel, subject: `[TEST] ${m.subject}`, count: 1, city: m.city, leads: [{}],\n    html: `<p style='background:#fff3cd;padding:10px'><b>Test email, sent only to you.</b><br>Planned for ${esc(m.contact_name)} at ${esc(m.company)}, day ${m.day} of the sequence. Nothing was sent to the company.</p><p>${esc(m.message)}</p>` } });\n}\nreturn out.slice(0, 10);"
+   }
+  },
+  {
+   "id": "email-or-linkedin-",
+   "name": "Email or LinkedIn?",
+   "type": "n8n-nodes-base.if",
+   "typeVersion": 2.2,
+   "position": [
+    940,
+    440
+   ],
+   "parameters": {
+    "conditions": {
+     "options": {
+      "caseSensitive": true,
+      "leftValue": "",
+      "typeValidation": "strict",
+      "version": 2
+     },
+     "conditions": [
+      {
+       "id": "1",
+       "leftValue": "={{ $json.channel }}",
+       "rightValue": "email",
+       "operator": {
+        "type": "string",
+        "operation": "equals"
+       }
+      }
+     ],
+     "combinator": "and"
+    },
+    "options": {}
+   }
+  },
+  {
+   "id": "make-test-email-to-me",
+   "name": "Make: test email to me",
+   "type": "n8n-nodes-base.httpRequest",
+   "typeVersion": 4.2,
+   "position": [
+    1160,
+    360
+   ],
+   "parameters": {
+    "method": "POST",
+    "url": "YOUR_MAKE_WEBHOOK_URL",
+    "sendBody": true,
+    "specifyBody": "json",
+    "jsonBody": "={{ JSON.stringify($json) }}",
+    "options": {
+     "response": {
+      "response": {
+       "responseFormat": "text"
+      }
+     },
+     "timeout": 30000
+    }
+   }
+  },
+  {
+   "id": "mark-as-test-sent",
+   "name": "Mark as test sent",
+   "type": "n8n-nodes-base.set",
+   "typeVersion": 3.4,
+   "position": [
+    1380,
+    360
+   ],
+   "parameters": {
+    "assignments": {
+     "assignments": [
+      {
+       "id": "1",
+       "name": "message_id",
+       "type": "string",
+       "value": "={{ $('Email or LinkedIn?').item.json.message_id }}"
+      },
+      {
+       "id": "2",
+       "name": "status",
+       "type": "string",
+       "value": "test sent"
+      },
+      {
+       "id": "3",
+       "name": "sent_at",
+       "type": "string",
+       "value": "={{ $now.toFormat('yyyy-MM-dd HH:mm') }}"
+      }
+     ]
+    },
+    "options": {}
+   }
+  },
+  {
+   "id": "mark-as-copy-by-hand",
+   "name": "Mark as copy by hand",
+   "type": "n8n-nodes-base.set",
+   "typeVersion": 3.4,
+   "position": [
+    1380,
+    530
+   ],
+   "parameters": {
+    "assignments": {
+     "assignments": [
+      {
+       "id": "1",
+       "name": "message_id",
+       "type": "string",
+       "value": "={{ $('Email or LinkedIn?').item.json.message_id }}"
+      },
+      {
+       "id": "2",
+       "name": "status",
+       "type": "string",
+       "value": "copy by hand"
+      },
+      {
+       "id": "3",
+       "name": "sent_at",
+       "type": "string",
+       "value": "={{ $now.toFormat('yyyy-MM-dd HH:mm') }}"
+      }
+     ]
+    },
+    "options": {}
+   }
+  },
+  {
+   "id": "google-sheets-update-status",
+   "name": "Google Sheets: update status",
+   "type": "n8n-nodes-base.googleSheets",
+   "typeVersion": 4.5,
+   "position": [
+    1600,
+    440
+   ],
+   "parameters": {
+    "operation": "update",
+    "documentId": {
+     "__rl": true,
+     "mode": "id",
+     "value": "1RHSIYCmK0Vsz-V86mjilx9Box4-56Vho5o7YCXP9iyQ"
+    },
+    "sheetName": {
+     "__rl": true,
+     "mode": "name",
+     "value": "Outreach"
+    },
+    "columns": {
+     "mappingMode": "autoMapInputData",
+     "value": {},
+     "matchingColumns": [
+      "message_id"
+     ],
+     "schema": []
+    },
+    "options": {}
+   },
+   "credentials": {
+    "googleSheetsOAuth2Api": {
+     "id": "hohkEhKiMxEQJCSi",
+     "name": "Google Sheets account"
+    }
+   }
+  },
+  {
+   "id": "get-the-call-page-ready",
+   "name": "Get the call page ready",
+   "type": "n8n-nodes-base.httpRequest",
+   "typeVersion": 4.2,
+   "position": [
+    1880,
+    820
+   ],
+   "parameters": {
+    "method": "POST",
+    "url": "http://127.0.0.1:8765/voice/listen",
+    "sendBody": true,
+    "specifyBody": "json",
+    "jsonBody": "={{ JSON.stringify({ url: $execution.resumeUrl }) }}",
+    "options": {
+     "timeout": 15000
+    }
+   },
+   "executeOnce": true
+  },
+  {
+   "id": "read-company-status",
+   "name": "Read company status",
+   "type": "n8n-nodes-base.googleSheets",
+   "typeVersion": 4.5,
+   "position": [
+    500,
+    810
+   ],
+   "parameters": {
+    "operation": "read",
+    "documentId": {
+     "__rl": true,
+     "mode": "id",
+     "value": "1RHSIYCmK0Vsz-V86mjilx9Box4-56Vho5o7YCXP9iyQ"
+    },
+    "sheetName": {
+     "__rl": true,
+     "mode": "name",
+     "value": "Leads"
+    },
+    "options": {}
+   },
+   "credentials": {
+    "googleSheetsOAuth2Api": {
+     "id": "hohkEhKiMxEQJCSi",
+     "name": "Google Sheets account"
+    }
+   },
+   "executeOnce": true
+  },
+  {
+   "id": "mock-the-other-companies",
+   "name": "Mock the other companies",
+   "type": "n8n-nodes-base.httpRequest",
+   "typeVersion": 4.2,
+   "position": [
+    760,
+    810
+   ],
+   "parameters": {
+    "method": "POST",
+    "url": "http://127.0.0.1:8765/voice/mock",
+    "sendBody": true,
+    "specifyBody": "json",
+    "jsonBody": "={{ JSON.stringify({ city: $('Start Build 2').first().json.City === 'Other city' ? $('Start Build 2').first().json['Other city'] : $('Start Build 2').first().json.City, leads: $input.all().map(i => ({ lead_id: i.json.lead_id, status: i.json.status })) }) }}",
+    "options": {
+     "timeout": 30000
+    }
+   },
+   "executeOnce": true
+  },
+  {
+   "id": "wait-for-the-voice-call",
+   "name": "Wait for the voice call",
+   "type": "n8n-nodes-base.wait",
+   "typeVersion": 1.1,
+   "position": [
+    2100,
+    820
+   ],
+   "parameters": {
+    "resume": "webhook",
+    "httpMethod": "POST",
+    "responseMode": "onReceived",
+    "options": {}
+   },
+   "webhookId": "bb-call-wait"
+  },
+  {
+   "id": "extra-call-on-its-own",
+   "name": "Extra call on its own",
+   "type": "n8n-nodes-base.webhook",
+   "typeVersion": 2,
+   "position": [
+    2100,
+    600
+   ],
+   "parameters": {
+    "httpMethod": "POST",
+    "path": "bb-voice-call",
+    "responseMode": "onReceived",
+    "options": {}
+   },
+   "webhookId": "bb-voice-call"
+  },
+  {
+   "id": "read-this-company-s-messages",
+   "name": "Read this company's messages",
+   "type": "n8n-nodes-base.googleSheets",
+   "typeVersion": 4.5,
+   "position": [
+    2340,
+    710
+   ],
+   "parameters": {
+    "operation": "read",
+    "documentId": {
+     "__rl": true,
+     "mode": "id",
+     "value": "1RHSIYCmK0Vsz-V86mjilx9Box4-56Vho5o7YCXP9iyQ"
+    },
+    "sheetName": {
+     "__rl": true,
+     "mode": "name",
+     "value": "Outreach"
+    },
+    "options": {}
+   },
+   "credentials": {
+    "googleSheetsOAuth2Api": {
+     "id": "hohkEhKiMxEQJCSi",
+     "name": "Google Sheets account"
+    }
+   },
+   "alwaysOutputData": true
+  },
+  {
+   "id": "collect-the-call",
+   "name": "Collect the call",
+   "type": "n8n-nodes-base.code",
+   "typeVersion": 2,
+   "position": [
+    2590,
+    600
+   ],
+   "parameters": {
+    "jsCode": "// The call comes from this run, or from a call made on its own\nconst source = $('Wait for the voice call').isExecuted ? 'Wait for the voice call' : 'Extra call on its own';\nconst call = $(source).first().json.body;\nconst messages = $input.all().map(i => i.json).filter(m => m.message_id && m.lead_id === call.lead_id);\nreturn [{ json: { call, messages: messages.map(({ message_id, lead_id, status }) => ({ message_id, lead_id, status })) } }];"
+   }
+  },
+  {
+   "id": "claude-write-call-notes",
+   "name": "Claude: write call notes",
+   "type": "n8n-nodes-base.httpRequest",
+   "typeVersion": 4.2,
+   "position": [
+    2810,
+    600
+   ],
+   "parameters": {
+    "method": "POST",
+    "url": "http://127.0.0.1:8765/voice/summary",
+    "sendBody": true,
+    "specifyBody": "json",
+    "jsonBody": "={{ JSON.stringify($json) }}",
+    "options": {
+     "timeout": 400000
+    }
+   }
+  },
+  {
+   "id": "call-notes",
+   "name": "Call notes",
+   "type": "n8n-nodes-base.splitOut",
+   "typeVersion": 1,
+   "position": [
+    3110,
+    460
+   ],
+   "parameters": {
+    "fieldToSplitOut": "call",
+    "options": {}
+   }
+  },
+  {
+   "id": "google-sheets-save-call",
+   "name": "Google Sheets: save call",
+   "type": "n8n-nodes-base.googleSheets",
+   "typeVersion": 4.5,
+   "position": [
+    3380,
+    460
+   ],
+   "parameters": {
+    "operation": "appendOrUpdate",
+    "documentId": {
+     "__rl": true,
+     "mode": "id",
+     "value": "1RHSIYCmK0Vsz-V86mjilx9Box4-56Vho5o7YCXP9iyQ"
+    },
+    "sheetName": {
+     "__rl": true,
+     "mode": "name",
+     "value": "Calls"
+    },
+    "columns": {
+     "mappingMode": "autoMapInputData",
+     "value": {},
+     "matchingColumns": [
+      "call_id"
+     ],
+     "schema": []
+    },
+    "options": {}
+   },
+   "credentials": {
+    "googleSheetsOAuth2Api": {
+     "id": "hohkEhKiMxEQJCSi",
+     "name": "Google Sheets account"
+    }
+   }
+  },
+  {
+   "id": "company-status",
+   "name": "Company status",
+   "type": "n8n-nodes-base.splitOut",
+   "typeVersion": 1,
+   "position": [
+    3110,
+    620
+   ],
+   "parameters": {
+    "fieldToSplitOut": "lead",
+    "options": {}
+   }
+  },
+  {
+   "id": "google-sheets-update-lead",
+   "name": "Google Sheets: update lead",
+   "type": "n8n-nodes-base.googleSheets",
+   "typeVersion": 4.5,
+   "position": [
+    3380,
+    620
+   ],
+   "parameters": {
+    "operation": "update",
+    "documentId": {
+     "__rl": true,
+     "mode": "id",
+     "value": "1RHSIYCmK0Vsz-V86mjilx9Box4-56Vho5o7YCXP9iyQ"
+    },
+    "sheetName": {
+     "__rl": true,
+     "mode": "name",
+     "value": "Leads"
+    },
+    "columns": {
+     "mappingMode": "autoMapInputData",
+     "value": {},
+     "matchingColumns": [
+      "lead_id"
+     ],
+     "schema": []
+    },
+    "options": {}
+   },
+   "credentials": {
+    "googleSheetsOAuth2Api": {
+     "id": "hohkEhKiMxEQJCSi",
+     "name": "Google Sheets account"
+    }
+   }
+  },
+  {
+   "id": "messages-to-stop",
+   "name": "Messages to stop",
+   "type": "n8n-nodes-base.splitOut",
+   "typeVersion": 1,
+   "position": [
+    3110,
+    780
+   ],
+   "parameters": {
+    "fieldToSplitOut": "stop",
+    "options": {}
+   }
+  },
+  {
+   "id": "google-sheets-stop-sequence",
+   "name": "Google Sheets: stop sequence",
+   "type": "n8n-nodes-base.googleSheets",
+   "typeVersion": 4.5,
+   "position": [
+    3380,
+    780
+   ],
+   "parameters": {
+    "operation": "update",
+    "documentId": {
+     "__rl": true,
+     "mode": "id",
+     "value": "1RHSIYCmK0Vsz-V86mjilx9Box4-56Vho5o7YCXP9iyQ"
+    },
+    "sheetName": {
+     "__rl": true,
+     "mode": "name",
+     "value": "Outreach"
+    },
+    "columns": {
+     "mappingMode": "autoMapInputData",
+     "value": {},
+     "matchingColumns": [
+      "message_id"
+     ],
+     "schema": []
+    },
+    "options": {}
+   },
+   "credentials": {
+    "googleSheetsOAuth2Api": {
+     "id": "hohkEhKiMxEQJCSi",
+     "name": "Google Sheets account"
+    }
+   }
+  },
+  {
+   "id": "step-note-13",
+   "name": "Step note 13",
+   "type": "n8n-nodes-base.stickyNote",
+   "typeVersion": 1,
+   "position": [
+    -60,
+    1000
+   ],
+   "parameters": {
+    "content": "## Extra: sort written replies\nPaste a made-up reply. Claude labels it and drafts an answer, fixed rules set status and next step, and the remaining messages stop. A person sends every answer.",
+    "width": 1700,
+    "height": 560,
+    "color": 4
+   }
+  },
+  {
+   "id": "reply-form",
+   "name": "Reply form",
+   "type": "n8n-nodes-base.formTrigger",
+   "typeVersion": 2.2,
+   "position": [
+    0,
+    1280
+   ],
+   "parameters": {
+    "formTitle": "Test a reply",
+    "formDescription": "Paste a made-up answer. Claude sorts it, updates the sheet and drafts a reply. Nothing is sent.",
+    "formFields": {
+     "values": [
+      {
+       "fieldLabel": "Company",
+       "placeholder": "e.g. UmweltBank",
+       "requiredField": true
+      },
+      {
+       "fieldLabel": "Reply",
+       "fieldType": "textarea",
+       "placeholder": "e.g. Danke, aber wir haben schon eine Kantine.",
+       "requiredField": true
+      }
+     ]
+    },
+    "options": {}
+   },
+   "webhookId": "bb-reply"
+  },
+  {
+   "id": "reply-read-messages",
+   "name": "Reply: read messages",
+   "type": "n8n-nodes-base.googleSheets",
+   "typeVersion": 4.5,
+   "position": [
+    220,
+    1280
+   ],
+   "parameters": {
+    "operation": "read",
+    "documentId": {
+     "__rl": true,
+     "mode": "id",
+     "value": "1RHSIYCmK0Vsz-V86mjilx9Box4-56Vho5o7YCXP9iyQ"
+    },
+    "sheetName": {
+     "__rl": true,
+     "mode": "name",
+     "value": "Outreach"
+    },
+    "options": {}
+   },
+   "credentials": {
+    "googleSheetsOAuth2Api": {
+     "id": "hohkEhKiMxEQJCSi",
+     "name": "Google Sheets account"
+    }
+   }
+  },
+  {
+   "id": "reply-find-company",
+   "name": "Reply: find company",
+   "type": "n8n-nodes-base.code",
+   "typeVersion": 2,
+   "position": [
+    440,
+    1280
+   ],
+   "parameters": {
+    "jsCode": "const form = $('Reply form').first().json;\nconst wanted = form.Company.trim().toLowerCase();\nconst all = $input.all().map(i => i.json).filter(m => m.message_id);\nconst names = [...new Set(all.map(m => m.company))].filter(n => n.toLowerCase().includes(wanted));\nif (names.length !== 1) throw new Error(names.length ? `More than one company matches: ${names.join(', ')}` : `No messages found for \"${form.Company}\" in the Outreach tab.`);\nreturn [{ json: { company: names[0], reply: form.Reply, messages: all.filter(m => m.company === names[0]) } }];"
+   }
+  },
+  {
+   "id": "claude-sort-and-draft-answer",
+   "name": "Claude: sort and draft answer",
+   "type": "n8n-nodes-base.httpRequest",
+   "typeVersion": 4.2,
+   "position": [
+    760,
+    1280
+   ],
+   "parameters": {
+    "method": "POST",
+    "url": "http://127.0.0.1:8765/outreach/reply",
+    "sendBody": true,
+    "specifyBody": "json",
+    "jsonBody": "={{ JSON.stringify($json) }}",
+    "options": {
+     "timeout": 400000
+    }
+   }
+  },
+  {
+   "id": "reply-result",
+   "name": "Reply: result",
+   "type": "n8n-nodes-base.splitOut",
+   "typeVersion": 1,
+   "position": [
+    1060,
+    1160
+   ],
+   "parameters": {
+    "fieldToSplitOut": "reply",
+    "options": {}
+   }
+  },
+  {
+   "id": "reply-company-status",
+   "name": "Reply: company status",
+   "type": "n8n-nodes-base.splitOut",
+   "typeVersion": 1,
+   "position": [
+    1060,
+    1300
+   ],
+   "parameters": {
+    "fieldToSplitOut": "lead",
+    "options": {}
+   }
+  },
+  {
+   "id": "reply-messages-to-stop",
+   "name": "Reply: messages to stop",
+   "type": "n8n-nodes-base.splitOut",
+   "typeVersion": 1,
+   "position": [
+    1060,
+    1440
+   ],
+   "parameters": {
+    "fieldToSplitOut": "stop",
+    "options": {}
+   }
+  },
+  {
+   "id": "google-sheets-save-reply",
+   "name": "Google Sheets: save reply",
+   "type": "n8n-nodes-base.googleSheets",
+   "typeVersion": 4.5,
+   "position": [
+    1340,
+    1160
+   ],
+   "parameters": {
+    "operation": "append",
+    "documentId": {
+     "__rl": true,
+     "mode": "id",
+     "value": "1RHSIYCmK0Vsz-V86mjilx9Box4-56Vho5o7YCXP9iyQ"
+    },
+    "sheetName": {
+     "__rl": true,
+     "mode": "name",
+     "value": "Replies"
+    },
+    "columns": {
+     "mappingMode": "autoMapInputData",
+     "value": {},
+     "matchingColumns": [],
+     "schema": []
+    },
+    "options": {}
+   },
+   "credentials": {
+    "googleSheetsOAuth2Api": {
+     "id": "hohkEhKiMxEQJCSi",
+     "name": "Google Sheets account"
+    }
+   }
+  },
+  {
+   "id": "reply-update-lead",
+   "name": "Reply: update lead",
+   "type": "n8n-nodes-base.googleSheets",
+   "typeVersion": 4.5,
+   "position": [
+    1340,
+    1300
+   ],
+   "parameters": {
+    "operation": "update",
+    "documentId": {
+     "__rl": true,
+     "mode": "id",
+     "value": "1RHSIYCmK0Vsz-V86mjilx9Box4-56Vho5o7YCXP9iyQ"
+    },
+    "sheetName": {
+     "__rl": true,
+     "mode": "name",
+     "value": "Leads"
+    },
+    "columns": {
+     "mappingMode": "autoMapInputData",
+     "value": {},
+     "matchingColumns": [
+      "lead_id"
+     ],
+     "schema": []
+    },
+    "options": {}
+   },
+   "credentials": {
+    "googleSheetsOAuth2Api": {
+     "id": "hohkEhKiMxEQJCSi",
+     "name": "Google Sheets account"
+    }
+   }
+  },
+  {
+   "id": "reply-stop-sequence",
+   "name": "Reply: stop sequence",
+   "type": "n8n-nodes-base.googleSheets",
+   "typeVersion": 4.5,
+   "position": [
+    1340,
+    1440
+   ],
+   "parameters": {
+    "operation": "update",
+    "documentId": {
+     "__rl": true,
+     "mode": "id",
+     "value": "1RHSIYCmK0Vsz-V86mjilx9Box4-56Vho5o7YCXP9iyQ"
+    },
+    "sheetName": {
+     "__rl": true,
+     "mode": "name",
+     "value": "Outreach"
+    },
+    "columns": {
+     "mappingMode": "autoMapInputData",
+     "value": {},
+     "matchingColumns": [
+      "message_id"
+     ],
+     "schema": []
+    },
+    "options": {}
+   },
+   "credentials": {
+    "googleSheetsOAuth2Api": {
+     "id": "hohkEhKiMxEQJCSi",
+     "name": "Google Sheets account"
+    }
+   }
+  }
+ ],
+ "connections": {
+  "Start Build 2": {
+   "main": [
+    [
+     {
+      "node": "Write new messages?",
+      "type": "main",
+      "index": 0
+     }
+    ]
+   ]
+  },
+  "Write new messages?": {
+   "main": [
+    [
+     {
+      "node": "Read leads",
+      "type": "main",
+      "index": 0
+     }
+    ],
+    [
+     {
+      "node": "Your approval",
+      "type": "main",
+      "index": 0
+     }
+    ]
+   ]
+  },
+  "Read leads": {
+   "main": [
+    [
+     {
+      "node": "Top 10",
+      "type": "main",
+      "index": 0
+     }
+    ]
+   ]
+  },
+  "Top 10": {
+   "main": [
+    [
+     {
+      "node": "Python: collect the facts",
+      "type": "main",
+      "index": 0
+     }
+    ]
+   ]
+  },
+  "Python: collect the facts": {
+   "main": [
+    [
+     {
+      "node": "One company each",
+      "type": "main",
+      "index": 0
+     }
+    ]
+   ]
+  },
+  "One company each": {
+   "main": [
+    [
+     {
+      "node": "Lemlist: clear old draft",
+      "type": "main",
+      "index": 0
+     }
+    ]
+   ]
+  },
+  "Lemlist: clear old draft": {
+   "main": [
+    [
+     {
+      "node": "Lemlist: add company",
+      "type": "main",
+      "index": 0
+     }
+    ]
+   ]
+  },
+  "Lemlist: add company": {
+   "main": [
+    [
+     {
+      "node": "Gemini writes",
+      "type": "main",
+      "index": 0
+     }
+    ]
+   ]
+  },
+  "Gemini writes": {
+   "main": [
+    [
+     {
+      "node": "Lemlist: get messages",
+      "type": "main",
+      "index": 0
+     }
+    ]
+   ]
+  },
+  "Lemlist: get messages": {
+   "main": [
+    [
+     {
+      "node": "Put together",
+      "type": "main",
+      "index": 0
+     }
+    ]
+   ]
+  },
+  "Put together": {
+   "main": [
+    [
+     {
+      "node": "Claude: check and correct",
+      "type": "main",
+      "index": 0
+     }
+    ]
+   ]
+  },
+  "Claude: check and correct": {
+   "main": [
+    [
+     {
+      "node": "One row per message",
+      "type": "main",
+      "index": 0
+     }
+    ]
+   ]
+  },
+  "One row per message": {
+   "main": [
+    [
+     {
+      "node": "Read decisions",
+      "type": "main",
+      "index": 0
+     }
+    ]
+   ]
+  },
+  "Read decisions": {
+   "main": [
+    [
+     {
+      "node": "Keep my decisions",
+      "type": "main",
+      "index": 0
+     }
+    ]
+   ]
+  },
+  "Keep my decisions": {
+   "main": [
+    [
+     {
+      "node": "Google Sheets: save drafts",
+      "type": "main",
+      "index": 0
+     }
+    ]
+   ]
+  },
+  "Google Sheets: save drafts": {
+   "main": [
+    [
+     {
+      "node": "One company per item",
+      "type": "main",
+      "index": 0
+     },
+     {
+      "node": "Your approval",
+      "type": "main",
+      "index": 0
+     }
+    ]
+   ]
+  },
+  "One company per item": {
+   "main": [
+    [
+     {
+      "node": "Lemlist: save checked text",
+      "type": "main",
+      "index": 0
+     }
+    ]
+   ]
+  },
+  "Your approval": {
+   "main": [
+    [
+     {
+      "node": "Read messages",
+      "type": "main",
+      "index": 0
+     },
+     {
+      "node": "Read company status",
+      "type": "main",
+      "index": 0
+     },
+     {
+      "node": "Get the call page ready",
+      "type": "main",
+      "index": 0
+     }
+    ]
+   ]
+  },
+  "Read messages": {
+   "main": [
+    [
+     {
+      "node": "Next approved message",
+      "type": "main",
+      "index": 0
+     }
+    ]
+   ]
+  },
+  "Next approved message": {
+   "main": [
+    [
+     {
+      "node": "Email or LinkedIn?",
+      "type": "main",
+      "index": 0
+     }
+    ]
+   ]
+  },
+  "Email or LinkedIn?": {
+   "main": [
+    [
+     {
+      "node": "Make: test email to me",
+      "type": "main",
+      "index": 0
+     }
+    ],
+    [
+     {
+      "node": "Mark as copy by hand",
+      "type": "main",
+      "index": 0
+     }
+    ]
+   ]
+  },
+  "Make: test email to me": {
+   "main": [
+    [
+     {
+      "node": "Mark as test sent",
+      "type": "main",
+      "index": 0
+     }
+    ]
+   ]
+  },
+  "Mark as test sent": {
+   "main": [
+    [
+     {
+      "node": "Google Sheets: update status",
+      "type": "main",
+      "index": 0
+     }
+    ]
+   ]
+  },
+  "Mark as copy by hand": {
+   "main": [
+    [
+     {
+      "node": "Google Sheets: update status",
+      "type": "main",
+      "index": 0
+     }
+    ]
+   ]
+  },
+  "Read company status": {
+   "main": [
+    [
+     {
+      "node": "Mock the other companies",
+      "type": "main",
+      "index": 0
+     }
+    ]
+   ]
+  },
+  "Mock the other companies": {
+   "main": [
+    [
+     {
+      "node": "Call notes",
+      "type": "main",
+      "index": 0
+     },
+     {
+      "node": "Company status",
+      "type": "main",
+      "index": 0
+     }
+    ]
+   ]
+  },
+  "Get the call page ready": {
+   "main": [
+    [
+     {
+      "node": "Wait for the voice call",
+      "type": "main",
+      "index": 0
+     }
+    ]
+   ]
+  },
+  "Wait for the voice call": {
+   "main": [
+    [
+     {
+      "node": "Read this company's messages",
+      "type": "main",
+      "index": 0
+     }
+    ]
+   ]
+  },
+  "Extra call on its own": {
+   "main": [
+    [
+     {
+      "node": "Read this company's messages",
+      "type": "main",
+      "index": 0
+     }
+    ]
+   ]
+  },
+  "Read this company's messages": {
+   "main": [
+    [
+     {
+      "node": "Collect the call",
+      "type": "main",
+      "index": 0
+     }
+    ]
+   ]
+  },
+  "Collect the call": {
+   "main": [
+    [
+     {
+      "node": "Claude: write call notes",
+      "type": "main",
+      "index": 0
+     }
+    ]
+   ]
+  },
+  "Claude: write call notes": {
+   "main": [
+    [
+     {
+      "node": "Call notes",
+      "type": "main",
+      "index": 0
+     },
+     {
+      "node": "Company status",
+      "type": "main",
+      "index": 0
+     },
+     {
+      "node": "Messages to stop",
+      "type": "main",
+      "index": 0
+     }
+    ]
+   ]
+  },
+  "Call notes": {
+   "main": [
+    [
+     {
+      "node": "Google Sheets: save call",
+      "type": "main",
+      "index": 0
+     }
+    ]
+   ]
+  },
+  "Company status": {
+   "main": [
+    [
+     {
+      "node": "Google Sheets: update lead",
+      "type": "main",
+      "index": 0
+     }
+    ]
+   ]
+  },
+  "Messages to stop": {
+   "main": [
+    [
+     {
+      "node": "Google Sheets: stop sequence",
+      "type": "main",
+      "index": 0
+     }
+    ]
+   ]
+  },
+  "Reply form": {
+   "main": [
+    [
+     {
+      "node": "Reply: read messages",
+      "type": "main",
+      "index": 0
+     }
+    ]
+   ]
+  },
+  "Reply: read messages": {
+   "main": [
+    [
+     {
+      "node": "Reply: find company",
+      "type": "main",
+      "index": 0
+     }
+    ]
+   ]
+  },
+  "Reply: find company": {
+   "main": [
+    [
+     {
+      "node": "Claude: sort and draft answer",
+      "type": "main",
+      "index": 0
+     }
+    ]
+   ]
+  },
+  "Claude: sort and draft answer": {
+   "main": [
+    [
+     {
+      "node": "Reply: result",
+      "type": "main",
+      "index": 0
+     },
+     {
+      "node": "Reply: company status",
+      "type": "main",
+      "index": 0
+     },
+     {
+      "node": "Reply: messages to stop",
+      "type": "main",
+      "index": 0
+     }
+    ]
+   ]
+  },
+  "Reply: result": {
+   "main": [
+    [
+     {
+      "node": "Google Sheets: save reply",
+      "type": "main",
+      "index": 0
+     }
+    ]
+   ]
+  },
+  "Reply: company status": {
+   "main": [
+    [
+     {
+      "node": "Reply: update lead",
+      "type": "main",
+      "index": 0
+     }
+    ]
+   ]
+  },
+  "Reply: messages to stop": {
+   "main": [
+    [
+     {
+      "node": "Reply: stop sequence",
+      "type": "main",
+      "index": 0
+     }
+    ]
+   ]
+  }
+ },
+ "settings": {
+  "executionOrder": "v1",
+  "timezone": "Europe/Berlin"
+ },
+ "active": false
+}

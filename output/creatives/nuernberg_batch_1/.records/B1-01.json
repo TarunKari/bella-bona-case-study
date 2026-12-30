@@ -1,0 +1,266 @@
+{
+ "brief": {
+  "brief_id": "B1-01",
+  "batch": 1,
+  "city": "Nürnberg",
+  "lead_id": "nuernberg:bechtle.com",
+  "company": "Bechtle AG",
+  "persona": "Geschäftsführung eines wachsenden IT-Dienstleisters, rund 190 Leute vor Ort, viele offene Stellen",
+  "angle_id": "A06",
+  "angle": "Der Obstkorb im Bewerbungsgespräch",
+  "character": "Ein Obstkorb mit einer einzigen müden Banane, der sich als Benefit vorstellt",
+  "scenario": "In Stellenanzeigen steht er als Benefit, aber Bewerberinnen fragen nach mehr, zum Beispiel einem echten Mittagessen",
+  "story": "Bewerbungsgespräch, in dem der Benefit sich selbst verteidigt",
+  "hook": "Ich bin euer Benefit. Reicht euch das?",
+  "tone": "nervös, bemüht, sympathisch",
+  "why": "With 18 open local job ads and an onsite team, a lunch benefit that goes beyond the fruit basket speaks directly to the pressure to recruit.",
+  "targeting": "LinkedIn: company list (Bechtle AG) + job functions HR, Administration, Management; Meta: Nürnberg + 25 km, interests HR / office management"
+ },
+ "story": {
+  "character": "A friendly round wicker fruit basket in warm tan with a simple face, big worried eyes, small shy smile, two thin arms, a tiny dark blue tie, and one tired yellow banana with brown spots drooping over the rim.",
+  "pictures": [
+   {
+    "picture": "The fruit basket sits nervously on a chair at a small interview table, proudly presenting its single tired banana to a simple faceless applicant figure across the table."
+   },
+   {
+    "picture": "The faceless applicant leans forward beside a floating empty plate with fork and knife. The basket looks startled and clutches its banana, one sweat drop on its side."
+   },
+   {
+    "picture": "The basket anxiously turns the spotted banana to show its better side, while the faceless applicant stands up from the chair next to a half open door."
+   },
+   {
+    "picture": "The relieved basket smiles among warm pasta, curry, a rice bowl and roasted vegetables in reusable lidded bowls, steam rising, hands sharing food around the table."
+   }
+  ],
+  "image": {
+   "headline": "Ich bin euer Benefit. Reicht euch das?",
+   "sub": "Die Bewerberin fragt nach Mittagessen. Der Obstkorb hat eine Banane.",
+   "post_text": "Der Obstkorb hatte ein Bewerbungsgespräch. Es lief gut bis zum Wort Mittagessen. Bei Bella&Bona wählt euer Team täglich aus 30+ Gerichten. Für Nürnberg suchen wir die ersten Teams. Meldet euch zum kostenlosen Probeessen."
+  },
+  "carousel": {
+   "slides": [
+    {
+     "headline": "Ich bin euer Benefit. Reicht euch das?",
+     "sub": "Ein Obstkorb im Bewerbungsgespräch. Er hat sich vorbereitet. Die Banane weniger."
+    },
+    {
+     "headline": "„Und was gibt es mittags?“",
+     "sub": "Ich atme durch und sage: Banane. Die Bewerberin wartet auf den Rest. Ich auch."
+    },
+    {
+     "headline": "Moment. Ich kann die Banane drehen.",
+     "sub": "Von hinten sieht sie fast neu aus. Die Bewerberin schaut trotzdem zur Tür."
+    },
+    {
+     "headline": "Dann kam richtiges Mittagessen dazu.",
+     "sub": "30+ Gerichte zur Wahl, auch vegan, vegetarisch, glutenfrei. Morgens frisch gekocht, in Mehrwegschalen."
+    },
+    {
+     "headline": "Ich bleibe. Als Nachtisch.",
+     "sub": "Für mittags gibt es Bella&Bona. Probiert es mit eurem Team, kostenlos und unverbindlich."
+    }
+   ],
+   "post_text": "Der Obstkorb wollte überzeugen. Dann kam die Frage nach dem Mittagessen. Bella&Bona kocht jeden Morgen frisch und liefert in Mehrwegschalen, nur noch nicht in Nürnberg. Dort suchen wir die ersten Teams. Holt euch ein kostenloses Probeessen."
+  },
+  "video": {
+   "scenes": [
+    {
+     "headline": "Reicht euch das?",
+     "caption": "Ich bin euer Benefit. Ich habe eine Banane."
+    },
+    {
+     "headline": "„Und mittags?“",
+     "caption": "Die Bewerberin meint richtiges Essen. Oh."
+    },
+    {
+     "headline": "Bella&Bona bringt Mittagessen",
+     "caption": "30+ Gerichte zur Wahl. Morgens frisch gekocht."
+    },
+    {
+     "headline": "Ich bin jetzt Nachtisch.",
+     "caption": "Probiert das Essen mit eurem Team. Ich übe Bescheidenheit."
+    }
+   ],
+   "post_text": "Stellen offen, eine Banane im Angebot. Der Obstkorb gibt wirklich alles. Mittags braucht er Verstärkung: 30+ Gerichte zur Wahl, morgens frisch gekocht. Für Nürnberg suchen wir die ersten Teams. Seid ihr beim kostenlosen Probeessen dabei?"
+  },
+  "hook_english": "I'm your benefit. Is that enough for you?",
+  "facts_used": [
+   "Mitarbeitende wählen täglich aus 30+ Gerichten, per App oder Browser, auch vegan, vegetarisch und glutenfrei",
+   "Jeden Morgen in eigenen Küchen frisch gekocht und in Mehrwegschalen ins Büro geliefert"
+  ]
+ },
+ "design": {
+  "motif_worried": "<g stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M-105 -40C-105 -200 105 -200 105 -40\" fill=\"none\" stroke=\"#043020\" stroke-width=\"28\"/><path d=\"M-105 -40C-105 -200 105 -200 105 -40\" fill=\"none\" stroke=\"#b27a3c\" stroke-width=\"16\"/><path d=\"M-112 35Q-150 45 -152 85M112 35Q150 45 152 85\" fill=\"none\" stroke=\"#043020\" stroke-width=\"11\"/><circle cx=\"-151\" cy=\"88\" r=\"9\" fill=\"#043020\"/><circle cx=\"151\" cy=\"88\" r=\"9\" fill=\"#043020\"/><path d=\"M-122 -20H122L102 118Q98 145 70 145H-70Q-98 145 -102 118Z\" fill=\"#d9a35b\" stroke=\"#043020\" stroke-width=\"7\"/><path d=\"M-108 8H-82M82 8H108M-105 50H-78M78 50H105M-98 92H-45M45 92H98M-88 118H-35M35 118H88\" stroke=\"#b27a3c\" stroke-width=\"9\"/><rect x=\"-137\" y=\"-50\" width=\"274\" height=\"36\" rx=\"18\" fill=\"#b27a3c\" stroke=\"#043020\" stroke-width=\"7\"/><path d=\"M-105 -40L-91 -24M-65 -40L-51 -24M-25 -40L-11 -24M-118 -24L-104 -40\" stroke=\"#d9a35b\" stroke-width=\"7\"/><path d=\"M24 -50H0\" stroke=\"#043020\" stroke-width=\"19\"/><path d=\"M24 -50H2\" stroke=\"#8a9a5b\" stroke-width=\"9\"/><path d=\"M18 -62C70 -132 158 -108 158 24Q153 42 144 28C132 -40 88 -64 26 -38Z\" fill=\"#f5d33f\" stroke=\"#043020\" stroke-width=\"7\"/><path d=\"M34 -54C80 -96 136 -78 148 6\" fill=\"none\" stroke=\"#b27a3c\" stroke-width=\"5\"/><path d=\"M60 -88l15-8 7 9-13 7zM108 -80l14 3-3 13-10-5zM134 -40l11-3 2 16-9 1z\" fill=\"#b27a3c\"/><path d=\"M146 10L157 7L158 24Q153 42 144 28Z\" fill=\"#043020\"/><path d=\"M-10 88H10L5 102L16 132L0 144L-16 132L-5 102Z\" fill=\"#043020\"/><ellipse cx=\"-40\" cy=\"24\" rx=\"23\" ry=\"26\" fill=\"#ffffff\" stroke=\"#043020\" stroke-width=\"6\"/><ellipse cx=\"40\" cy=\"24\" rx=\"23\" ry=\"26\" fill=\"#ffffff\" stroke=\"#043020\" stroke-width=\"6\"/><circle cx=\"-36\" cy=\"29\" r=\"11\" fill=\"#043020\"/><circle cx=\"36\" cy=\"29\" r=\"11\" fill=\"#043020\"/><path d=\"M-68 -1L-27 -10M68 -1L27 -10\" stroke=\"#043020\" stroke-width=\"9\"/><path d=\"M-24 70Q-16 60 -8 70T8 70T24 70\" fill=\"none\" stroke=\"#043020\" stroke-width=\"7\"/><path d=\"M-90 8Q-70 36 -78 46Q-90 58 -102 46Q-110 34 -90 8Z\" fill=\"#ffffff\" stroke=\"#043020\" stroke-width=\"5\"/></g>",
+  "motif_happy": "<g stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M-105 -40C-105 -200 105 -200 105 -40\" fill=\"none\" stroke=\"#043020\" stroke-width=\"28\"/><path d=\"M-105 -40C-105 -200 105 -200 105 -40\" fill=\"none\" stroke=\"#b27a3c\" stroke-width=\"16\"/><path d=\"M-112 35Q-150 45 -152 85M112 35Q150 45 152 85\" fill=\"none\" stroke=\"#043020\" stroke-width=\"11\"/><circle cx=\"-151\" cy=\"88\" r=\"9\" fill=\"#043020\"/><circle cx=\"151\" cy=\"88\" r=\"9\" fill=\"#043020\"/><path d=\"M-122 -20H122L102 118Q98 145 70 145H-70Q-98 145 -102 118Z\" fill=\"#d9a35b\" stroke=\"#043020\" stroke-width=\"7\"/><path d=\"M-108 8H-82M82 8H108M-105 50H-78M78 50H105M-98 92H-45M45 92H98M-88 118H-35M35 118H88\" stroke=\"#b27a3c\" stroke-width=\"9\"/><rect x=\"-137\" y=\"-50\" width=\"274\" height=\"36\" rx=\"18\" fill=\"#b27a3c\" stroke=\"#043020\" stroke-width=\"7\"/><path d=\"M-105 -40L-91 -24M-65 -40L-51 -24M-25 -40L-11 -24M-118 -24L-104 -40\" stroke=\"#d9a35b\" stroke-width=\"7\"/><path d=\"M24 -50H0\" stroke=\"#043020\" stroke-width=\"19\"/><path d=\"M24 -50H2\" stroke=\"#8a9a5b\" stroke-width=\"9\"/><path d=\"M18 -62C70 -132 158 -108 158 24Q153 42 144 28C132 -40 88 -64 26 -38Z\" fill=\"#f5d33f\" stroke=\"#043020\" stroke-width=\"7\"/><path d=\"M34 -54C80 -96 136 -78 148 6\" fill=\"none\" stroke=\"#b27a3c\" stroke-width=\"5\"/><path d=\"M60 -88l15-8 7 9-13 7zM108 -80l14 3-3 13-10-5zM134 -40l11-3 2 16-9 1z\" fill=\"#b27a3c\"/><path d=\"M146 10L157 7L158 24Q153 42 144 28Z\" fill=\"#043020\"/><path d=\"M-10 88H10L5 102L16 132L0 144L-16 132L-5 102Z\" fill=\"#043020\"/><path d=\"M-62 28Q-40 2 -18 28M18 28Q40 2 62 28\" fill=\"none\" stroke=\"#043020\" stroke-width=\"10\"/><path d=\"M-36 50H36Q30 84 0 84Q-30 84 -36 50Z\" fill=\"#043020\" stroke=\"#043020\" stroke-width=\"6\"/><ellipse cx=\"0\" cy=\"76\" rx=\"16\" ry=\"7\" fill=\"#feaccf\"/><circle cx=\"-72\" cy=\"52\" r=\"12\" fill=\"#feaccf\"/><circle cx=\"72\" cy=\"52\" r=\"12\" fill=\"#feaccf\"/></g>",
+  "image": {
+   "theme": "pink",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 1000 700\"><path d=\"M40 660H960\" stroke=\"#043020\" stroke-width=\"12\" stroke-linecap=\"round\"/><rect x=\"105\" y=\"300\" width=\"430\" height=\"260\" rx=\"50\" fill=\"#e8553f\"/><path d=\"M130 560V655M510 560V655\" stroke=\"#043020\" stroke-width=\"24\" stroke-linecap=\"round\"/><rect x=\"90\" y=\"542\" width=\"460\" height=\"36\" rx=\"18\" fill=\"#043020\"/><use href=\"#m-worried\" transform=\"translate(320 312) scale(1.6)\"/><circle cx=\"835\" cy=\"295\" r=\"60\" fill=\"#024930\"/><path d=\"M745 520Q745 370 835 370Q925 370 925 520Z\" fill=\"#024930\"/><path d=\"M780 440Q720 500 690 478\" fill=\"none\" stroke=\"#024930\" stroke-width=\"30\" stroke-linecap=\"round\"/><rect x=\"600\" y=\"490\" width=\"360\" height=\"34\" rx=\"17\" fill=\"#f9ffe9\" stroke=\"#043020\" stroke-width=\"8\"/><path d=\"M640 530V655M920 530V655\" stroke=\"#043020\" stroke-width=\"22\" stroke-linecap=\"round\"/><path d=\"M642 430H698L690 488H650Z\" fill=\"#ffffff\" stroke=\"#043020\" stroke-width=\"7\" stroke-linejoin=\"round\"/><path d=\"M575 190L615 160M595 245L645 235M545 150L560 105\" stroke=\"#043020\" stroke-width=\"14\" stroke-linecap=\"round\"/></svg>"
+  },
+  "slides": [
+   {
+    "theme": "green",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 1000 700\"><path d=\"M40 660H960\" stroke=\"#e5ffa6\" stroke-width=\"12\" stroke-linecap=\"round\"/><rect x=\"105\" y=\"300\" width=\"430\" height=\"260\" rx=\"50\" fill=\"#feaccf\"/><path d=\"M130 560V655M510 560V655\" stroke=\"#f9ffe9\" stroke-width=\"24\" stroke-linecap=\"round\"/><rect x=\"90\" y=\"542\" width=\"460\" height=\"36\" rx=\"18\" fill=\"#f9ffe9\"/><use href=\"#m-worried\" transform=\"translate(320 312) scale(1.6)\"/><circle cx=\"835\" cy=\"295\" r=\"60\" fill=\"#e5ffa6\"/><path d=\"M745 520Q745 370 835 370Q925 370 925 520Z\" fill=\"#e5ffa6\"/><path d=\"M780 440Q720 500 690 478\" fill=\"none\" stroke=\"#e5ffa6\" stroke-width=\"30\" stroke-linecap=\"round\"/><rect x=\"600\" y=\"490\" width=\"360\" height=\"34\" rx=\"17\" fill=\"#f9ffe9\"/><path d=\"M640 530V655M920 530V655\" stroke=\"#f9ffe9\" stroke-width=\"22\" stroke-linecap=\"round\"/><path d=\"M642 430H698L690 488H650Z\" fill=\"#e8553f\"/><path d=\"M575 190L615 160M595 245L645 235M545 150L560 105\" stroke=\"#e7fe65\" stroke-width=\"14\" stroke-linecap=\"round\"/></svg>"
+   },
+   {
+    "theme": "cream",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 1000 700\"><path d=\"M40 660H960\" stroke=\"#043020\" stroke-width=\"12\" stroke-linecap=\"round\"/><path d=\"M90 50H400Q450 50 450 100V240Q450 290 400 290H255L205 330L190 290H90Q40 290 40 240V100Q40 50 90 50Z\" fill=\"#ffffff\" stroke=\"#043020\" stroke-width=\"10\" stroke-linejoin=\"round\"/><circle cx=\"250\" cy=\"170\" r=\"80\" fill=\"#f9ffe9\" stroke=\"#043020\" stroke-width=\"10\"/><circle cx=\"250\" cy=\"170\" r=\"47\" fill=\"none\" stroke=\"#8a9a5b\" stroke-width=\"8\"/><path d=\"M95 95V140Q117 165 139 140V95M117 95V250\" fill=\"none\" stroke=\"#043020\" stroke-width=\"12\" stroke-linecap=\"round\"/><path d=\"M375 250V90Q418 115 402 190H375\" fill=\"#043020\" stroke=\"#043020\" stroke-width=\"12\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><rect x=\"520\" y=\"585\" width=\"370\" height=\"32\" rx=\"16\" fill=\"#e8553f\"/><path d=\"M550 615V655M860 615V655\" stroke=\"#043020\" stroke-width=\"22\" stroke-linecap=\"round\"/><use href=\"#m-worried\" transform=\"translate(705 378) scale(1.45)\"/><path d=\"M868 420Q930 370 910 385\" fill=\"none\" stroke=\"#043020\" stroke-width=\"16\" stroke-linecap=\"round\"/><circle cx=\"912\" cy=\"383\" r=\"16\" fill=\"#043020\"/><path d=\"M110 440V655M110 575H270M260 575V655\" fill=\"none\" stroke=\"#b27a3c\" stroke-width=\"22\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><circle cx=\"195\" cy=\"392\" r=\"52\" fill=\"#024930\"/><path d=\"M142 562V500Q142 454 192 454Q242 454 242 500V562Z\" fill=\"#024930\"/><path d=\"M180 548H325V645H350\" fill=\"none\" stroke=\"#024930\" stroke-width=\"34\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M205 485L250 525L315 510\" fill=\"none\" stroke=\"#024930\" stroke-width=\"28\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M400 370L450 360M395 425L440 440\" stroke=\"#e8553f\" stroke-width=\"13\" stroke-linecap=\"round\"/></svg>"
+   },
+   {
+    "theme": "pink",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 1000 700\"><path d=\"M40 660H960\" stroke=\"#043020\" stroke-width=\"12\" stroke-linecap=\"round\"/><rect x=\"750\" y=\"130\" width=\"200\" height=\"530\" fill=\"#043020\"/><path d=\"M750 130L870 175V625L750 660Z\" fill=\"#f9ffe9\" stroke=\"#043020\" stroke-width=\"10\" stroke-linejoin=\"round\"/><circle cx=\"842\" cy=\"410\" r=\"14\" fill=\"#b27a3c\"/><path d=\"M565 505V655M565 575H612V655\" fill=\"none\" stroke=\"#b27a3c\" stroke-width=\"20\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><g transform=\"translate(12 0)\"><circle cx=\"690\" cy=\"300\" r=\"48\" fill=\"#024930\"/><path d=\"M635 500Q630 360 690 360Q755 360 745 500Z\" fill=\"#024930\"/><path d=\"M668 490L650 650M715 490L750 650M725 405L775 420\" stroke=\"#024930\" stroke-width=\"28\" stroke-linecap=\"round\"/></g><rect x=\"90\" y=\"560\" width=\"440\" height=\"36\" rx=\"18\" fill=\"#043020\"/><path d=\"M130 590V655M490 590V655\" stroke=\"#043020\" stroke-width=\"24\" stroke-linecap=\"round\"/><use href=\"#m-worried\" transform=\"translate(305 334) scale(1.55)\"/><g transform=\"translate(305 334) scale(1.55)\"><path d=\"M18 -62C70 -132 158 -108 158 24Q153 42 144 28C132 -40 88 -64 26 -38Z\" fill=\"#f5d33f\" stroke=\"#043020\" stroke-width=\"7\" stroke-linejoin=\"round\"/><path d=\"M46 -72C84 -108 130 -92 146 -48\" fill=\"none\" stroke=\"#ffffff\" stroke-width=\"9\" stroke-linecap=\"round\"/><path d=\"M146 10L157 7L158 24Q153 42 144 28Z\" fill=\"#043020\"/></g><g transform=\"translate(477 222) rotate(25)\"><path d=\"M-18 -64A32 78 0 1 1 -18 64\" fill=\"none\" stroke=\"#043020\" stroke-width=\"13\" stroke-linecap=\"round\"/><path d=\"M-30 44L3 53L-38 79Z\" fill=\"#043020\" stroke=\"#043020\" stroke-width=\"6\" stroke-linejoin=\"round\"/></g><path d=\"M545 100V140M525 120H565\" stroke=\"#ffffff\" stroke-width=\"11\" stroke-linecap=\"round\"/></svg>"
+   },
+   {
+    "theme": "green",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 1000 700\"><use href=\"#m-happy\" transform=\"translate(500 300) scale(1.4)\"/><g stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M55 190L115 242\" stroke=\"#f2a33a\" stroke-width=\"62\"/><path d=\"M125 235L228 385\" stroke=\"#f9ffe9\" stroke-width=\"18\"/><ellipse cx=\"240\" cy=\"404\" rx=\"27\" ry=\"37\" fill=\"#f9ffe9\" transform=\"rotate(-35 240 404)\"/><circle cx=\"242\" cy=\"406\" r=\"15\" fill=\"#e8553f\"/><circle cx=\"152\" cy=\"274\" r=\"36\" fill=\"#d9a35b\"/><path d=\"M135 254Q165 244 186 266\" fill=\"none\" stroke=\"#d9a35b\" stroke-width=\"20\"/><path d=\"M140 285Q162 290 180 275M144 299Q160 302 174 293\" fill=\"none\" stroke=\"#043020\" stroke-width=\"5\"/></g><g transform=\"translate(1000 0) scale(-1 1)\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M55 190L115 242\" stroke=\"#feaccf\" stroke-width=\"62\"/><path d=\"M125 235L228 385\" stroke=\"#f9ffe9\" stroke-width=\"18\"/><ellipse cx=\"240\" cy=\"404\" rx=\"27\" ry=\"37\" fill=\"#f9ffe9\" transform=\"rotate(-35 240 404)\"/><circle cx=\"242\" cy=\"406\" r=\"15\" fill=\"#f2a33a\"/><circle cx=\"152\" cy=\"274\" r=\"36\" fill=\"#b27a3c\"/><path d=\"M135 254Q165 244 186 266\" fill=\"none\" stroke=\"#b27a3c\" stroke-width=\"20\"/><path d=\"M140 285Q162 290 180 275M144 299Q160 302 174 293\" fill=\"none\" stroke=\"#043020\" stroke-width=\"5\"/></g><g fill=\"none\" stroke=\"#f9ffe9\" stroke-width=\"11\" stroke-linecap=\"round\"><path d=\"M110 455q-25 -28 0 -55t0 -45M175 455q-25 -28 0 -55M825 455q25 -28 0 -55M890 455q25 -28 0 -55t0 -45M355 450q-20 -22 0 -42M645 450q20 -22 0 -42\"/></g><rect x=\"40\" y=\"610\" width=\"920\" height=\"40\" rx=\"20\" fill=\"#b27a3c\"/><path d=\"M55 525Q140 425 235 525Z\" fill=\"#f5d33f\"/><path d=\"M80 510q30 -45 60 0t60 0M100 485q30 -30 55 0t45 5\" fill=\"none\" stroke=\"#f2a33a\" stroke-width=\"9\" stroke-linecap=\"round\"/><circle cx=\"145\" cy=\"478\" r=\"18\" fill=\"#e8553f\"/><path d=\"M275 525Q300 455 370 470V525Z\" fill=\"#f2a33a\"/><path d=\"M370 525V475Q440 450 465 525Z\" fill=\"#ffffff\"/><circle cx=\"320\" cy=\"498\" r=\"13\" fill=\"#e8553f\"/><circle cx=\"350\" cy=\"488\" r=\"9\" fill=\"#8a9a5b\"/><path d=\"M535 525Q630 430 725 525Z\" fill=\"#ffffff\"/><circle cx=\"590\" cy=\"497\" r=\"19\" fill=\"#8a9a5b\"/><circle cx=\"632\" cy=\"482\" r=\"20\" fill=\"#e8553f\"/><circle cx=\"672\" cy=\"502\" r=\"18\" fill=\"#f2a33a\"/><g fill=\"#f2a33a\"><rect x=\"785\" y=\"478\" width=\"48\" height=\"45\" rx=\"10\"/><circle cx=\"918\" cy=\"502\" r=\"25\"/></g><circle cx=\"858\" cy=\"490\" r=\"28\" fill=\"#e8553f\"/><rect x=\"875\" y=\"455\" width=\"38\" height=\"38\" rx=\"9\" fill=\"#8a9a5b\" transform=\"rotate(20 894 474)\"/><g fill=\"#f9ffe9\"><path d=\"M45 520H245Q235 612 145 612T45 520Z\"/><path d=\"M270 520H470Q460 612 370 612T270 520Z\"/><path d=\"M530 520H730Q720 612 630 612T530 520Z\"/><path d=\"M755 520H955Q945 612 855 612T755 520Z\"/></g><path d=\"M55 550H235M280 550H460M540 550H720M765 550H945\" stroke=\"#feaccf\" stroke-width=\"16\"/></svg>"
+   },
+   {
+    "theme": "lime",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 1000 700\"><circle cx=\"765\" cy=\"265\" r=\"62\" fill=\"#024930\"/><path d=\"M660 580Q660 345 765 345Q870 345 870 580Z\" fill=\"#024930\"/><ellipse cx=\"320\" cy=\"565\" rx=\"235\" ry=\"30\" fill=\"#ffffff\" stroke=\"#043020\" stroke-width=\"8\"/><use href=\"#m-happy\" transform=\"translate(320 340) scale(1.55)\"/><rect x=\"40\" y=\"580\" width=\"920\" height=\"34\" rx=\"17\" fill=\"#b27a3c\"/><path d=\"M100 615V660M900 615V660\" stroke=\"#043020\" stroke-width=\"26\" stroke-linecap=\"round\"/><path d=\"M825 420Q900 480 858 440\" fill=\"none\" stroke=\"#024930\" stroke-width=\"32\" stroke-linecap=\"round\"/><path d=\"M858 440L890 360M878 345L885 375Q895 385 905 368L905 340\" fill=\"none\" stroke=\"#043020\" stroke-width=\"11\" stroke-linecap=\"round\"/><path d=\"M655 490Q750 400 855 490Z\" fill=\"#f5d33f\" stroke=\"#b27a3c\" stroke-width=\"7\"/><circle cx=\"730\" cy=\"462\" r=\"16\" fill=\"#e8553f\"/><circle cx=\"785\" cy=\"470\" r=\"14\" fill=\"#e8553f\"/><path d=\"M640 490H870Q855 582 755 582T640 490Z\" fill=\"#e8553f\" stroke=\"#043020\" stroke-width=\"8\" stroke-linejoin=\"round\"/><path d=\"M700 410q-22 -24 0 -46M600 500q-22 -24 0 -46\" fill=\"none\" stroke=\"#024930\" stroke-width=\"11\" stroke-linecap=\"round\"/><g fill=\"#feaccf\" stroke=\"#043020\" stroke-width=\"7\" stroke-linejoin=\"round\"><path d=\"M580 190C530 160 535 110 560 112Q578 114 580 132Q582 114 600 112C625 110 630 160 580 190Z\"/><path d=\"M75 180C40 158 43 123 62 124Q74 125 75 138Q76 125 88 124C107 123 110 158 75 180Z\"/></g></svg>"
+   }
+  ],
+  "scenes": [
+   {
+    "theme": "cream",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 1000 1000\"><style>.a-1l,.a-1c,.a-1p,.a-1t,.a-1s{transform-box:fill-box;transform-origin:center;animation-fill-mode:both}.a-1c{animation:a-1c .7s cubic-bezier(.3,1.4,.5,1)}.a-1p{animation:a-1p .7s ease-out}.a-1t{animation:a-1t 1.6s .9s ease-in-out both}.a-1s{animation:a-1s .5s 1.6s ease-out both}.a-1l{transform-origin:50% 0;animation:a-1l 3.3s ease-in-out both}@keyframes a-1c{from{transform:translateY(-160px);opacity:0}to{transform:none;opacity:1}}@keyframes a-1p{from{transform:translateX(160px);opacity:0}to{transform:none;opacity:1}}@keyframes a-1t{0%,100%{transform:none}20%{transform:rotate(-3deg)}35%{transform:rotate(3deg)}55%,75%{transform:translate(22px,-12px) rotate(7deg)}}@keyframes a-1s{from{transform:scale(0);opacity:0}to{transform:scale(1);opacity:1}}@keyframes a-1l{0%,100%{transform:rotate(0)}30%{transform:rotate(3deg)}70%{transform:rotate(-2deg)}}</style><path d=\"M45 940H955\" stroke=\"#043020\" stroke-width=\"14\" stroke-linecap=\"round\"/><g class=\"a-1l\"><path d=\"M720 45V150\" stroke=\"#043020\" stroke-width=\"12\" stroke-linecap=\"round\"/><path d=\"M640 230Q645 145 720 145Q795 145 800 230Z\" fill=\"#024930\"/><circle cx=\"720\" cy=\"240\" r=\"24\" fill=\"#f5d33f\"/></g><rect x=\"110\" y=\"360\" width=\"440\" height=\"350\" rx=\"60\" fill=\"#8a9a5b\" stroke=\"#043020\" stroke-width=\"12\"/><path d=\"M140 790L120 935M520 790L540 935M150 700V780M510 700V780\" stroke=\"#043020\" stroke-width=\"26\" stroke-linecap=\"round\"/><rect x=\"90\" y=\"755\" width=\"480\" height=\"48\" rx=\"24\" fill=\"#024930\"/><g class=\"a-1p\"><path d=\"M930 560V935M800 800V935\" stroke=\"#043020\" stroke-width=\"22\" stroke-linecap=\"round\"/><rect x=\"790\" y=\"780\" width=\"150\" height=\"30\" rx=\"15\" fill=\"#043020\"/><path d=\"M795 770Q790 595 860 595Q925 595 920 770Z\" fill=\"#e8553f\"/><path d=\"M870 775H760V925\" fill=\"none\" stroke=\"#024930\" stroke-width=\"40\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><circle cx=\"852\" cy=\"530\" r=\"55\" fill=\"#b27a3c\"/><path d=\"M830 650Q800 700 740 690\" fill=\"none\" stroke=\"#e8553f\" stroke-width=\"30\" stroke-linecap=\"round\"/></g><g class=\"a-1c\"><g class=\"a-1t\"><use href=\"#m-worried\" transform=\"translate(320 520) scale(1.7)\"/><g transform=\"translate(320 520) scale(1.7)\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M26 -64L-8 -63L-10 -39L26 -32Z\" fill=\"#8a9a5b\" stroke=\"#043020\" stroke-width=\"7\"/><path d=\"M-9 -62V-40\" stroke=\"#043020\" stroke-width=\"12\"/><path d=\"M18 -64C80 -165 205 -105 168 30Q164 52 146 46C136 8 100 -55 24 -32Z\" fill=\"#f5d33f\" stroke=\"#043020\" stroke-width=\"8\"/><path d=\"M32 -54C88 -112 165 -78 157 22\" fill=\"none\" stroke=\"#f2a33a\" stroke-width=\"7\"/><path d=\"M141 29Q155 37 170 28Q166 54 146 46Z\" fill=\"#043020\"/><path d=\"M88 -91l10 -2M139 -55l5 8\" stroke=\"#b27a3c\" stroke-width=\"8\"/></g></g></g><path d=\"M690 725V925M640 932H740\" stroke=\"#043020\" stroke-width=\"26\" stroke-linecap=\"round\"/><rect x=\"580\" y=\"705\" width=\"210\" height=\"34\" rx=\"17\" fill=\"#d9a35b\" stroke=\"#043020\" stroke-width=\"9\"/><g class=\"a-1s\"><path d=\"M525 275L540 215M575 300L625 255M595 355L660 345\" stroke=\"#f2a33a\" stroke-width=\"20\" stroke-linecap=\"round\"/></g></svg>"
+   },
+   {
+    "theme": "pink",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 1000 1000\"><style>.a-2b,.a-2l,.a-2c,.a-2j,.a-2f{transform-box:fill-box;transform-origin:center;animation-fill-mode:both}.a-2c{animation:a-2c .6s ease-out}.a-2l{transform-origin:50% 100%;animation:a-2l .8s .2s ease-out both}.a-2b{transform-origin:80% 100%;animation:a-2b .6s .6s cubic-bezier(.3,1.5,.5,1) both}.a-2j{animation:a-2j 1.2s 1.1s ease-out both}.a-2f{animation:a-2f 1.5s 1.3s ease-in-out both}@keyframes a-2c{from{transform:translateX(-160px);opacity:0}to{transform:none;opacity:1}}@keyframes a-2l{from{transform:rotate(12deg);opacity:0}to{transform:rotate(-7deg);opacity:1}}@keyframes a-2b{from{transform:scale(0);opacity:0}to{transform:scale(1);opacity:1}}@keyframes a-2j{0%{transform:none}20%{transform:translateY(-55px) scale(.96,1.06)}40%{transform:scale(1.05,.94)}55%{transform:rotate(-4deg)}70%{transform:rotate(4deg)}85%{transform:rotate(-2deg)}100%{transform:none}}@keyframes a-2f{0%,100%{transform:none}50%{transform:translateY(-14px)}}</style><path d=\"M45 935H955\" stroke=\"#043020\" stroke-width=\"14\" stroke-linecap=\"round\"/><g class=\"a-2b\"><path d=\"M730 370L800 475L820 360Z\" fill=\"#f9ffe9\" stroke=\"#043020\" stroke-width=\"12\" stroke-linejoin=\"round\"/><rect x=\"430\" y=\"55\" width=\"520\" height=\"330\" rx=\"120\" fill=\"#f9ffe9\" stroke=\"#043020\" stroke-width=\"12\"/><path d=\"M742 379L800 455L810 378Z\" fill=\"#f9ffe9\"/><g class=\"a-2f\"><circle cx=\"690\" cy=\"220\" r=\"130\" fill=\"#ffffff\" stroke=\"#024930\" stroke-width=\"14\"/><circle cx=\"690\" cy=\"220\" r=\"80\" fill=\"none\" stroke=\"#8a9a5b\" stroke-width=\"9\"/><path d=\"M505 125V180Q505 210 520 210Q535 210 535 180V125M520 125V320\" fill=\"none\" stroke=\"#043020\" stroke-width=\"11\" stroke-linecap=\"round\"/><path d=\"M865 120Q910 150 890 235H865Z\" fill=\"#043020\"/><path d=\"M872 220V320\" stroke=\"#043020\" stroke-width=\"18\" stroke-linecap=\"round\"/></g></g><g class=\"a-2l\"><path d=\"M775 780L755 920M845 780L870 920\" stroke=\"#043020\" stroke-width=\"40\" stroke-linecap=\"round\"/><path d=\"M740 790Q730 590 810 590Q890 590 880 790Z\" fill=\"#024930\"/><circle cx=\"800\" cy=\"525\" r=\"62\" fill=\"#b27a3c\"/><path d=\"M765 660Q700 720 670 690\" fill=\"none\" stroke=\"#024930\" stroke-width=\"32\" stroke-linecap=\"round\"/></g><g class=\"a-2c\"><g class=\"a-2j\"><use href=\"#m-worried\" transform=\"translate(330 685) scale(1.65)\"/><g transform=\"translate(330 685) scale(1.65)\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M26 -64L-8 -63L-10 -39L26 -32Z\" fill=\"#8a9a5b\" stroke=\"#043020\" stroke-width=\"7\"/><path d=\"M-9 -62V-40\" stroke=\"#043020\" stroke-width=\"12\"/><path d=\"M18 -64C80 -165 205 -105 168 30Q164 52 146 46C136 8 100 -55 24 -32Z\" fill=\"#f5d33f\" stroke=\"#043020\" stroke-width=\"8\"/><path d=\"M32 -54C88 -112 165 -78 157 22\" fill=\"none\" stroke=\"#f2a33a\" stroke-width=\"7\"/><path d=\"M141 29Q155 37 170 28Q166 54 146 46Z\" fill=\"#043020\"/><path d=\"M88 -91l10 -2M139 -55l5 8\" stroke=\"#b27a3c\" stroke-width=\"8\"/></g></g></g></svg>"
+   },
+   {
+    "theme": "green",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 1000 1000\"><style>.a-3c,.a-3t,.a-3u,.a-3g,.a-3d,.a-3i,.a-3k,.a-3s{transform-box:fill-box;transform-origin:center;animation-fill-mode:both}.a-3c{animation:a-3c .7s cubic-bezier(.3,1.4,.5,1)}.a-3t{animation:a-3t 1.5s 1s ease-in-out both}.a-3u{animation:a-3u .9s 1.9s ease-in-out both}.a-3g{transform-origin:50% 100%;animation:a-3g .9s 1.9s ease-in-out both}.a-3d{transform-origin:100% 50%;animation:a-3d .8s ease-out both}.a-3i{animation:a-3i 1s 2.8s ease-in-out both}.a-3k{animation:a-3k 1.3s .8s cubic-bezier(.2,.8,.3,1) both}.a-3s{animation:a-3s 1.6s 2.1s ease-in-out both}@keyframes a-3c{from{transform:translateY(120px) scale(.7);opacity:0}to{transform:none;opacity:1}}@keyframes a-3t{0%{transform:scaleX(1)}25%{transform:scaleX(1) rotate(-6deg)}65%{transform:scaleX(.08)}100%{transform:scaleX(-1)}}@keyframes a-3u{from{transform:translateY(110px)}to{transform:none}}@keyframes a-3g{from{transform:scaleY(.353)}to{transform:none}}@keyframes a-3d{from{transform:scaleX(1.5)}to{transform:none}}@keyframes a-3i{0%,100%{transform:none}50%{transform:translateY(-12px)}}@keyframes a-3k{from{transform:translateX(460px);opacity:0}20%{opacity:1}to{transform:none;opacity:1}}@keyframes a-3s{0%{transform:translateY(15px);opacity:0}50%{opacity:1}100%{transform:translateY(-12px);opacity:.8}}</style><path d=\"M45 935H955\" stroke=\"#f9ffe9\" stroke-width=\"14\" stroke-linecap=\"round\"/><rect x=\"740\" y=\"140\" width=\"210\" height=\"790\" fill=\"#043020\" stroke=\"#f9ffe9\" stroke-width=\"16\"/><rect x=\"840\" y=\"160\" width=\"96\" height=\"760\" fill=\"#f5d33f\"/><g class=\"a-3d\"><path d=\"M750 150L875 195V895L750 925Z\" fill=\"#d9a35b\" stroke=\"#043020\" stroke-width=\"10\" stroke-linejoin=\"round\"/><circle cx=\"842\" cy=\"545\" r=\"18\" fill=\"#043020\"/></g><path d=\"M690 590V925M575 780V925\" stroke=\"#e5ffa6\" stroke-width=\"24\" stroke-linecap=\"round\"/><rect x=\"560\" y=\"760\" width=\"150\" height=\"34\" rx=\"17\" fill=\"#e5ffa6\"/><g class=\"a-3g\"><path d=\"M605 750L595 915M660 750L670 915\" stroke=\"#f9ffe9\" stroke-width=\"36\" stroke-linecap=\"round\"/></g><g class=\"a-3u\"><path d=\"M570 765Q560 520 635 520Q710 520 695 765Z\" fill=\"#feaccf\"/><circle cx=\"632\" cy=\"450\" r=\"58\" fill=\"#d9a35b\"/></g><path d=\"M110 770L90 920M470 770L490 920\" stroke=\"#b27a3c\" stroke-width=\"30\" stroke-linecap=\"round\"/><rect x=\"55\" y=\"748\" width=\"470\" height=\"42\" rx=\"21\" fill=\"#d9a35b\" stroke=\"#043020\" stroke-width=\"9\"/><g class=\"a-3c\"><g class=\"a-3i\"><g class=\"a-3t\"><use href=\"#m-worried\" transform=\"translate(290 535) scale(1.45)\"/><g transform=\"translate(290 535) scale(1.45)\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M26 -64L-8 -63L-10 -39L26 -32Z\" fill=\"#8a9a5b\" stroke=\"#043020\" stroke-width=\"7\"/><path d=\"M-9 -62V-40\" stroke=\"#043020\" stroke-width=\"12\"/><path d=\"M18 -64C80 -165 205 -105 168 30Q164 52 146 46C136 8 100 -55 24 -32Z\" fill=\"#f5d33f\" stroke=\"#043020\" stroke-width=\"8\"/><path d=\"M32 -54C88 -112 165 -78 157 22\" fill=\"none\" stroke=\"#f2a33a\" stroke-width=\"7\"/><path d=\"M141 29Q155 37 170 28Q166 54 146 46Z\" fill=\"#043020\"/><path d=\"M88 -91l10 -2M139 -55l5 8\" stroke=\"#b27a3c\" stroke-width=\"8\"/></g></g></g></g><g class=\"a-3k\"><path d=\"M560 770V900M930 770V900\" stroke=\"#e5ffa6\" stroke-width=\"18\" stroke-linecap=\"round\"/><rect x=\"545\" y=\"762\" width=\"405\" height=\"24\" rx=\"12\" fill=\"#e5ffa6\"/><rect x=\"545\" y=\"870\" width=\"405\" height=\"22\" rx=\"11\" fill=\"#e5ffa6\"/><circle cx=\"585\" cy=\"910\" r=\"20\" fill=\"#043020\" stroke=\"#f9ffe9\" stroke-width=\"8\"/><circle cx=\"910\" cy=\"910\" r=\"20\" fill=\"#043020\" stroke=\"#f9ffe9\" stroke-width=\"8\"/><path d=\"M558 715Q565 655 615 660Q668 655 672 715Z\" fill=\"#f5d33f\"/><path d=\"M572 700Q595 665 615 695T660 685\" fill=\"none\" stroke=\"#f2a33a\" stroke-width=\"11\" stroke-linecap=\"round\"/><circle cx=\"600\" cy=\"680\" r=\"13\" fill=\"#e8553f\"/><circle cx=\"642\" cy=\"700\" r=\"13\" fill=\"#e8553f\"/><path d=\"M553 712H677Q670 762 615 762Q560 762 553 712Z\" fill=\"#e8553f\" stroke=\"#043020\" stroke-width=\"7\"/><path d=\"M686 715Q692 660 745 662Q800 660 804 715Z\" fill=\"#f2a33a\"/><path d=\"M686 715Q692 662 745 664Q725 690 752 715Z\" fill=\"#ffffff\"/><circle cx=\"772\" cy=\"688\" r=\"11\" fill=\"#024930\"/><path d=\"M683 712H807Q800 762 745 762Q690 762 683 712Z\" fill=\"#feaccf\" stroke=\"#043020\" stroke-width=\"7\"/><circle cx=\"843\" cy=\"697\" r=\"26\" fill=\"#e8553f\"/><circle cx=\"884\" cy=\"688\" r=\"27\" fill=\"#8a9a5b\"/><circle cx=\"914\" cy=\"705\" r=\"20\" fill=\"#f2a33a\"/><path d=\"M813 712H937Q930 762 875 762Q820 762 813 712Z\" fill=\"#f9ffe9\" stroke=\"#043020\" stroke-width=\"7\"/><path d=\"M615 825Q680 790 745 825ZM765 825Q830 790 895 825Z\" fill=\"#f9ffe9\"/><path d=\"M615 825H745Q738 870 680 870Q622 870 615 825Z\" fill=\"#f2a33a\" stroke=\"#043020\" stroke-width=\"7\"/><path d=\"M765 825H895Q888 870 830 870Q772 870 765 825Z\" fill=\"#e8553f\" stroke=\"#043020\" stroke-width=\"7\"/><g class=\"a-3s\"><path d=\"M615 645Q595 622 615 600T615 560M745 645Q725 622 745 600T745 560M875 645Q855 622 875 600T875 560\" fill=\"none\" stroke=\"#f9ffe9\" stroke-width=\"11\" stroke-linecap=\"round\"/></g></g></svg>"
+   },
+   {
+    "theme": "lime",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 1000 1000\"><style>.a-4l,.a-4r,.a-4w,.a-4h,.a-4i,.a-4s,.a-4p{transform-box:fill-box;transform-origin:center;animation-fill-mode:both}.a-4l{animation:a-4l .8s ease-out}.a-4r{animation:a-4r .8s ease-out}.a-4w{animation:a-4w .5s 1.2s ease both}.a-4h{animation:a-4h .5s 1.2s ease both}.a-4i{animation:a-4i 1s 1.7s ease-in-out 2 both}.a-4s{animation:a-4s 1.5s .8s ease-in-out 2 both}.a-4p{animation:a-4p .6s 1.5s cubic-bezier(.3,1.6,.5,1) both}@keyframes a-4l{from{transform:translateX(-300px);opacity:0}to{transform:none;opacity:1}}@keyframes a-4r{from{transform:translateX(300px);opacity:0}to{transform:none;opacity:1}}@keyframes a-4w{from{opacity:1}to{opacity:0}}@keyframes a-4h{from{opacity:0}to{opacity:1}}@keyframes a-4i{0%,100%{transform:none}50%{transform:translateY(-22px)}}@keyframes a-4s{0%,100%{transform:none;opacity:1}50%{transform:translateY(-20px);opacity:.6}}@keyframes a-4p{from{transform:scale(0);opacity:0}to{transform:scale(1);opacity:1}}</style><path d=\"M45 945H955\" stroke=\"#043020\" stroke-width=\"14\" stroke-linecap=\"round\"/><path d=\"M110 830V940M890 830V940\" stroke=\"#043020\" stroke-width=\"34\" stroke-linecap=\"round\"/><path d=\"M90 690H910L960 825H40Z\" fill=\"#d9a35b\" stroke=\"#043020\" stroke-width=\"9\" stroke-linejoin=\"round\"/><rect x=\"40\" y=\"820\" width=\"920\" height=\"36\" rx=\"10\" fill=\"#b27a3c\"/><g class=\"a-4i\"><g class=\"a-4w\"><use href=\"#m-worried\" transform=\"translate(500 485) scale(1.7)\"/></g><g class=\"a-4h\"><use href=\"#m-happy\" transform=\"translate(500 485) scale(1.7)\"/></g><g transform=\"translate(500 485) scale(1.7)\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M26 -64L-8 -63L-10 -39L26 -32Z\" fill=\"#8a9a5b\" stroke=\"#043020\" stroke-width=\"7\"/><path d=\"M-9 -62V-40\" stroke=\"#043020\" stroke-width=\"12\"/><path d=\"M18 -64C80 -165 205 -105 168 30Q164 52 146 46C136 8 100 -55 24 -32Z\" fill=\"#f5d33f\" stroke=\"#043020\" stroke-width=\"8\"/><path d=\"M32 -54C88 -112 165 -78 157 22\" fill=\"none\" stroke=\"#f2a33a\" stroke-width=\"7\"/><path d=\"M141 29Q155 37 170 28Q166 54 146 46Z\" fill=\"#043020\"/><path d=\"M88 -91l10 -2M139 -55l5 8\" stroke=\"#b27a3c\" stroke-width=\"8\"/></g></g><g class=\"a-4p\"><path d=\"M170 270C110 230 125 180 150 180Q165 180 170 200Q175 180 190 180C215 180 230 230 170 270ZM830 270C770 230 785 180 810 180Q825 180 830 200Q835 180 850 180C875 180 890 230 830 270Z\" fill=\"#e8553f\"/></g><g class=\"a-4l\"><path d=\"M60 730Q70 640 150 645Q235 640 240 730Z\" fill=\"#f5d33f\"/><path d=\"M80 715Q110 660 140 705T205 685M100 690Q140 640 185 675M130 725Q175 680 220 720\" fill=\"none\" stroke=\"#f2a33a\" stroke-width=\"12\" stroke-linecap=\"round\"/><circle cx=\"125\" cy=\"670\" r=\"17\" fill=\"#e8553f\"/><circle cx=\"188\" cy=\"700\" r=\"18\" fill=\"#e8553f\"/><path d=\"M50 725H250Q240 815 150 815Q60 815 50 725Z\" fill=\"#024930\" stroke=\"#043020\" stroke-width=\"8\"/><path d=\"M285 735Q295 650 375 655Q460 650 465 735Z\" fill=\"#f2a33a\"/><path d=\"M285 735Q295 655 375 658Q355 690 385 735Z\" fill=\"#ffffff\"/><path d=\"M400 700L425 688M420 722L445 712\" stroke=\"#e8553f\" stroke-width=\"18\" stroke-linecap=\"round\"/><circle cx=\"410\" cy=\"672\" r=\"11\" fill=\"#024930\"/><path d=\"M275 730H475Q465 820 375 820Q285 820 275 730Z\" fill=\"#e8553f\" stroke=\"#043020\" stroke-width=\"8\"/></g><g class=\"a-4r\"><path d=\"M535 735Q545 650 625 655Q710 650 715 735Z\" fill=\"#ffffff\" stroke=\"#d9a35b\" stroke-width=\"7\"/><path d=\"M555 715Q570 670 600 675M568 724Q590 690 615 692\" fill=\"none\" stroke=\"#8a9a5b\" stroke-width=\"17\" stroke-linecap=\"round\"/><circle cx=\"650\" cy=\"690\" r=\"27\" fill=\"#f9ffe9\" stroke=\"#d9a35b\" stroke-width=\"6\"/><circle cx=\"650\" cy=\"690\" r=\"13\" fill=\"#f2a33a\"/><circle cx=\"690\" cy=\"718\" r=\"16\" fill=\"#e8553f\"/><path d=\"M525 730H725Q715 820 625 820Q535 820 525 730Z\" fill=\"#feaccf\" stroke=\"#043020\" stroke-width=\"8\"/><path d=\"M760 730L775 675L815 685L810 730ZM885 730L895 670L935 700L930 730Z\" fill=\"#f2a33a\"/><circle cx=\"838\" cy=\"680\" r=\"30\" fill=\"#e8553f\"/><circle cx=\"880\" cy=\"710\" r=\"27\" fill=\"#8a9a5b\"/><circle cx=\"815\" cy=\"718\" r=\"22\" fill=\"#f5d33f\"/><path d=\"M750 725H950Q940 815 850 815Q760 815 750 725Z\" fill=\"#024930\" stroke=\"#043020\" stroke-width=\"8\"/></g><g class=\"a-4s\"><path d=\"M115 620Q90 590 115 565T115 510M180 620Q155 590 180 565T180 510M820 620Q795 590 820 565T820 510M885 620Q860 590 885 565T885 510\" fill=\"none\" stroke=\"#024930\" stroke-width=\"12\" stroke-linecap=\"round\"/></g><g class=\"a-4l\"><path d=\"M50 955L105 855L175 885L150 955Z\" fill=\"#e8553f\" stroke=\"#043020\" stroke-width=\"8\" stroke-linejoin=\"round\"/><path d=\"M140 866L155 815\" stroke=\"#043020\" stroke-width=\"60\" stroke-linecap=\"round\"/><path d=\"M140 866L155 815M132 815L128 772M157 808L156 762M182 813L186 770M180 835L212 805\" stroke=\"#043020\" stroke-width=\"32\" stroke-linecap=\"round\"/><path d=\"M140 866L155 815\" stroke=\"#b27a3c\" stroke-width=\"48\" stroke-linecap=\"round\"/><path d=\"M132 815L128 772M157 808L156 762M182 813L186 770M180 835L212 805\" stroke=\"#b27a3c\" stroke-width=\"20\" stroke-linecap=\"round\"/></g><g class=\"a-4r\"><path d=\"M950 955L895 855L825 885L850 955Z\" fill=\"#024930\" stroke=\"#043020\" stroke-width=\"8\" stroke-linejoin=\"round\"/><path d=\"M860 866L845 815M868 815L872 772M843 808L844 762M818 813L814 770M820 835L788 805\" stroke=\"#043020\" stroke-width=\"32\" stroke-linecap=\"round\"/><path d=\"M860 866L845 815\" stroke=\"#043020\" stroke-width=\"60\" stroke-linecap=\"round\"/><path d=\"M860 866L845 815\" stroke=\"#d9a35b\" stroke-width=\"48\" stroke-linecap=\"round\"/><path d=\"M868 815L872 772M843 808L844 762M818 813L814 770M820 835L788 805\" stroke=\"#d9a35b\" stroke-width=\"20\" stroke-linecap=\"round\"/></g></svg>"
+   }
+  ]
+ },
+ "checks": [
+  {
+   "round": 1,
+   "problems": {
+    "carousel": [
+     "Slide 4: 'Dann kam warmes Essen dazu.' says the food is delivered warm. The facts only say it is freshly cooked each morning and delivered in reusable bowls. Remove 'warm', for example say 'richtiges Mittagessen' or 'frisch gekochtes Essen'."
+    ],
+    "video": [
+     "Scene 3: 'Bella&Bona macht Mittag warm' claims warm delivery, which the facts do not support (only freshly cooked in the morning). Rewrite without 'warm'."
+    ]
+   },
+   "design_problems": {
+    "image": [
+     "The banana does not read as a banana. It is an evenly thick half ring with round brown dots, so it looks like a bitten donut or a pastry. The joke depends on it. Draw a clear banana: a crescent that tapers at both ends, with a stem, a dark tip, ridge lines and a few irregular brown bruises, drooping tiredly over the rim."
+    ],
+    "carousel": [
+     "All slides: the banana looks like a donut or pastry (an evenly thick half ring with dots). Draw a clear banana with tapered ends, stem and dark tip.",
+     "Slide 2: the plate, fork and knife float in the air with no link to anyone. Put them in a speech bubble coming from the applicant. The applicant is also a shapeless hunched torso behind a bench; draw them sitting upright on a chair.",
+     "Slide 3: the big arrow seems to point from the basket to the applicant, not to show the banana turning, and the banana looks unchanged. Draw a small circular rotation arrow around the banana and show it turned. Also separate the chair from the applicant's legs, as they overlap.",
+     "Slide 4: the orange and pink diagonal bars with brown dots on the left and right cannot be recognised (arms, tongs or spoons?). Remove them or draw clear hands or serving spoons."
+    ],
+    "video": [
+     "All scenes: the banana looks like a donut or pastry. Draw a clear banana with tapered ends, stem and dark tip.",
+     "Scene 2: a second large drop floats in the air to the left of the basket with no purpose. Remove it and keep only the sweat drop on the basket.",
+     "Scene 3: the headline and caption are about Bella&Bona's 30+ freshly cooked dishes, but the picture shows only the nervous basket, a person and a door. Show the dishes arriving.",
+     "Scene 4: the red and dark green bars with round ends under the table look like loose tools or stray shapes. Remove them or draw clear arms holding the bowls."
+    ]
+   },
+   "note": "The nervous fruit basket in a job interview is a strong, likeable idea that fits the recruiting pressure, but the unclear banana and the unsupported 'warm' claim weaken it."
+  },
+  {
+   "round": 2,
+   "problems": {},
+   "design_problems": {},
+   "note": "The nervous fruit basket is a likeable, consistent character that links recruiting pressure to lunch in a clear way, though the move from the joke to the Bella&Bona offer is more ordinary than the opening."
+  }
+ ],
+ "rows": [
+  {
+   "creative_id": "B1-01-IMG",
+   "batch": "1",
+   "city": "Nürnberg",
+   "brief_id": "B1-01",
+   "lead_id": "nuernberg:bechtle.com",
+   "target_company": "Bechtle AG",
+   "persona": "Geschäftsführung eines wachsenden IT-Dienstleisters, rund 190 Leute vor Ort, viele offene Stellen",
+   "angle_id": "A06",
+   "angle": "Der Obstkorb im Bewerbungsgespräch",
+   "character": "Ein Obstkorb mit einer einzigen müden Banane, der sich als Benefit vorstellt",
+   "hook": "Ich bin euer Benefit. Reicht euch das?",
+   "hook_english": "I'm your benefit. Is that enough for you?",
+   "format": "image",
+   "file": "output/creatives/nuernberg_batch_1/B1-01-IMG_der-obstkorb-im-bewerbungsgespraech.png",
+   "post_text": "Der Obstkorb hatte ein Bewerbungsgespräch. Es lief gut bis zum Wort Mittagessen. Bei Bella&Bona wählt euer Team täglich aus 30+ Gerichten. Für Nürnberg suchen wir die ersten Teams. Meldet euch zum kostenlosen Probeessen.",
+   "cta": "Kostenloses Probeessen",
+   "all_text": "Ich bin euer Benefit. Reicht euch das? / Die Bewerberin fragt nach Mittagessen. Der Obstkorb hat eine Banane.",
+   "facts_used": "Mitarbeitende wählen täglich aus 30+ Gerichten, per App oder Browser, auch vegan, vegetarisch und glutenfrei | Jeden Morgen in eigenen Küchen frisch gekocht und in Mehrwegschalen ins Büro geliefert",
+   "quality_check": "passed after fix",
+   "check_notes": "fixed in 1 round(s): graphics redrawn",
+   "made_with": "Claude design (vector graphics), no picture model",
+   "seconds": "",
+   "approval": "waiting",
+   "utm_link": "?utm_source=meta_or_linkedin&utm_campaign=bb_nuernberg_b1&utm_content=B1-01-IMG",
+   "targeting": "LinkedIn: company list (Bechtle AG) + job functions HR, Administration, Management; Meta: Nürnberg + 25 km, interests HR / office management",
+   "why_this_angle": "With 18 open local job ads and an onsite team, a lunch benefit that goes beyond the fruit basket speaks directly to the pressure to recruit.",
+   "made_at": "2026-12-30 10:31"
+  },
+  {
+   "creative_id": "B1-01-CAR",
+   "batch": "1",
+   "city": "Nürnberg",
+   "brief_id": "B1-01",
+   "lead_id": "nuernberg:bechtle.com",
+   "target_company": "Bechtle AG",
+   "persona": "Geschäftsführung eines wachsenden IT-Dienstleisters, rund 190 Leute vor Ort, viele offene Stellen",
+   "angle_id": "A06",
+   "angle": "Der Obstkorb im Bewerbungsgespräch",
+   "character": "Ein Obstkorb mit einer einzigen müden Banane, der sich als Benefit vorstellt",
+   "hook": "Ich bin euer Benefit. Reicht euch das?",
+   "hook_english": "I'm your benefit. Is that enough for you?",
+   "format": "carousel",
+   "file": "output/creatives/nuernberg_batch_1/B1-01-CAR_der-obstkorb-im-bewerbungsgespraech.pdf",
+   "post_text": "Der Obstkorb wollte überzeugen. Dann kam die Frage nach dem Mittagessen. Bella&Bona kocht jeden Morgen frisch und liefert in Mehrwegschalen, nur noch nicht in Nürnberg. Dort suchen wir die ersten Teams. Holt euch ein kostenloses Probeessen.",
+   "cta": "Kostenloses Probeessen",
+   "all_text": "Ich bin euer Benefit. Reicht euch das? / Ein Obstkorb im Bewerbungsgespräch. Er hat sich vorbereitet. Die Banane weniger. | „Und was gibt es mittags?“ / Ich atme durch und sage: Banane. Die Bewerberin wartet auf den Rest. Ich auch. | Moment. Ich kann die Banane drehen. / Von hinten sieht sie fast neu aus. Die Bewerberin schaut trotzdem zur Tür. | Dann kam richtiges Mittagessen dazu. / 30+ Gerichte zur Wahl, auch vegan, vegetarisch, glutenfrei. Morgens frisch gekocht, in Mehrwegschalen. | Ich bleibe. Als Nachtisch. / Für mittags gibt es Bella&Bona. Probiert es mit eurem Team, kostenlos und unverbindlich.",
+   "facts_used": "Mitarbeitende wählen täglich aus 30+ Gerichten, per App oder Browser, auch vegan, vegetarisch und glutenfrei | Jeden Morgen in eigenen Küchen frisch gekocht und in Mehrwegschalen ins Büro geliefert",
+   "quality_check": "passed after fix",
+   "check_notes": "fixed in 1 round(s): Slide 4: 'Dann kam warmes Essen dazu.' says the food is delivered warm. The facts only say it is freshly cooked each morning and delivered in reusable bowls. Remove 'warm', for example say 'richtiges Mittagessen' or 'frisch gekochtes Essen'.",
+   "made_with": "Claude design (vector graphics), no picture model",
+   "seconds": "",
+   "approval": "waiting",
+   "utm_link": "?utm_source=meta_or_linkedin&utm_campaign=bb_nuernberg_b1&utm_content=B1-01-CAR",
+   "targeting": "LinkedIn: company list (Bechtle AG) + job functions HR, Administration, Management; Meta: Nürnberg + 25 km, interests HR / office management",
+   "why_this_angle": "With 18 open local job ads and an onsite team, a lunch benefit that goes beyond the fruit basket speaks directly to the pressure to recruit.",
+   "made_at": "2026-12-30 10:31"
+  },
+  {
+   "creative_id": "B1-01-VID",
+   "batch": "1",
+   "city": "Nürnberg",
+   "brief_id": "B1-01",
+   "lead_id": "nuernberg:bechtle.com",
+   "target_company": "Bechtle AG",
+   "persona": "Geschäftsführung eines wachsenden IT-Dienstleisters, rund 190 Leute vor Ort, viele offene Stellen",
+   "angle_id": "A06",
+   "angle": "Der Obstkorb im Bewerbungsgespräch",
+   "character": "Ein Obstkorb mit einer einzigen müden Banane, der sich als Benefit vorstellt",
+   "hook": "Reicht euch das?",
+   "hook_english": "I'm your benefit. Is that enough for you?",
+   "format": "video",
+   "file": "output/creatives/nuernberg_batch_1/B1-01-VID_der-obstkorb-im-bewerbungsgespraech.mp4",
+   "post_text": "Stellen offen, eine Banane im Angebot. Der Obstkorb gibt wirklich alles. Mittags braucht er Verstärkung: 30+ Gerichte zur Wahl, morgens frisch gekocht. Für Nürnberg suchen wir die ersten Teams. Seid ihr beim kostenlosen Probeessen dabei?",
+   "cta": "Kostenloses Probeessen",
+   "all_text": "Reicht euch das? / Ich bin euer Benefit. Ich habe eine Banane. | „Und mittags?“ / Die Bewerberin meint richtiges Essen. Oh. | Bella&Bona bringt Mittagessen / 30+ Gerichte zur Wahl. Morgens frisch gekocht. | Ich bin jetzt Nachtisch. / Probiert das Essen mit eurem Team. Ich übe Bescheidenheit.",
+   "facts_used": "Mitarbeitende wählen täglich aus 30+ Gerichten, per App oder Browser, auch vegan, vegetarisch und glutenfrei | Jeden Morgen in eigenen Küchen frisch gekocht und in Mehrwegschalen ins Büro geliefert",
+   "quality_check": "passed after fix",
+   "check_notes": "fixed in 1 round(s): Scene 3: 'Bella&Bona macht Mittag warm' claims warm delivery, which the facts do not support (only freshly cooked in the morning). Rewrite without 'warm'.",
+   "made_with": "Claude design (vector graphics), no picture model, silent",
+   "seconds": 15.0,
+   "approval": "waiting",
+   "utm_link": "?utm_source=meta_or_linkedin&utm_campaign=bb_nuernberg_b1&utm_content=B1-01-VID",
+   "targeting": "LinkedIn: company list (Bechtle AG) + job functions HR, Administration, Management; Meta: Nürnberg + 25 km, interests HR / office management",
+   "why_this_angle": "With 18 open local job ads and an onsite team, a lunch benefit that goes beyond the fruit basket speaks directly to the pressure to recruit.",
+   "made_at": "2026-12-30 10:31"
+  }
+ ]
+}

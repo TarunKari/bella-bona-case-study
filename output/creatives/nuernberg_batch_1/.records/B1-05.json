@@ -1,0 +1,223 @@
+{
+ "brief": {
+  "brief_id": "B1-05",
+  "batch": 1,
+  "city": "Nürnberg",
+  "lead_id": "nuernberg:noris.de",
+  "company": "noris network AG",
+  "persona": "Geschäftsführung eines IT-Dienstleisters mit Rechenzentren, rund 350 Leute vor Ort",
+  "angle_id": "A10",
+  "angle": "Die Kaffeemaschine um 15 Uhr",
+  "character": "Eine dampfende Kaffeemaschine, die jeden Nachmittag Überstunden macht",
+  "scenario": "Nach dem Mittag vom Imbiss oder ganz ohne Mittag läuft sie um drei Uhr heiß, mit frischem Essen mittags wird es ruhiger",
+  "story": "Schichtbericht einer Maschine",
+  "hook": "Drei Uhr. Ich glühe wegen euch.",
+  "tone": "genervt, überarbeitet, liebenswert",
+  "voice": "Zephyr",
+  "why": "An overheating coffee machine is a familiar image for a large IT operations team and ties a proper lunch to energy in the afternoon without relying on any building signal.",
+  "targeting": "LinkedIn: company list (noris network AG) + job functions HR, Administration, Management; Meta: Nürnberg + 25 km, interests HR / office management"
+ },
+ "story": {
+  "character": "A chunky retro espresso machine with a cherry red enamel body, rounded corners and a flat chrome cup tray on top. Two big round eyes with heavy eyelids on the upper front panel, a small curved mouth below them, one chrome group head with a black-handled portafilter under the mouth, two short chrome steam wands used as arms, four stubby black feet. No logo, no lettering.",
+  "voice_style": "Dry, overworked, lovable, brisk pace, slightly breathless, warm underneath.",
+  "pictures": [
+   {
+    "picture": "The red espresso machine stands alone on an office kitchen counter, glowing warm orange from overheating, thick steam rising from its top, tired half-closed eyes. Behind it a round wall clock with only two hands and no numerals shows three o'clock."
+   },
+   {
+    "picture": "The same red espresso machine, nervous wide eyes, both steam wand arms busy, surrounded by a long crowded line of empty plain white mugs stretching along the counter. Steam puffs in all directions. No people."
+   },
+   {
+    "picture": "The same red espresso machine, exhausted and slightly slumped, eyes nearly shut, next to a wobbly tower of used plain mugs, a crumpled plain brown takeaway bag and one empty unprinted snack wrapper. No people."
+   },
+   {
+    "picture": "In the foreground only hands and forearms pass around fresh colorful food in plain reusable lunch containers on a wooden table. In the background the same red espresso machine rests on the counter, eyes closed in relief, a small content smile, one thin wisp of steam."
+   }
+  ],
+  "image": {
+   "headline": "Drei Uhr. Ich glühe wegen euch.",
+   "sub": "Schichtbericht eurer Kaffeemaschine: Mittag fiel dünn aus. Jetzt stehen alle bei mir.",
+   "post_text": "Lastspitze um fünfzehn Uhr, meldet die Kaffeemaschine. Sie empfiehlt: erst richtig Mittag. Bella&Bona kocht jeden Morgen frisch, eine eigene Küche braucht ihr nicht. Für Nürnberg suchen wir die ersten Unternehmen. Holt euch das kostenlose Probeessen."
+  },
+  "carousel": {
+   "slides": [
+    {
+     "headline": "Drei Uhr. Ich glühe wegen euch.",
+     "sub": "Schichtbericht einer Kaffeemaschine. Lest schnell, bevor ich durchbrenne."
+    },
+    {
+     "headline": "Und dann kommen alle gleichzeitig.",
+     "sub": "Eure Systeme haben Lastverteilung. Ich habe nur mich."
+    },
+    {
+     "headline": "Die Ursache liegt neben mir.",
+     "sub": "Eine Tüte vom Imbiss. Ein Riegelpapier. Und bei manchen war Mittag nur ein Gerücht."
+    },
+    {
+     "headline": "Mein Traum: Mittag.",
+     "sub": "Frisch gekocht. Um drei ist Ruhe."
+    },
+    {
+     "headline": "Ich will Feierabend.",
+     "sub": "Bella&Bona: kostenlos probieren."
+    }
+   ],
+   "post_text": "Eure Kaffeemaschine hat einen Schichtbericht eingereicht. Betreff: Überstunden ab drei. Ihr Lösungsvorschlag beginnt beim Mittagessen. Für Nürnberg suchen wir die ersten Unternehmen. Ladet uns zum kostenlosen Probeessen ein."
+  },
+  "video": {
+   "scenes": [
+    {
+     "headline": "Drei Uhr. Ich glühe.",
+     "voice": "Drei Uhr. Ich glühe wegen euch."
+    },
+    {
+     "headline": "Alle auf einmal",
+     "voice": "Mittags Imbiss oder nichts, und jetzt alle zu mir."
+    },
+    {
+     "headline": "Mein Antrag: richtig Mittag",
+     "voice": "Holt Bella und Bona. Jeden Morgen frisch gekocht."
+    },
+    {
+     "headline": "Ich will auch mal Feierabend",
+     "voice": "Probiert erst mal kostenlos. Meine Dichtungen danken euch."
+    }
+   ],
+   "post_text": "Schichtbericht einer Maschine: um drei Volllast, Stimmung dampfig. Bella&Bona kocht jeden Morgen frisch und sucht für Nürnberg die ersten Unternehmen. Ladet uns zum kostenlosen Probeessen ein."
+  },
+  "hook_english": "Three o'clock. I'm glowing because of you.",
+  "facts_used": [
+   "Jeden Morgen in eigenen Küchen frisch gekocht und in Mehrwegschalen ins Büro geliefert",
+   "Keine eigene Küche nötig"
+  ]
+ },
+ "checks": [
+  {
+   "round": 1,
+   "bad_pictures": [
+    1,
+    3,
+    4
+   ],
+   "problems": {
+    "carousel": [
+     "Slide 4 tells a proper lunch as something that already happened ('Dann gab es richtig Mittagessen ... Um drei war es so still'). This suggests Bella&Bona already delivers to this office in Nürnberg. Write it as a wish or forecast, for example 'Mein Traum: richtig Mittagessen.' with 'Um drei wäre es so still, dass ich mich tropfen höre.'",
+     "Slide 5: the text panel and dark fade cover the machine's eyes and most of its face, and the lunch is dimmed. Move the picture down or shorten the text block so the face stays visible."
+    ]
+   },
+   "note": "The overworked coffee machine is a charming, consistent character with a clear afternoon joke, but the clock does not clearly show three, the takeaway bag and wrapper carry fake writing, and the 'proper lunch' looks like cups of toy balls with the machine pouring into them. Picture 1 needs a clock that clearly reads 3:00, picture 3 a plain bag and wrapper, and picture 4 recognisable cooked meals in reusable bowls."
+  },
+  {
+   "round": 2,
+   "bad_pictures": [
+    1,
+    4
+   ],
+   "problems": {
+    "carousel": [
+     "Slide 4: the text panel cuts off the top of the coffee machine, so its closed eyes are sliced in half. Move the picture down or shrink it so the whole face shows below the text.",
+     "Slide 5: the dark gradient hides the coffee machine's face completely, so the character who says 'Ich will Feierabend' is missing. Reposition the picture or lighten the gradient so the face is clearly visible."
+    ]
+   },
+   "note": "The overworked coffee machine is a charming, consistent character with a clear hook, but the clock does not show three o'clock (redraw with hands exactly at 3:00 and no odd symbols) and the lunch in picture 4 looks like cups of fruit or ice cream (redraw as freshly cooked meals in reusable bowls, with the machine's face fully visible)."
+  },
+  {
+   "round": 3,
+   "bad_pictures": [],
+   "problems": {},
+   "note": "The tired coffee machine is a consistent, likeable character with a clear story, but the dark fade in the last video frame and last slide hides much of the food and the happy ending."
+  }
+ ],
+ "rows": [
+  {
+   "creative_id": "B1-05-IMG",
+   "batch": "1",
+   "city": "Nürnberg",
+   "brief_id": "B1-05",
+   "lead_id": "nuernberg:noris.de",
+   "target_company": "noris network AG",
+   "persona": "Geschäftsführung eines IT-Dienstleisters mit Rechenzentren, rund 350 Leute vor Ort",
+   "angle_id": "A10",
+   "angle": "Die Kaffeemaschine um 15 Uhr",
+   "character": "Eine dampfende Kaffeemaschine, die jeden Nachmittag Überstunden macht",
+   "hook": "Drei Uhr. Ich glühe wegen euch.",
+   "hook_english": "Three o'clock. I'm glowing because of you.",
+   "format": "image",
+   "file": "output/creatives/nuernberg_batch_1/B1-05-IMG_die-kaffeemaschine-um-15-uhr.png",
+   "post_text": "Lastspitze um fünfzehn Uhr, meldet die Kaffeemaschine. Sie empfiehlt: erst richtig Mittag. Bella&Bona kocht jeden Morgen frisch, eine eigene Küche braucht ihr nicht. Für Nürnberg suchen wir die ersten Unternehmen. Holt euch das kostenlose Probeessen.",
+   "cta": "Kostenloses Probeessen",
+   "all_text": "Drei Uhr. Ich glühe wegen euch. / Schichtbericht eurer Kaffeemaschine: Mittag fiel dünn aus. Jetzt stehen alle bei mir.",
+   "facts_used": "Jeden Morgen in eigenen Küchen frisch gekocht und in Mehrwegschalen ins Büro geliefert | Keine eigene Küche nötig",
+   "quality_check": "passed after fix",
+   "check_notes": "fixed in 2 round(s): pictures redrawn",
+   "seconds": "",
+   "voice": "",
+   "voice_match": "",
+   "approval": "waiting",
+   "utm_link": "?utm_source=meta_or_linkedin&utm_campaign=bb_nuernberg_b1&utm_content=B1-05-IMG",
+   "targeting": "LinkedIn: company list (noris network AG) + job functions HR, Administration, Management; Meta: Nürnberg + 25 km, interests HR / office management",
+   "why_this_angle": "An overheating coffee machine is a familiar image for a large IT operations team and ties a proper lunch to energy in the afternoon without relying on any building signal.",
+   "made_at": "2026-12-29 23:26"
+  },
+  {
+   "creative_id": "B1-05-CAR",
+   "batch": "1",
+   "city": "Nürnberg",
+   "brief_id": "B1-05",
+   "lead_id": "nuernberg:noris.de",
+   "target_company": "noris network AG",
+   "persona": "Geschäftsführung eines IT-Dienstleisters mit Rechenzentren, rund 350 Leute vor Ort",
+   "angle_id": "A10",
+   "angle": "Die Kaffeemaschine um 15 Uhr",
+   "character": "Eine dampfende Kaffeemaschine, die jeden Nachmittag Überstunden macht",
+   "hook": "Drei Uhr. Ich glühe wegen euch.",
+   "hook_english": "Three o'clock. I'm glowing because of you.",
+   "format": "carousel",
+   "file": "output/creatives/nuernberg_batch_1/B1-05-CAR_die-kaffeemaschine-um-15-uhr.pdf",
+   "post_text": "Eure Kaffeemaschine hat einen Schichtbericht eingereicht. Betreff: Überstunden ab drei. Ihr Lösungsvorschlag beginnt beim Mittagessen. Für Nürnberg suchen wir die ersten Unternehmen. Ladet uns zum kostenlosen Probeessen ein.",
+   "cta": "Kostenloses Probeessen",
+   "all_text": "Drei Uhr. Ich glühe wegen euch. / Schichtbericht einer Kaffeemaschine. Lest schnell, bevor ich durchbrenne. | Und dann kommen alle gleichzeitig. / Eure Systeme haben Lastverteilung. Ich habe nur mich. | Die Ursache liegt neben mir. / Eine Tüte vom Imbiss. Ein Riegelpapier. Und bei manchen war Mittag nur ein Gerücht. | Mein Traum: Mittag. / Frisch gekocht. Um drei ist Ruhe. | Ich will Feierabend. / Bella&Bona: kostenlos probieren.",
+   "facts_used": "Jeden Morgen in eigenen Küchen frisch gekocht und in Mehrwegschalen ins Büro geliefert | Keine eigene Küche nötig",
+   "quality_check": "passed after fix",
+   "check_notes": "fixed in 2 round(s): Slide 4 tells a proper lunch as something that already happened ('Dann gab es richtig Mittagessen ... Um drei war es so still'). This suggests Bella&Bona already delivers to this office in Nürnberg. Write it as a wish or forecast, for example 'Mein Traum: richtig Mittagessen.' with 'Um drei wäre es so still, dass ich mich tropfen höre.'; Slide 5: the text panel and dark fade cover the machine's eyes and most of its face, and the lunch is dimmed. Move the picture down or shorten the text block so the face stays visible.; Slide 4: the text panel cuts off the top of the coffee machine, so its closed eyes are sliced in half. Move the picture down or shrink it so the whole face shows below the text.",
+   "seconds": "",
+   "voice": "",
+   "voice_match": "",
+   "approval": "waiting",
+   "utm_link": "?utm_source=meta_or_linkedin&utm_campaign=bb_nuernberg_b1&utm_content=B1-05-CAR",
+   "targeting": "LinkedIn: company list (noris network AG) + job functions HR, Administration, Management; Meta: Nürnberg + 25 km, interests HR / office management",
+   "why_this_angle": "An overheating coffee machine is a familiar image for a large IT operations team and ties a proper lunch to energy in the afternoon without relying on any building signal.",
+   "made_at": "2026-12-29 23:26"
+  },
+  {
+   "creative_id": "B1-05-VID",
+   "batch": "1",
+   "city": "Nürnberg",
+   "brief_id": "B1-05",
+   "lead_id": "nuernberg:noris.de",
+   "target_company": "noris network AG",
+   "persona": "Geschäftsführung eines IT-Dienstleisters mit Rechenzentren, rund 350 Leute vor Ort",
+   "angle_id": "A10",
+   "angle": "Die Kaffeemaschine um 15 Uhr",
+   "character": "Eine dampfende Kaffeemaschine, die jeden Nachmittag Überstunden macht",
+   "hook": "Drei Uhr. Ich glühe.",
+   "hook_english": "Three o'clock. I'm glowing because of you.",
+   "format": "video",
+   "file": "output/creatives/nuernberg_batch_1/B1-05-VID_die-kaffeemaschine-um-15-uhr.mp4",
+   "post_text": "Schichtbericht einer Maschine: um drei Volllast, Stimmung dampfig. Bella&Bona kocht jeden Morgen frisch und sucht für Nürnberg die ersten Unternehmen. Ladet uns zum kostenlosen Probeessen ein.",
+   "cta": "Kostenloses Probeessen",
+   "all_text": "Drei Uhr. Ich glühe wegen euch. | Mittags Imbiss oder nichts, und jetzt alle zu mir. | Holt Bella und Bona. Jeden Morgen frisch gekocht. | Probiert erst mal kostenlos. Meine Dichtungen danken euch.",
+   "facts_used": "Jeden Morgen in eigenen Küchen frisch gekocht und in Mehrwegschalen ins Büro geliefert | Keine eigene Küche nötig",
+   "quality_check": "passed after fix",
+   "check_notes": "fixed in 2 round(s): pictures redrawn",
+   "seconds": 14.9,
+   "voice": "macOS Flo (backup)",
+   "voice_match": "",
+   "approval": "waiting",
+   "utm_link": "?utm_source=meta_or_linkedin&utm_campaign=bb_nuernberg_b1&utm_content=B1-05-VID",
+   "targeting": "LinkedIn: company list (noris network AG) + job functions HR, Administration, Management; Meta: Nürnberg + 25 km, interests HR / office management",
+   "why_this_angle": "An overheating coffee machine is a familiar image for a large IT operations team and ties a proper lunch to energy in the afternoon without relying on any building signal.",
+   "made_at": "2026-12-29 23:26"
+  }
+ ]
+}

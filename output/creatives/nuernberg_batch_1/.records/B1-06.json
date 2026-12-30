@@ -1,0 +1,242 @@
+{
+ "brief": {
+  "brief_id": "B1-06",
+  "batch": 1,
+  "city": "Nürnberg",
+  "lead_id": "nuernberg:onlineprinters.de",
+  "company": "Onlineprinters GmbH",
+  "persona": "Geschäftsführung eines Onlinedruck-Unternehmens mit eigener Produktion, rund 150 Leute vor Ort, hybrides Arbeiten, Ausbau im Bereich KI und Entwicklung",
+  "angle_id": "A03",
+  "angle": "Der Gruppenchat um zwölf",
+  "character": "Ein vibrierendes Smartphone mit erschöpftem Gesicht",
+  "scenario": "Jeden Tag um 11:58 explodiert der Chat mit der Frage, wo man essen geht, bis die Pause vorbei ist",
+  "story": "Countdown in Minuten bis zur Mittagspause",
+  "hook": "11:58! Wo esst ihr? Ich vibriere!",
+  "tone": "hektisch, schnell, wie ein Sportreporter",
+  "voice": "Puck",
+  "why": "A hybrid company building out an engineering department has new and changing colleagues who need to coordinate lunch, which the noon group chat captures.",
+  "targeting": "LinkedIn: company list (Onlineprinters GmbH) + job functions HR, Administration, Management; Meta: Nürnberg + 25 km, interests HR / office management"
+ },
+ "story": {
+  "character": "A chunky upright smartphone with rounded corners, dark navy body, soft mint-green screen showing its face: two big round eyes with heavy half-closed lids and dark circles, small thin eyebrows tilted upward, a tiny wavy mouth. No arms, no legs, no logo, no text. Friendly, exhausted, likeable. Flat, clean illustration style.",
+  "voice_style": "Fast, breathless sports commentator, dry wit, warm, slightly exhausted",
+  "pictures": [
+   {
+    "picture": "The smartphone character stands on a light wooden office desk, visibly vibrating with motion lines, eyes wide and tired. Three blank round chat bubbles pop up above it. Behind it a plain wall clock without numbers, hands just before twelve. No people, no writing."
+   },
+   {
+    "picture": "The smartphone character has vibrated to the very edge of the desk, nervously peeking down. A growing cluster of blank colorful chat bubbles crowds above it. A coffee mug beside it shakes and ripples. No people, no writing."
+   },
+   {
+    "picture": "The smartphone character lies tilted back, utterly drained, half buried under a big pile of blank chat bubbles. Next to it an empty white plate with a fork and an hourglass with almost all sand run through. No people, no writing."
+   },
+   {
+    "picture": "On an office table, hands and forearms pass around reusable lunch bowls filled with fresh colorful food. The smartphone character leans calmly against a water glass, eyes closed, relieved little smile, no chat bubbles. Only hands and forearms of people, no writing, no logo."
+   }
+  ],
+  "image": {
+   "headline": "11:58. Anpfiff im Chat. Ich vibriere.",
+   "sub": "Noch zwei Minuten bis Mittag. Die Frage steht: Wo esst ihr? Die Antwort steht nicht.",
+   "post_text": "Euer Smartphone, live vom Schreibtisch. Gleiche Frage, jeden Tag, bis die Pause vorbei ist. Bei Bella&Bona wählt jede Person täglich aus 30+ Gerichten, per App oder Browser. Für Nürnberg suchen wir die ersten Teams. Holt euch das kostenlose Probeessen."
+  },
+  "carousel": {
+   "slides": [
+    {
+     "headline": "11:58. Anpfiff im Chat. Ich vibriere.",
+     "sub": "Noch zwei Minuten bis Mittag. Erste Frage: Wo esst ihr? Die Abwehr steht völlig offen."
+    },
+    {
+     "headline": "11:59. Vorschlag, Konter, Gegenkonter.",
+     "sub": "Döner geht in Führung, Sushi grätscht rein. Ich rutsche gefährlich Richtung Tischkante."
+    },
+    {
+     "headline": "12:29. Noch eine Minute Pause. Kein Ergebnis.",
+     "sub": "Die Teller sind leer. Der Chat ist voll. Mein Akku denkt öffentlich über Rücktritt nach."
+    },
+    {
+     "headline": "Wechsel: So käme das Essen ins Büro.",
+     "sub": "Jeden Morgen in eigenen Küchen frisch gekocht, in Mehrwegschalen geliefert. Ich darf mich anlehnen."
+    },
+    {
+     "headline": "Endstand: Mittagspause eins, Chat null.",
+     "sub": "Bei Bella&Bona wählt jede Person selbst aus 30+ Gerichten. In Nürnberg suchen wir die ersten Teams."
+    }
+   ],
+   "post_text": "Liveticker aus eurem Büro: Der Mittagschat läuft, die Pause auch, nur leider ab. Wischt euch durch bis zum Endstand. Bella&Bona sucht in Nürnberg die ersten Unternehmen, die probieren möchten. Sichert euch das kostenlose Probeessen."
+  },
+  "video": {
+   "scenes": [
+    {
+     "headline": "11:58. Ich vibriere.",
+     "voice": "Elf Uhr achtundfünfzig. Anpfiff im Chat. Wo esst ihr?"
+    },
+    {
+     "headline": "11:59. Immer noch kein Plan.",
+     "voice": "Döner. Sushi. Konter. Ich rutsche zur Tischkante."
+    },
+    {
+     "headline": "12:29. Akku am Boden.",
+     "voice": "Zwölf Uhr neunundzwanzig. Kein Ergebnis."
+    },
+    {
+     "headline": "Abpfiff. Chat still.",
+     "voice": "Einwechslung Bella und Bona, frisch gekocht. Holt euch das kostenlose Probeessen."
+    }
+   ],
+   "post_text": "Zwei Minuten bis Mittag und euer Chat spielt schon Verlängerung. Bella&Bona kocht jeden Morgen frisch in eigenen Küchen. Für Nürnberg suchen wir die ersten Teams. Kommt ins Spiel mit dem kostenlosen Probeessen."
+  },
+  "hook_english": "11:58. Kickoff in the group chat. Where are you eating? I'm vibrating.",
+  "facts_used": [
+   "Mitarbeitende wählen täglich aus 30+ Gerichten, per App oder Browser, auch vegan, vegetarisch und glutenfrei",
+   "Jeden Morgen in eigenen Küchen frisch gekocht und in Mehrwegschalen ins Büro geliefert"
+  ]
+ },
+ "checks": [
+  {
+   "round": 1,
+   "bad_pictures": [
+    1,
+    3
+   ],
+   "problems": {
+    "image": [
+     "The clock in the picture shows about 4 or 5 o'clock, but the headline says 11:58. Redraw picture 1 with both hands near 12, or without a clock.",
+     "German punctuation: the question has no question mark. Write 'Die Frage steht: Wo esst ihr? Die Antwort steht nicht.'"
+    ],
+    "carousel": [
+     "Slide 1: the question has no question mark. Write 'Erste Frage: Wo esst ihr?'",
+     "Slide 3: 'Eine Minute Pause' reads as 'a one-minute break'. Write '12:29. Noch eine Minute Pause. Kein Ergebnis.'",
+     "Slide 3: the phone's face looks broken (odd white block as mouth, mismatched eyes) and is cut off by the pink text panel. Redraw with the same face style as the other pictures and move it lower so the whole face shows.",
+     "Slide 4: 'Jetzt kommt das Essen ins Büro' hints that Bella&Bona already delivers in Nürnberg. Use wording such as 'Wechsel: So käme das Essen ins Büro.'"
+    ],
+    "video": [
+     "Scene 3: the text says food comes to the office, but the picture shows the phone buried in chat bubbles with an empty plate and an hourglass. Use the food picture (picture 4) for this scene.",
+     "Scene 3: 'Essen kommt ins Büro' hints that Bella&Bona already delivers in Nürnberg. Use wording such as 'Wechsel: So käme Essen ins Büro.'",
+     "Scene 1: the clock shows about 4 or 5 o'clock, but the headline says 11:58. Fix picture 1."
+    ]
+   },
+   "note": "The live sports-ticker chat idea with a tired phone is lively and easy to relate to, but the wrong clock, the mismatched video scene and the hint of current delivery weaken it."
+  },
+  {
+   "round": 2,
+   "bad_pictures": [
+    1,
+    2,
+    4
+   ],
+   "problems": {
+    "carousel": [
+     "Slide 4 says 'Ich darf liegen bleiben', but the phone stands upright in a glass. Redraw picture 4 with the phone lying relaxed, or change the sentence."
+    ],
+    "video": [
+     "Last frame: 'Bella&Bona' and the line 'Nürnberg: Wir suchen die ersten Teams' lie on top of the phone's face, and the picture is heavily darkened. Move the logo block below or away from the face."
+    ]
+   },
+   "note": "The live sports ticker idea is strong and consistent, but the pictures weaken it: the clocks in pictures 1 and 2 show about 7:00 instead of 11:58/11:59 (draw them just before 12 or leave them out), and in picture 4 the phone is stuck in a glass."
+  },
+  {
+   "round": 3,
+   "bad_pictures": [
+    3
+   ],
+   "problems": {
+    "video": [
+     "Scene 4 hints that Bella&Bona already delivers in Nürnberg: 'Einwechslung Bella und Bona, frisch gekocht' with 'Abpfiff. Chat still.' says the food has arrived and solved the problem. Use a conditional, for example: 'Mögliche Einwechslung: Bella und Bona, frisch gekocht. Holt euch das kostenlose Probeessen.'"
+    ]
+   },
+   "note": "The live sports ticker makes the noon chat funny and easy to follow, but picture 3 loses the character: the phone becomes a shapeless mint blob with no phone frame behind the clouds, so it must be redrawn as the same phone."
+  }
+ ],
+ "rows": [
+  {
+   "creative_id": "B1-06-IMG",
+   "batch": "1",
+   "city": "Nürnberg",
+   "brief_id": "B1-06",
+   "lead_id": "nuernberg:onlineprinters.de",
+   "target_company": "Onlineprinters GmbH",
+   "persona": "Geschäftsführung eines Onlinedruck-Unternehmens mit eigener Produktion, rund 150 Leute vor Ort, hybrides Arbeiten, Ausbau im Bereich KI und Entwicklung",
+   "angle_id": "A03",
+   "angle": "Der Gruppenchat um zwölf",
+   "character": "Ein vibrierendes Smartphone mit erschöpftem Gesicht",
+   "hook": "11:58. Anpfiff im Chat. Ich vibriere.",
+   "hook_english": "11:58. Kickoff in the group chat. Where are you eating? I'm vibrating.",
+   "format": "image",
+   "file": "output/creatives/nuernberg_batch_1/B1-06-IMG_der-gruppenchat-um-zwoelf.png",
+   "post_text": "Euer Smartphone, live vom Schreibtisch. Gleiche Frage, jeden Tag, bis die Pause vorbei ist. Bei Bella&Bona wählt jede Person täglich aus 30+ Gerichten, per App oder Browser. Für Nürnberg suchen wir die ersten Teams. Holt euch das kostenlose Probeessen.",
+   "cta": "Kostenloses Probeessen",
+   "all_text": "11:58. Anpfiff im Chat. Ich vibriere. / Noch zwei Minuten bis Mittag. Die Frage steht: Wo esst ihr? Die Antwort steht nicht.",
+   "facts_used": "Mitarbeitende wählen täglich aus 30+ Gerichten, per App oder Browser, auch vegan, vegetarisch und glutenfrei | Jeden Morgen in eigenen Küchen frisch gekocht und in Mehrwegschalen ins Büro geliefert",
+   "quality_check": "passed after fix",
+   "check_notes": "fixed in 2 round(s): The clock in the picture shows about 4 or 5 o'clock, but the headline says 11:58. Redraw picture 1 with both hands near 12, or without a clock.; German punctuation: the question has no question mark. Write 'Die Frage steht: Wo esst ihr? Die Antwort steht nicht.'",
+   "seconds": "",
+   "voice": "",
+   "voice_match": "",
+   "approval": "waiting",
+   "utm_link": "?utm_source=meta_or_linkedin&utm_campaign=bb_nuernberg_b1&utm_content=B1-06-IMG",
+   "targeting": "LinkedIn: company list (Onlineprinters GmbH) + job functions HR, Administration, Management; Meta: Nürnberg + 25 km, interests HR / office management",
+   "why_this_angle": "A hybrid company building out an engineering department has new and changing colleagues who need to coordinate lunch, which the noon group chat captures.",
+   "made_at": "2026-12-29 23:30"
+  },
+  {
+   "creative_id": "B1-06-CAR",
+   "batch": "1",
+   "city": "Nürnberg",
+   "brief_id": "B1-06",
+   "lead_id": "nuernberg:onlineprinters.de",
+   "target_company": "Onlineprinters GmbH",
+   "persona": "Geschäftsführung eines Onlinedruck-Unternehmens mit eigener Produktion, rund 150 Leute vor Ort, hybrides Arbeiten, Ausbau im Bereich KI und Entwicklung",
+   "angle_id": "A03",
+   "angle": "Der Gruppenchat um zwölf",
+   "character": "Ein vibrierendes Smartphone mit erschöpftem Gesicht",
+   "hook": "11:58. Anpfiff im Chat. Ich vibriere.",
+   "hook_english": "11:58. Kickoff in the group chat. Where are you eating? I'm vibrating.",
+   "format": "carousel",
+   "file": "output/creatives/nuernberg_batch_1/B1-06-CAR_der-gruppenchat-um-zwoelf.pdf",
+   "post_text": "Liveticker aus eurem Büro: Der Mittagschat läuft, die Pause auch, nur leider ab. Wischt euch durch bis zum Endstand. Bella&Bona sucht in Nürnberg die ersten Unternehmen, die probieren möchten. Sichert euch das kostenlose Probeessen.",
+   "cta": "Kostenloses Probeessen",
+   "all_text": "11:58. Anpfiff im Chat. Ich vibriere. / Noch zwei Minuten bis Mittag. Erste Frage: Wo esst ihr? Die Abwehr steht völlig offen. | 11:59. Vorschlag, Konter, Gegenkonter. / Döner geht in Führung, Sushi grätscht rein. Ich rutsche gefährlich Richtung Tischkante. | 12:29. Noch eine Minute Pause. Kein Ergebnis. / Die Teller sind leer. Der Chat ist voll. Mein Akku denkt öffentlich über Rücktritt nach. | Wechsel: So käme das Essen ins Büro. / Jeden Morgen in eigenen Küchen frisch gekocht, in Mehrwegschalen geliefert. Ich darf mich anlehnen. | Endstand: Mittagspause eins, Chat null. / Bei Bella&Bona wählt jede Person selbst aus 30+ Gerichten. In Nürnberg suchen wir die ersten Teams.",
+   "facts_used": "Mitarbeitende wählen täglich aus 30+ Gerichten, per App oder Browser, auch vegan, vegetarisch und glutenfrei | Jeden Morgen in eigenen Küchen frisch gekocht und in Mehrwegschalen ins Büro geliefert",
+   "quality_check": "needs human review",
+   "check_notes": "picture 3 looks wrong",
+   "seconds": "",
+   "voice": "",
+   "voice_match": "",
+   "approval": "waiting",
+   "utm_link": "?utm_source=meta_or_linkedin&utm_campaign=bb_nuernberg_b1&utm_content=B1-06-CAR",
+   "targeting": "LinkedIn: company list (Onlineprinters GmbH) + job functions HR, Administration, Management; Meta: Nürnberg + 25 km, interests HR / office management",
+   "why_this_angle": "A hybrid company building out an engineering department has new and changing colleagues who need to coordinate lunch, which the noon group chat captures.",
+   "made_at": "2026-12-29 23:30"
+  },
+  {
+   "creative_id": "B1-06-VID",
+   "batch": "1",
+   "city": "Nürnberg",
+   "brief_id": "B1-06",
+   "lead_id": "nuernberg:onlineprinters.de",
+   "target_company": "Onlineprinters GmbH",
+   "persona": "Geschäftsführung eines Onlinedruck-Unternehmens mit eigener Produktion, rund 150 Leute vor Ort, hybrides Arbeiten, Ausbau im Bereich KI und Entwicklung",
+   "angle_id": "A03",
+   "angle": "Der Gruppenchat um zwölf",
+   "character": "Ein vibrierendes Smartphone mit erschöpftem Gesicht",
+   "hook": "11:58. Ich vibriere.",
+   "hook_english": "11:58. Kickoff in the group chat. Where are you eating? I'm vibrating.",
+   "format": "video",
+   "file": "output/creatives/nuernberg_batch_1/B1-06-VID_der-gruppenchat-um-zwoelf.mp4",
+   "post_text": "Zwei Minuten bis Mittag und euer Chat spielt schon Verlängerung. Bella&Bona kocht jeden Morgen frisch in eigenen Küchen. Für Nürnberg suchen wir die ersten Teams. Kommt ins Spiel mit dem kostenlosen Probeessen.",
+   "cta": "Kostenloses Probeessen",
+   "all_text": "Elf Uhr achtundfünfzig. Anpfiff im Chat. Wo esst ihr? | Döner. Sushi. Konter. Ich rutsche zur Tischkante. | Zwölf Uhr neunundzwanzig. Kein Ergebnis. | Einwechslung Bella und Bona, frisch gekocht. Holt euch das kostenlose Probeessen.",
+   "facts_used": "Mitarbeitende wählen täglich aus 30+ Gerichten, per App oder Browser, auch vegan, vegetarisch und glutenfrei | Jeden Morgen in eigenen Küchen frisch gekocht und in Mehrwegschalen ins Büro geliefert",
+   "quality_check": "needs human review",
+   "check_notes": "Scene 4 hints that Bella&Bona already delivers in Nürnberg: 'Einwechslung Bella und Bona, frisch gekocht' with 'Abpfiff. Chat still.' says the food has arrived and solved the problem. Use a conditional, for example: 'Mögliche Einwechslung: Bella und Bona, frisch gekocht. Holt euch das kostenlose Probeessen.'; picture 3 looks wrong",
+   "seconds": 17.0,
+   "voice": "macOS Eddy (backup)",
+   "voice_match": "",
+   "approval": "waiting",
+   "utm_link": "?utm_source=meta_or_linkedin&utm_campaign=bb_nuernberg_b1&utm_content=B1-06-VID",
+   "targeting": "LinkedIn: company list (Onlineprinters GmbH) + job functions HR, Administration, Management; Meta: Nürnberg + 25 km, interests HR / office management",
+   "why_this_angle": "A hybrid company building out an engineering department has new and changing colleagues who need to coordinate lunch, which the noon group chat captures.",
+   "made_at": "2026-12-29 23:30"
+  }
+ ]
+}

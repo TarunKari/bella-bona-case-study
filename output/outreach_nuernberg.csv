@@ -1,0 +1,702 @@
+﻿message_id,status,company,contact_name,contact_role,step,day,channel,angle,subject,message,english_translation,fact_used,claude_check,check_reason,lemlist_draft,city,lead_id
+nuernberg:bechtle.com:1,draft,Bechtle AG,Uwe Dittrich,Geschäftsführer (managing director) Bechtle IT-Systemhaus Nürnberg,1,1,email,order together instead of alone,Gemeinsames Mittagessen bei der Bechtle AG,"Guten Tag Uwe Dittrich,
+
+für Standorte außerhalb von Neckarsulm nennt Bechtle Lieferdienste und Restaurants in der Nähe fürs Mittagessen. Dabei kann es leicht passieren, dass jeder für sich bestellt oder losgeht.
+
+Wir von Bella&Bona liefern in Nürnberg noch nicht, möchten dort aber starten. Dafür suchen wir die ersten Unternehmen, die unser jeden Morgen frisch gekochtes Essen kostenlos und unverbindlich probieren möchten.
+
+Wäre eine solche Kostprobe für Ihr Team in Nürnberg interessant?
+
+Viele Grüße
+[Ihr Name]
+Bella&Bona
+
+Bella & Bona GmbH, Kapellenstraße 12, 85622 Feldkirchen, Amtsgericht München HRB 241190, Geschäftsführer: Matteo Cricco, Niccolò Lapini
+
+Ihren Namen habe ich aus öffentlich zugänglichen Quellen. Wenn Sie keine weiteren Nachrichten möchten, genügt eine kurze Antwort.","Subject: Lunch together at Bechtle AG
+
+For locations outside Neckarsulm, Bechtle mentions delivery services and nearby restaurants for lunch. This can easily mean that everyone orders or heads out on their own.
+
+We at Bella&Bona do not deliver in Nuremberg yet, but we would like to start there. For that, we are looking for the first companies that would like to try our food, freshly cooked every morning, free of charge and with no obligation.
+
+Would a tasting like this be interesting for your team in Nuremberg?","Bechtle's website says it has a staff restaurant in Neckarsulm, while other locations offer delivery services or restaurants nearby.",corrected,"Inferred lunch habits from the street address, ignored the website's food information, and didn't plainly say we don't deliver there yet.","Gemeinsames Mittagessen bei der Bechtle AG
+Bei einem Standort in der Fürther Straße in Nürnberg gibt es rund um das Mittagessen oft die Situation, dass jeder einzeln bestellt oder etwas holt.
+
+Wir möchten Bella und Bona in Ihrer Region starten und suchen dafür Unternehmen, die unser frisch gekochtes Essen einmal kostenfrei ausprobieren möchten.
+
+Wäre das für Ihr Team in Nürnberg ein interessanter Test?",Nürnberg,nuernberg:bechtle.com
+nuernberg:bechtle.com:2,draft,Bechtle AG,Uwe Dittrich,Geschäftsführer (managing director) Bechtle IT-Systemhaus Nürnberg,2,3,linkedin_request,order together instead of alone,,"Guten Tag Uwe Dittrich, Sie leiten das Bechtle IT-Systemhaus Nürnberg, und wir möchten mit Bella&Bona, Mittagessen fürs Büro, dort starten. Ich würde mich gern vernetzen.","You head the Bechtle IT system house in Nuremberg, and we would like to launch Bella&Bona, lunch for the office, there. I would be glad to connect.",The recipient is managing director of Bechtle IT-Systemhaus Nürnberg.,corrected,"Started with a greeting, used ""ich sehe, dass"", which mentions the research, and relied on a vague ""aktiv sind"".","Hallo, ich sehe, dass Sie als Geschäftsführer beim Bechtle IT-Systemhaus in Nürnberg aktiv sind und wir planen den Start unseres Mittagessens in dieser Region.",Nürnberg,nuernberg:bechtle.com
+nuernberg:bechtle.com:3,draft,Bechtle AG,Uwe Dittrich,Geschäftsführer (managing director) Bechtle IT-Systemhaus Nürnberg,3,6,email,order together instead of alone,Mittagessen in der Fürther Straße,"Guten Tag Uwe Dittrich,
+
+Lieferdienste und Restaurants in der Nähe decken vielleicht schon einiges ab. Mit Bella&Bona würden alle selbst aus über 30 Gerichten wählen, das Essen käme gemeinsam ins Büro, und das Unternehmen erhielte nur eine Monatsrechnung samt Unterlagen für die Lohnbuchhaltung.
+
+Falls nicht alle jeden Tag im Büro sind: Bestellt wird nur an Bürotagen, und das Unternehmen zahlt nur, was bestellt wird.
+
+Wäre das für Sie eine sinnvolle Ergänzung zu den Angeboten in der Nähe?
+
+Viele Grüße
+[Ihr Name]
+Bella&Bona
+
+Bella & Bona GmbH, Kapellenstraße 12, 85622 Feldkirchen, Amtsgericht München HRB 241190, Geschäftsführer: Matteo Cricco, Niccolò Lapini
+
+Wenn Sie keine weiteren Nachrichten möchten, genügt eine kurze Antwort.","Subject: Lunch on Fürther Straße
+
+Delivery services and nearby restaurants may already cover quite a lot. With Bella&Bona, everyone would choose for themselves from over 30 dishes, the food would arrive at the office together, and the company would receive just one monthly invoice, including documents for payroll accounting.
+
+In case not everyone is in the office every day: orders are placed only for office days, and the company pays only for what is ordered.
+
+Would that be a useful addition to the options nearby for you?",Bechtle's website says locations other than Neckarsulm offer delivery services or restaurants nearby.,corrected,"Unsupported claim about uncoordinated catering, ""Testportionen"" offer repeated step 1, present tense implied delivery, and the website's delivery options went unaddressed.","Mittagessen in der Fürther Straße
+Wenn Mitarbeitende im Büro sind, läuft die Verpflegung oft unkoordiniert ab, da jeder separat bestellt oder unterwegs ist.
+
+Bei unserem Modell bestellen alle über eine gemeinsame Plattform und Sie erhalten am Monatsende nur eine einzige übersichtliche Rechnung.
+
+Dürfen wir Ihnen dazu einmal einige Testportionen direkt ins Büro in Nürnberg liefern?",Nürnberg,nuernberg:bechtle.com
+nuernberg:bechtle.com:4,draft,Bechtle AG,Uwe Dittrich,Geschäftsführer (managing director) Bechtle IT-Systemhaus Nürnberg,4,9,linkedin_message,order together instead of alone,,"Guten Tag Uwe Dittrich, Könnten wir kommende Woche kurz abstimmen, ob eine gemeinsame Essensbestellung für Ihr Team in Nürnberg organisatorisch Entlastung bringt?",Could we briefly discuss next week whether a joint food order would make organisation easier for your team in Nuremberg?,Bechtle IT-Systemhaus is located in Nuremberg and the recipient is its managing director.,passed,,"Könnten wir kommende Woche kurz abstimmen, ob eine gemeinsame Essensbestellung für Ihr Team in Nürnberg organisatorisch Entlastung bringt?",Nürnberg,nuernberg:bechtle.com
+nuernberg:bechtle.com:5,draft,Bechtle AG,Uwe Dittrich,Geschäftsführer (managing director) Bechtle IT-Systemhaus Nürnberg,5,14,email,order together instead of alone,Kurze Frage zum Mittagessen,"Guten Tag Uwe Dittrich,
+
+falls das Thema Mittagessen nicht bei Ihnen liegt, möchte ich Sie damit nicht weiter beschäftigen.
+
+Wer wäre in Ihrem Haus die richtige Ansprechperson dafür?
+
+Viele Grüße
+[Ihr Name]
+Bella&Bona
+
+Bella & Bona GmbH, Kapellenstraße 12, 85622 Feldkirchen, Amtsgericht München HRB 241190, Geschäftsführer: Matteo Cricco, Niccolò Lapini
+
+Wenn Sie keine weiteren Nachrichten möchten, genügt eine kurze Antwort.","Subject: Quick question about lunch
+
+If the topic of lunch does not sit with you, I don't want to take up more of your time with it.
+
+Who would be the right contact for it at your company?",The recipient is managing director of Bechtle IT-Systemhaus Nürnberg.,corrected,"Awkward wording, and the email did not end with its single question.","Kurze Frage zum Mittagessen
+Falls das Thema Verpflegung bei Ihnen aktuell intern anders geregelt ist, passt jemand anderes aus Ihrem Haus besser als Ansprechpartner?
+
+Über eine kurze Rückmeldung würde ich mich freuen.",Nürnberg,nuernberg:bechtle.com
+nuernberg:heinloth.com:1,draft,Heinloth Transport GmbH,Lea Schroll,HR contact (Human Resources),1,1,email,order together instead of alone,Gemeinsames Mittagessen bei Heinloth Transport,"Guten Tag Lea Schroll,
+
+am Standort Roth ist eine neue Leichtbauhalle in Betrieb gegangen, mit der die Logistikaktivitäten ausgebaut werden. Das ist ein guter Anlass, über das Mittagessen zu sprechen, denn eine eigene Kantine gibt es bei Ihnen nicht.
+
+Wir von Bella&Bona liefern jeden Morgen frisch gekochte Gerichte in Mehrwegschalen ins Büro und stellen dafür eine monatliche Rechnung. In Ihrer Region liefern wir noch nicht, möchten dort aber starten und suchen die ersten Unternehmen, die unser Essen kostenlos und unverbindlich probieren.
+
+Wäre eine solche Kostprobe für Sie interessant?
+
+Viele Grüße
+[Ihr Name]
+Bella&Bona
+
+Bella & Bona GmbH, Kapellenstraße 12, 85622 Feldkirchen, Amtsgericht München HRB 241190, Geschäftsführer: Matteo Cricco, Niccolò Lapini
+
+Ihren Namen habe ich aus öffentlich zugänglichen Quellen. Wenn Sie keine weiteren Nachrichten möchten, genügt eine kurze Antwort.","A new lightweight hall has gone into operation at the Roth site, expanding logistics activities. That is a good occasion to talk about lunch, since you do not have your own canteen.
+
+At Bella&Bona, we deliver freshly cooked dishes to the office every morning in reusable bowls and send one monthly invoice. We do not deliver in your region yet, but we would like to start there and are looking for the first companies to try our food free of charge and without obligation.
+
+Would a tasting like this be of interest to you?",A new lightweight hall was commissioned at the Roth site to expand logistics activities; there is no company canteen.,corrected,"Narrated research, invented many hands and everyone ordering alone, and did not clearly say we want to start in the region.; ""Laut Ihrer Website"" narrates the research; only the result should be stated.","Gemeinsames Mittagessen bei Heinloth Transport
+ich habe gesehen, dass Sie bei Heinloth Transport in Roth eine neue Leichtbauhalle in Betrieb genommen haben, um die Logistikaktivitäten zu erweitern. Wenn bald viele Hände gemeinsam anpacken, stellt sich oft die Frage nach der Verpflegung, da Sie laut Ihrer Website keine eigene Kantine haben und bisher jeder für sich bestellt oder isst.
+
+Wir von Bella&Bona möchten genau hier ansetzen und das ändern, indem wir frisch gekochte Gerichte in Mehrwegschalen direkt ins Büro liefern und über eine monatliche Sammelrechnung abrechnen. Da wir in Ihrer Region bisher noch nicht aktiv sind, suchen wir gerade die ersten Unternehmen, die unser Essen kostenlos und unverbindlich ausprobieren möchten.
+
+Hätte das für Ihr Team in Roth prinzipiell einen Reiz?",Nürnberg,nuernberg:heinloth.com
+nuernberg:heinloth.com:2,draft,Heinloth Transport GmbH,Lea Schroll,HR contact (Human Resources),2,3,linkedin_request,order together instead of alone,,"Guten Tag Lea Schroll, bei Heinloth in Roth ist eine neue Leichtbauhalle in Betrieb. Wir möchten mit Büro-Mittagessen in Ihrer Region starten und ich würde mich gern vernetzen.","A new lightweight hall is in operation at Heinloth in Roth. We would like to start offering office lunches in your region, and I would be glad to connect.",A new lightweight hall was commissioned at the Roth site.,corrected,"Started with a greeting, used an empty profile phrase and gave no concrete company reason; read like a partner pitch.","Hallo, ich bin auf Ihr Profil aufmerksam geworden, weil Sie bei Heinloth Transport im HR-Bereich tätig sind und wir gerade die ersten Partner für unsere Essenslieferungen in Roth suchen.",Nürnberg,nuernberg:heinloth.com
+nuernberg:heinloth.com:3,draft,Heinloth Transport GmbH,Lea Schroll,HR contact (Human Resources),3,6,email,order together instead of alone,Mittagessen ohne eigene Kantine in Roth,"Guten Tag Lea Schroll,
+
+Küchen sind bei Ihnen vorhanden, und Bäcker und Restaurants liegen in der Nähe. Unser Angebot würde den Weg und das Kochen sparen: Ihre Mitarbeitenden würden täglich per App oder Browser aus über 30 Gerichten wählen, auch vegetarisch, vegan und glutenfrei.
+
+Falls nicht alle jeden Tag im Büro sind: Bestellt wird nur an Bürotagen, und das Unternehmen zahlt nur, was bestellt wird. Wie viel es pro Gericht dazugibt, entscheidet es selbst.
+
+Könnte das Ihr Angebot aus Kaffee und Obst sinnvoll ergänzen?
+
+Viele Grüße
+[Ihr Name]
+Bella&Bona
+
+Bella & Bona GmbH, Kapellenstraße 12, 85622 Feldkirchen, Amtsgericht München HRB 241190, Geschäftsführer: Matteo Cricco, Niccolò Lapini
+
+Wenn Sie keine weiteren Nachrichten möchten, genügt eine kurze Antwort.","You have kitchens available, and there are bakeries and restaurants nearby. Our offer would save the trip and the cooking: your employees would choose daily, by app or browser, from more than 30 dishes, including vegetarian, vegan and gluten-free ones.
+
+In case not everyone is in the office every day: orders are only placed on office days, and the company only pays for what is ordered. It decides for itself how much it contributes per dish.
+
+Could this be a useful addition to your coffee and fruit?","The website says kitchens are available, bakeries and restaurants are nearby, there is no canteen, and free coffee and fruit are provided.",corrected,"Speculated that nobody eats together, overpromised shared meals, implied current local delivery, narrated the website lookup and repeated step 1.","Mittagessen ohne eigene Kantine in Roth
+Sie erwähnen auf Ihrer Website, dass eigene Küchen zur Verfügung stehen und nahegelegene Bäcker und Restaurants erreichbar sind, aber eine eigene Kantine fehlt. Das führt im Alltag oft dazu, dass sich jeder einzeln etwas organisiert und am Ende niemand gemeinsam an einem Tisch sitzt.
+
+Mit unserem Modell bestellen Ihre Mitarbeitenden täglich genau dann, wenn sie im Büro sind, und wir liefern alles gesammelt an. So essen alle gemeinsam, ohne dass Sie eine eigene Küche oder einen Koch betreiben müssen.
+
+Könnten Sie sich vorstellen, das in den kommenden Wochen einmal unverbindlich zu testen?",Nürnberg,nuernberg:heinloth.com
+nuernberg:heinloth.com:4,draft,Heinloth Transport GmbH,Lea Schroll,HR contact (Human Resources),4,9,linkedin_message,order together instead of alone,,"Guten Tag Lea Schroll, mich würde interessieren, wie das Mittagessen in Roth bei Ihnen meist abläuft: Nutzen Ihre Mitarbeitenden eher die Küchen oder eher die Bäcker und Restaurants in der Nähe?","I would be interested to know how lunch usually works for you in Roth: do your employees tend to use the kitchens, or rather the bakeries and restaurants nearby?",The website says kitchens are available and bakeries and restaurants are nearby.,corrected,Awkward and vague question about discussing a process; repeated the missing canteen point again.,"Könnten wir für die Teams in Roth, die keine eigene Kantine haben, einmal ganz unverbindlich den Ablauf unseres Mittagessens durchsprechen?",Nürnberg,nuernberg:heinloth.com
+nuernberg:heinloth.com:5,draft,Heinloth Transport GmbH,Lea Schroll,HR contact (Human Resources),5,14,email,order together instead of alone,Kurze Frage zu Heinloth Transport,"Guten Tag Lea Schroll,
+
+falls das Mittagessen in Roth für Sie gerade kein Thema ist, ist das völlig in Ordnung.
+
+Ist vielleicht jemand anderes im Haus dafür die richtige Ansprechperson?
+
+Viele Grüße
+[Ihr Name]
+Bella&Bona
+
+Bella & Bona GmbH, Kapellenstraße 12, 85622 Feldkirchen, Amtsgericht München HRB 241190, Geschäftsführer: Matteo Cricco, Niccolò Lapini
+
+Wenn Sie keine weiteren Nachrichten möchten, genügt eine kurze Antwort.","If lunch in Roth is not a topic for you right now, that is completely fine.
+
+Is perhaps someone else in the company the right contact for this?",The company has a site in Roth.,corrected,Did not end with a question about another contact and included a closing formula.; The email had no paragraphs; added a blank line.,"Kurze Frage zu Heinloth Transport
+falls das Thema Mittagessen und Verpflegung aktuell intern bei Ihnen gar nicht ansteht oder jemand anderes im Haus dafür zuständig ist, geben Sie mir gerne einen kurzen Hinweis. 
+
+Ich wünsche Ihnen eine gute restliche Woche.",Nürnberg,nuernberg:heinloth.com
+nuernberg:umweltbank.de:1,draft,UmweltBank AG,Julia Wälzlein,Personalleiterin und Prokuristin (head of HR),1,1,email,existing meal subsidy,UmweltBank AG: Mittagessen im Büro,"Guten Tag Julia Wälzlein,
+
+bei der UmweltBank AG unterstützt der Verpflegungszuschuss bereits die Mitarbeitenden im Alltag. Daraus lässt sich mit frischen Gerichten direkt vor Ort ein gemeinsames Mittagessen im Team gestalten.
+
+Wir planen unseren Start in Nürnberg und suchen aktuell die ersten Unternehmen für ein unverbindliches Probieressen. Die Gerichte werden jeden Morgen frisch gekocht und in Mehrwegschalen geliefert.
+
+Wäre ein kostenloses Testessen für Ihre Teams in Nürnberg grundsätzlich passend?
+
+Viele Grüße
+[Ihr Name]
+Bella&Bona
+
+Bella & Bona GmbH, Kapellenstraße 12, 85622 Feldkirchen, Amtsgericht München HRB 241190, Geschäftsführer: Matteo Cricco, Niccolò Lapini
+
+Ihren Namen habe ich aus öffentlich zugänglichen Quellen. Wenn Sie keine weiteren Nachrichten möchten, genügt eine kurze Antwort.","Subject: UmweltBank AG: Lunch at the office
+
+At UmweltBank AG, the meal subsidy already supports employees in their everyday lives. With fresh dishes right on site, this can be turned into a shared team lunch.
+
+We are planning our launch in Nuremberg and are currently looking for the first companies for a no-obligation tasting. The dishes are cooked fresh every morning and delivered in reusable containers.
+
+Would a free test meal for your teams in Nuremberg be suitable in principle?",UmweltBank AG already offers employees a meal subsidy (up to 60 euros per month).,corrected,"""Next week"" was an invented timeline; we do not deliver in Nuremberg yet and the brief promises no tasting date.","UmweltBank AG: Mittagessen im Büro
+Bei der UmweltBank AG unterstützt der Verpflegungszuschuss bereits die Mitarbeitenden im Alltag. Daraus lässt sich mit frischen Gerichten direkt vor Ort ein gemeinsames Mittagessen im Team gestalten.
+
+Wir planen unseren Start in Nürnberg und suchen aktuell die ersten Unternehmen für ein unverbindliches Probieressen. Die Gerichte werden jeden Morgen frisch gekocht und in Mehrwegschalen geliefert.
+
+Wäre ein kostenloses Testessen für Ihre Teams in Nürnberg kommende Woche grundsätzlich passend?",Nürnberg,nuernberg:umweltbank.de
+nuernberg:umweltbank.de:2,draft,UmweltBank AG,Julia Wälzlein,Personalleiterin und Prokuristin (head of HR),2,3,linkedin_request,existing meal subsidy,,"Guten Tag Julia Wälzlein, bei der UmweltBank AG gibt es bereits einen Verpflegungszuschuss. Zum Thema Mittagessen im Büro würde ich mich gern mit Ihnen vernetzen.",UmweltBank AG already has a meal subsidy. I would be glad to connect with you on the topic of lunch at the office.,UmweltBank AG already offers a meal subsidy.,corrected,"Had a greeting, described the research, pluralised the single job ad, and gave a vague, sales-like reason unrelated to lunch.","Hallo, ich habe gesehen, dass Sie bei der UmweltBank AG unter anderem Spezialisten für das Online-Banking suchen, und würde mich gerne zu modernen Benefits austauschen.",Nürnberg,nuernberg:umweltbank.de
+nuernberg:umweltbank.de:3,draft,UmweltBank AG,Julia Wälzlein,Personalleiterin und Prokuristin (head of HR),3,6,email,existing meal subsidy,Gemeinsames Essen bei der UmweltBank AG,"Guten Tag Julia Wälzlein,
+
+falls nicht alle jeden Tag im Büro sind: Bei uns bestellen Mitarbeitende nur an den Tagen, an denen sie vor Ort sind. Das Unternehmen zahlt nur für die tatsächlichen Bestellungen.
+
+Dabei wählen alle Beteiligten täglich aus über dreißig verschiedenen Gerichten aus. Eine eigene Küche ist für diesen Ablauf im Büro nicht erforderlich.
+
+Können wir uns dazu kurz austauschen?
+
+Viele Grüße
+[Ihr Name]
+Bella&Bona
+
+Bella & Bona GmbH, Kapellenstraße 12, 85622 Feldkirchen, Amtsgericht München HRB 241190, Geschäftsführer: Matteo Cricco, Niccolò Lapini
+
+Wenn Sie keine weiteren Nachrichten möchten, genügt eine kurze Antwort.","Subject: Shared meals at UmweltBank AG
+
+In case not everyone is in the office every day: with us, employees only order on the days they are on site. The company pays only for actual orders.
+
+Everyone chooses daily from over thirty different dishes. No in-house kitchen is needed for this at the office.
+
+Could we briefly talk about this?","The work model is unknown, so office attendance is only raised conditionally.",corrected,"Stated the unknown work model as fact. Also removed the unsupported word ""transparent"".","Gemeinsames Essen bei der UmweltBank AG
+Da nicht alle Mitarbeitenden an denselben Tagen im Büro sind, bestellen die Teams bei uns ohnehin nur an den Tagen, an denen sie vor Ort anwesend sind. Das Unternehmen zahlt transparent nur für die tatsächlichen Bestellungen.
+
+Dabei wählen alle Beteiligten täglich aus über dreißig verschiedenen Gerichten aus. Eine eigene Küche ist für diesen Ablauf im Büro nicht erforderlich.
+
+Können wir uns dazu kurz austauschen?",Nürnberg,nuernberg:umweltbank.de
+nuernberg:umweltbank.de:4,draft,UmweltBank AG,Julia Wälzlein,Personalleiterin und Prokuristin (head of HR),4,9,linkedin_message,existing meal subsidy,,"Guten Tag Julia Wälzlein, eine kurze Frage zum Verpflegungszuschuss bei der UmweltBank AG: Spielt dabei auch das Mittagessen im Büro schon eine Rolle, oder organisiert sich das jeder selbst?","A quick question about the meal subsidy at UmweltBank AG: does lunch at the office already play a part in it, or does everyone sort that out themselves?",UmweltBank AG offers a meal subsidy; how lunch is organised is unknown.,corrected,"Largely repeated the first email's tasting question and was awkwardly worded; replaced with a new, concrete question.","Könnten wir bei der UmweltBank AG in Nürnberg einmal unverbindlich testen, ob ein frisch gekochtes Mittagessen für Ihre Teams eine passende Ergänzung zum bestehenden Zuschuss wäre?",Nürnberg,nuernberg:umweltbank.de
+nuernberg:umweltbank.de:5,draft,UmweltBank AG,Julia Wälzlein,Personalleiterin und Prokuristin (head of HR),5,14,email,existing meal subsidy,Kurze Nachfrage zur Verpflegung,"Guten Tag Julia Wälzlein,
+
+falls das Thema Verpflegung bei Ihnen aktuell nicht ansteht, ist das völlig in Ordnung.
+
+Gibt es vielleicht jemand anderen im Haus, an den ich mich dazu wenden darf?
+
+Viele Grüße
+[Ihr Name]
+Bella&Bona
+
+Bella & Bona GmbH, Kapellenstraße 12, 85622 Feldkirchen, Amtsgericht München HRB 241190, Geschäftsführer: Matteo Cricco, Niccolò Lapini
+
+Wenn Sie keine weiteren Nachrichten möchten, genügt eine kurze Antwort.","Subject: Quick follow-up on employee meals
+
+If meals are not on your agenda at the moment, that is completely fine.
+
+Is there perhaps someone else in the company I may contact about this?",The recipient is head of HR; the subsidy relates to employee meals.,corrected,"No paragraphs, no closing question, and it did not actually ask whether someone else is the right contact.","Kurze Nachfrage zur Verpflegung
+Falls das Thema Verpflegung bei Ihnen aktuell nicht ansteht oder jemand anderes im Haus dafür zuständig ist, geben Sie mir gerne einen kurzen Hinweis. Danke.",Nürnberg,nuernberg:umweltbank.de
+nuernberg:brodos.com:1,draft,Brodos AG,Stefan Vitzithum,Vorstandsvorsitzender (CEO),1,1,email,pay only for office days,Mittagessen für die Brodos AG in Baiersdorf,"Guten Tag Stefan Vitzithum,
+
+laut Ihren Stellenanzeigen vertreibt die Brodos AG Mobilfunk, Technik und Elektronik über Fachhandelspartner. Deshalb schreibe ich Ihnen zum Mittagessen für Ihr Team in Baiersdorf.
+
+Bella&Bona liefert in Ihrer Region noch nicht, wir möchten dort aber starten. Dafür suchen wir die ersten Unternehmen, die unser Mittagessen fürs Büro kostenlos und unverbindlich probieren möchten.
+
+Wäre eine solche Kostprobe für die Brodos AG interessant?
+
+Viele Grüße
+[Ihr Name]
+Bella&Bona
+
+Bella & Bona GmbH, Kapellenstraße 12, 85622 Feldkirchen, Amtsgericht München HRB 241190, Geschäftsführer: Matteo Cricco, Niccolò Lapini
+
+Ihren Namen habe ich aus öffentlich zugänglichen Quellen. Wenn Sie keine weiteren Nachrichten möchten, genügt eine kurze Antwort.","Subject: Lunch for Brodos AG in Baiersdorf
+
+According to your job ads, Brodos AG sells mobile, technology and electronics products through specialist retail partners. That is why I am writing to you about lunch for your team in Baiersdorf.
+
+Bella&Bona does not deliver in your region yet, but we would like to start there. For this we are looking for the first companies that would like to try our office lunch free of charge and without obligation.
+
+Would such a tasting be of interest to Brodos AG?","According to its job ads, Brodos AG sells mobile, technology and electronics products through specialist retail partners.",corrected,"Invented job ad focus on organisation, asserted flexible hours, promised a test phase instead of a free tasting, not openly stating no delivery yet.","Mittagessen für die Brodos AG in Baiersdorf
+Bei der Brodos AG in Baiersdorf schreiben Sie in Stellenanzeigen wie für den Tender Manager gerade das Thema Organisation groß. Wenn Teams im Büro zusammenkommen, ist gutes Essen oft ein Punkt, der im Alltag viel Aufwand bedeutet.
+
+Wir planen, unseren Mittagessen Service bald auch in Ihrer Region zu starten und suchen dafür passende Unternehmen. Da bei flexiblen Bürozeiten oft schwer planbar ist, wer vor Ort ist, zahlen Sie bei uns ausschließlich für die Portionen, die tatsächlich bestellt werden.
+
+Wäre eine kostenlose Testphase für Ihr Team in den kommenden Wochen grundsätzlich interessant?",Nürnberg,nuernberg:brodos.com
+nuernberg:brodos.com:2,draft,Brodos AG,Stefan Vitzithum,Vorstandsvorsitzender (CEO),2,3,linkedin_request,pay only for office days,,"Guten Tag Stefan Vitzithum, wir möchten mit Mittagessen fürs Büro in der Region um Baiersdorf starten, wo die Brodos AG sitzt. Ich würde mich gern mit Ihnen vernetzen.","We would like to start offering office lunch in the region around Baiersdorf, where Brodos AG is based. I would be glad to connect with you.",Brodos AG is located in Baiersdorf.,corrected,"Started with a greeting, described the act of looking ('ich sehe'), used the role as the hook and gave no concrete reason.","Guten Tag, ich sehe, dass Sie bei der Brodos AG als Vorstandsvorsitzender tätig sind, und würde mich gerne zu flexiblen Verpflegungsmodellen austauschen.",Nürnberg,nuernberg:brodos.com
+nuernberg:brodos.com:3,draft,Brodos AG,Stefan Vitzithum,Vorstandsvorsitzender (CEO),3,6,email,pay only for office days,Mittagessen flexibel nach Office-Tagen richten,"Guten Tag Stefan Vitzithum,
+
+falls in Ihrem Unternehmen nicht alle Mitarbeitenden jeden Tag im Büro sind, lässt sich die Verpflegung oft nur schwer im Voraus planen. Unsere Gerichte werden täglich in eigenen Küchen gekocht und direkt in Mehrwegschalen geliefert.
+
+Da die Bestellung komplett digital über App oder Browser läuft, wählt jeder nur an den tatsächlichen Präsenztagen selbst aus. Sie als Unternehmen tragen dabei nur die Kosten für die wirklich bestellten Portionen.
+
+Klingt dieses Modell für den Arbeitsalltag in Ihrem Haus passend?
+
+Viele Grüße
+[Ihr Name]
+Bella&Bona
+
+Bella & Bona GmbH, Kapellenstraße 12, 85622 Feldkirchen, Amtsgericht München HRB 241190, Geschäftsführer: Matteo Cricco, Niccolò Lapini
+
+Wenn Sie keine weiteren Nachrichten möchten, genügt eine kurze Antwort.","Subject: Adapting lunch flexibly to office days
+
+If not all employees at your company are in the office every day, catering is often hard to plan in advance. Our dishes are cooked daily in our own kitchens and delivered directly in reusable containers.
+
+Since ordering is fully digital via app or browser, everyone chooses for themselves only on the days they are actually in the office. As a company, you only bear the cost of the portions actually ordered.
+
+Does this model sound suitable for everyday work at your company?","Work model is possibly hybrid (uncertain, so phrased conditionally).",passed,,"Mittagessen flexibel nach Office-Tagen richten
+Falls in Ihrem Unternehmen nicht alle Mitarbeitenden jeden Tag im Büro sind, lässt sich die Verpflegung oft nur schwer im Voraus planen. Unsere Gerichte werden täglich in eigenen Küchen gekocht und direkt in Mehrwegschalen geliefert.
+
+Da die Bestellung komplett digital über App oder Browser läuft, wählt jeder nur an den tatsächlichen Präsenztagen selbst aus. Sie als Unternehmen tragen dabei nur die Kosten für die wirklich bestellten Portionen.
+
+Klingt dieses Modell für den Arbeitsalltag in Ihrem Haus passend?",Nürnberg,nuernberg:brodos.com
+nuernberg:brodos.com:4,draft,Brodos AG,Stefan Vitzithum,Vorstandsvorsitzender (CEO),4,9,linkedin_message,pay only for office days,,"Guten Tag Stefan Vitzithum, wie ist das Mittagessen bei der Brodos AG in Baiersdorf derzeit gelöst? Über eine kurze Antwort würde ich mich freuen.",How is lunch currently handled at Brodos AG in Baiersdorf? I would be happy to get a short reply.,Brodos AG is located in Baiersdorf; nothing is known about food at the company.,corrected,"Started with a greeting and asserted that teams are in the office on different days, although the work model is uncertain.","Hallo, wie lösen Sie das Thema Mittagessen bei der Brodos AG, wenn die Teams an unterschiedlichen Tagen im Büro sind? Über einen kurzen Austausch dazu würde ich mich freuen.",Nürnberg,nuernberg:brodos.com
+nuernberg:brodos.com:5,draft,Brodos AG,Stefan Vitzithum,Vorstandsvorsitzender (CEO),5,14,email,pay only for office days,Richtige Ansprechperson bei der Brodos AG,"Guten Tag Stefan Vitzithum,
+
+dies ist meine letzte Nachricht zum Mittagessen bei der Brodos AG, ganz ohne Druck.
+
+Gibt es bei Ihnen jemanden, an den ich mich zu diesem Thema besser wenden sollte?
+
+Viele Grüße
+[Ihr Name]
+Bella&Bona
+
+Bella & Bona GmbH, Kapellenstraße 12, 85622 Feldkirchen, Amtsgericht München HRB 241190, Geschäftsführer: Matteo Cricco, Niccolò Lapini
+
+Wenn Sie keine weiteren Nachrichten möchten, genügt eine kurze Antwort.","Subject: The right contact at Brodos AG
+
+This is my last message about lunch at Brodos AG, with no pressure at all.
+
+Is there someone at your company I should rather contact about this topic?",The recipient is at Brodos AG; it is unclear who handles lunch.,corrected,"The email did not end with a question, as required.","Richtige Ansprechperson bei der Brodos AG
+Da ich mir nicht sicher bin, ob das Thema Verpflegung bei Ihnen im Vorstand direkt liegt oder an anderer Stelle betreut wird, frage ich kurz nach.
+
+Falls eine andere Person bei der Brodos AG für diesen Bereich zuständig ist, geben Sie mir gerne einen kurzen Hinweis.
+
+Vielen Dank für Ihre Zeit.",Nürnberg,nuernberg:brodos.com
+nuernberg:noris.de:1,draft,noris network AG,Ingo Kraupa,Vorstand (CEO),1,1,email,lunch without a kitchen,noris network AG und das Mittagessen,"Guten Tag Ingo Kraupa,
+
+noris network betreibt hochsichere Rechenzentren und bietet Colocation, Netzwerk und Sicherheit, Cloud sowie Managed IT Services an. Gutes Mittagessen im Büro ist auch ohne eigene Küche möglich: Wir von Bella&Bona kochen jeden Morgen frisch und liefern in Mehrwegschalen.
+
+In Ihrer Region liefern wir noch nicht, möchten dort aber starten. Dafür suchen wir die ersten Unternehmen, die unser Essen kostenlos und unverbindlich probieren.
+
+Hätten Sie Interesse an einer solchen Kostprobe?
+
+Viele Grüße
+[Ihr Name]
+Bella&Bona
+
+Bella & Bona GmbH, Kapellenstraße 12, 85622 Feldkirchen, Amtsgericht München HRB 241190, Geschäftsführer: Matteo Cricco, Niccolò Lapini
+
+Ihren Namen habe ich aus öffentlich zugänglichen Quellen. Wenn Sie keine weiteren Nachrichten möchten, genügt eine kurze Antwort.","Subject: noris network AG and lunch
+
+noris network operates high-security data centres and offers colocation, network and security, cloud and managed IT services. A good lunch at the office is possible even without your own kitchen: we at Bella&Bona cook fresh every morning and deliver in reusable containers.
+
+We don't deliver in your region yet, but we would like to start there. For that, we are looking for the first companies to try our food free of charge and without obligation.
+
+Would you be interested in such a tasting?","noris network operates high-security data centres and offers colocation, network and security, cloud and managed IT services.",corrected,"Unsupported claim about teams' needs, implied missing kitchen, no paragraphs; lunch call replaced with the free tasting offer.","noris network AG und das Mittagessen
+Als IT-Dienstleister betreibt noris network hochsichere Rechenzentren und bietet Cloud- sowie Managed Services in Nürnberg. Für solche Teams ist eine gute Verpflegung im Büro wichtig, auch wenn es vor Ort keine eigene Küche gibt. Wir möchten unseren Service in Ihrer Region starten und laden Sie zu einem kostenlosen und unverbindlichen Probieren ein. Hätten Sie in den kommenden Wochen Zeit für ein kurzes Gespräch dazu?",Nürnberg,nuernberg:noris.de
+nuernberg:noris.de:2,draft,noris network AG,Ingo Kraupa,Vorstand (CEO),2,3,linkedin_request,lunch without a kitchen,,"Guten Tag Ingo Kraupa, noris network sitzt in Nürnberg, wo wir mit Mittagessen fürs Büro starten möchten. Deshalb würde ich mich gern mit Ihnen vernetzen.","noris network is based in Nuremberg, where we would like to start offering office lunches. That is why I would like to connect with you.",noris network is located in Nuremberg.,corrected,"Started with a greeting, used 'ich sehe', pitched, asked the CEO for another contact, and omitted that we want to start there.","Hallo, ich sehe, dass noris network in Nürnberg hochsichere Rechenzentren und IT-Services betreibt und suche den passenden Kontakt für die Mittagsversorgung ohne eigene Küche.",Nürnberg,nuernberg:noris.de
+nuernberg:noris.de:3,draft,noris network AG,Ingo Kraupa,Vorstand (CEO),3,6,email,lunch without a kitchen,Mittagessen bei noris network,"Guten Tag Ingo Kraupa,
+
+falls bei noris network nicht alle jeden Tag im Büro sind: Bei unserem Modell bestellen Mitarbeitende nur an ihren Bürotagen, und das Unternehmen zahlt nur, was bestellt wird.
+
+Zur Wahl stünden täglich über 30 Gerichte per App oder Browser, auch vegan, vegetarisch und glutenfrei. Eine eigene Küche wäre dafür nicht nötig.
+
+Wäre das ein passendes Modell für Ihren Standort in Nürnberg?
+
+Viele Grüße
+[Ihr Name]
+Bella&Bona
+
+Bella & Bona GmbH, Kapellenstraße 12, 85622 Feldkirchen, Amtsgericht München HRB 241190, Geschäftsführer: Matteo Cricco, Niccolò Lapini
+
+Wenn Sie keine weiteren Nachrichten möchten, genügt eine kurze Antwort.","Subject: Lunch at noris network
+
+In case not everyone at noris network is in the office every day: with our model, employees order only on their office days, and the company pays only for what is ordered.
+
+There would be more than 30 dishes to choose from each day via app or browser, including vegan, vegetarian and gluten-free. You would not need your own kitchen for this.
+
+Would that be a suitable model for your site in Nuremberg?",noris network is located in Nuremberg; its work model is unknown.,corrected,"Stated an assumption about work model as likely, implied current delivery, and had no paragraphs.","Mittagessen bei noris network
+Da bei noris network vermutlich nicht alle Mitarbeitenden jeden Tag im Büro sind, passt unser System gut zu flexiblen Anwesenheiten. Ihre Teams wählen täglich aus über 30 Gerichten per App, die morgens frisch gekocht und in Mehrwegschalen geliefert werden. Sie zahlen nur für die tatsächlich bestellten Portionen und benötigen dafür keine eigene Küche im Unternehmen. Wäre das ein passendes Modell für Ihren Standort in Nürnberg?",Nürnberg,nuernberg:noris.de
+nuernberg:noris.de:4,draft,noris network AG,Ingo Kraupa,Vorstand (CEO),4,9,linkedin_message,lunch without a kitchen,,"Guten Tag Ingo Kraupa, wie ist das Mittagessen bei noris network in Nürnberg derzeit geregelt? Ich frage, weil wir für den Start in Ihrer Region noch erste Unternehmen suchen, die unser Essen kostenlos und unverbindlich probieren möchten.","How is lunch currently organised at noris network in Nuremberg? I'm asking because, for our start in your region, we are still looking for first companies that would like to try our food free of charge and without obligation.",noris network is located in Nuremberg; its website information about food is unknown.,corrected,"Started with a greeting, implied delivery to their office, added unsupported 'soon', repeated earlier points, and did not ask openly about lunch.","Hallo, wir starten bald in Nürnberg und liefern frisch gekochtes Mittagessen in Mehrwegschalen direkt ins Büro von noris network, auch ohne eigene Küche. Ist das Thema Verpflegung aktuell für Sie relevant?",Nürnberg,nuernberg:noris.de
+nuernberg:noris.de:5,draft,noris network AG,Ingo Kraupa,Vorstand (CEO),5,14,email,lunch without a kitchen,Kurze Frage zu noris network,"Guten Tag Ingo Kraupa,
+
+ich möchte Sie nicht drängen, und vielleicht liegt das Thema Mittagessen bei noris network auch gar nicht bei Ihnen.
+
+Gibt es jemand anderen, an den ich mich dafür wenden sollte?
+
+Viele Grüße
+[Ihr Name]
+Bella&Bona
+
+Bella & Bona GmbH, Kapellenstraße 12, 85622 Feldkirchen, Amtsgericht München HRB 241190, Geschäftsführer: Matteo Cricco, Niccolò Lapini
+
+Wenn Sie keine weiteren Nachrichten möchten, genügt eine kurze Antwort.","Subject: Quick question about noris network
+
+I don't want to push you, and perhaps the topic of lunch at noris network doesn't sit with you at all.
+
+Is there someone else I should contact about it?",The recipient is CEO of noris network.,corrected,"No paragraphs, repeated the tasting pitch, unclear wording about who 'looks after the team', and final question did not ask about another contact.","Kurze Frage zu noris network
+Wir suchen in Nürnberg die ersten Unternehmen, die unser Mittagessen ohne eigene Küche kostenlos testen möchten. Falls Sie nicht die richtige Ansprechperson dafür sind, freue ich mich über einen kurzen Hinweis, wer das Team stattdessen betreut. Passt das für Sie?",Nürnberg,nuernberg:noris.de
+nuernberg:onlineprinters.de:1,draft,Onlineprinters GmbH,Sascha Krines,Geschäftsführer (Group CEO),1,1,email,growing team or site,Mittagessen bei Onlineprinters,"Guten Tag Sascha Krines,
+
+Onlineprinters baut den Bereich AI & Engineering aus. Mit einem wachsenden Team stellt sich oft auch die Frage, wie das Mittagessen im Büro geregelt wird.
+
+Wir kochen jeden Morgen frisch und liefern das Essen in Mehrwegschalen ins Büro. In Ihrer Region liefern wir noch nicht, möchten dort aber starten und suchen die ersten Unternehmen, die unser Essen kostenlos und unverbindlich probieren möchten.
+
+Wie ist die Verpflegung bei Ihnen derzeit geplant?
+
+Viele Grüße
+[Ihr Name]
+Bella&Bona
+
+Bella & Bona GmbH, Kapellenstraße 12, 85622 Feldkirchen, Amtsgericht München HRB 241190, Geschäftsführer: Matteo Cricco, Niccolò Lapini
+
+Ihren Namen habe ich aus öffentlich zugänglichen Quellen. Wenn Sie keine weiteren Nachrichten möchten, genügt eine kurze Antwort.","Subject: Lunch at Onlineprinters
+
+Onlineprinters is building out its AI & Engineering department. With a growing team, the question of how lunch at the office is handled often comes up too.
+
+We cook fresh every morning and deliver the food to the office in reusable bowls. We do not deliver in your region yet, but we would like to start there and are looking for the first companies that would like to try our food free of charge and without obligation.
+
+How are meals currently planned at your company?","The AI & Engineering department is being built out, according to a headquarters software developer job ad.",corrected,"Described our searching, asserted hybrid work, unclear that we do not yet deliver there, and did not ask openly how food is arranged.","Mittagessen bei Onlineprinters
+Ich habe gesehen, dass Sie im Headquarter nach Softwareentwicklern suchen und Ihr Engineering-Team ausbauen. Falls bei Ihnen im hybriden Modell nicht alle Mitarbeitenden jeden Tag im Büro sind, stellt sich oft die Frage nach der gemeinsamen Verpflegung vor Ort.
+
+Wir möchten in Ihrer Region neu starten und suchen die ersten Unternehmen, die unser frisch gekochtes Mittagessen in Mehrwegschalen kostenlos und unverbindlich ausprobieren möchten.
+
+Haben Sie dazu im Team bereits Überlegungen angestellt?",Nürnberg,nuernberg:onlineprinters.de
+nuernberg:onlineprinters.de:2,draft,Onlineprinters GmbH,Sascha Krines,Geschäftsführer (Group CEO),2,3,linkedin_request,growing team or site,,"Guten Tag Sascha Krines, Onlineprinters baut den Bereich AI & Engineering aus. Zum Thema Mittagessen im Büro würde ich mich gern mit Ihnen vernetzen.",Onlineprinters is building out its AI & Engineering department. I would like to connect with you on the subject of lunch at the office.,"The AI & Engineering department is being built out, according to a headquarters software developer job ad.",corrected,"Started with a greeting and described our observing (""ich sehe"") instead of stating the fact.","Hallo, ich sehe Ihren Aufbau im Engineering bei Onlineprinters und frage mich, wie Sie das Team im Büro verpflegen.",Nürnberg,nuernberg:onlineprinters.de
+nuernberg:onlineprinters.de:3,draft,Onlineprinters GmbH,Sascha Krines,Geschäftsführer (Group CEO),3,6,email,growing team or site,Bestellen nur an Bürotagen,"Guten Tag Sascha Krines,
+
+falls nicht alle jeden Tag im Büro sind, ist bei der Verpflegung wichtig, dass kein Essen für leere Plätze bezahlt wird. Bei uns bestellen Mitarbeitende nur an den Tagen, an denen sie im Büro sind, und das Unternehmen zahlt nur, was bestellt wird.
+
+Abgerechnet wird über eine monatliche Rechnung, Unterlagen für die Lohnbuchhaltung inklusive. Eine eigene Küche ist nicht nötig.
+
+Wäre das für Onlineprinters grundsätzlich interessant?
+
+Viele Grüße
+[Ihr Name]
+Bella&Bona
+
+Bella & Bona GmbH, Kapellenstraße 12, 85622 Feldkirchen, Amtsgericht München HRB 241190, Geschäftsführer: Matteo Cricco, Niccolò Lapini
+
+Wenn Sie keine weiteren Nachrichten möchten, genügt eine kurze Antwort.","Subject: Ordering only on office days
+
+If not everyone is in the office every day, it matters for meals that no food is paid for empty seats. With us, employees order only on the days they are in the office, and the company pays only for what is ordered.
+
+Billing is one monthly invoice, including documents for payroll accounting. No kitchen of your own is needed.
+
+Would this be of interest to Onlineprinters in principle?","Work model is listed as hybrid (uncertain, so only mentioned conditionally).",corrected,"Garbled kitchen claim, unsupported growth in Fürth, sales wording, and the uncertain work model was not addressed conditionally.","Verpflegung für das wachsende Team
+Da Sie für das wachsende Team in Fürth keine eigene Küche im Büro benötigen, lässt sich das Angebot unkompliziert integrieren.
+
+Mitarbeitende bestellen nur an Tagen, an denen sie tatsächlich vor Ort sind, und Sie erhalten eine übersichtliche monatliche Sammelrechnung für die Buchhaltung.
+
+Wäre das eine praktische Ergänzung für Ihren Standort?",Nürnberg,nuernberg:onlineprinters.de
+nuernberg:onlineprinters.de:4,draft,Onlineprinters GmbH,Sascha Krines,Geschäftsführer (Group CEO),4,9,linkedin_message,growing team or site,,"Guten Tag Sascha Krines, bei unserem Mittagessen wählen Mitarbeitende täglich aus mehr als 30 Gerichten, auch vegan, vegetarisch und glutenfrei. Möchten Sie das mit Ihrem Team einmal kostenlos und unverbindlich probieren?","With our lunch, employees choose from more than 30 dishes every day, including vegan, vegetarian and gluten-free. Would you like to try it once with your team, free of charge and without obligation?","Onlineprinters GmbH; no information about food at the company, so the question is open.",corrected,"Repeated the no-kitchen point and claimed new developers in the office, which the brief does not support.","Könnten wir kurz besprechen, ob eine unkomplizierte Mittagsversorgung ohne eigene Küche für Ihre neuen Entwickler im Büro infrage kommt?",Nürnberg,nuernberg:onlineprinters.de
+nuernberg:onlineprinters.de:5,draft,Onlineprinters GmbH,Sascha Krines,Geschäftsführer (Group CEO),5,14,email,growing team or site,Kurze Nachfrage zur Verpflegung,"Guten Tag Sascha Krines,
+
+dies ist meine letzte Nachricht zum Mittagessen bei Onlineprinters, und es ist völlig in Ordnung, wenn das Thema gerade nicht passt.
+
+Gibt es bei Ihnen eine andere Ansprechperson, an die ich mich dazu wenden darf?
+
+Viele Grüße
+[Ihr Name]
+Bella&Bona
+
+Bella & Bona GmbH, Kapellenstraße 12, 85622 Feldkirchen, Amtsgericht München HRB 241190, Geschäftsführer: Matteo Cricco, Niccolò Lapini
+
+Wenn Sie keine weiteren Nachrichten möchten, genügt eine kurze Antwort.","Subject: Brief follow-up on meals
+
+This is my last message about lunch at Onlineprinters, and it is completely fine if the topic does not fit right now.
+
+Is there another contact person at your company I may approach about this?","Onlineprinters GmbH; the recipient is Group CEO, so someone else may handle the topic.",corrected,"Contained a sign-off, did not end with a single question, and lacked a clear low-pressure closing.","Kurze Nachfrage zur Verpflegung
+Ich wollte mich kurz erkundigen, ob das Thema Mittagessen für Ihr Team aktuell überhaupt relevant ist. Falls jemand anderes bei Ihnen diesen Bereich betreut, geben Sie mir gerne einen kurzen Hinweis.
+
+Viele Grüße",Nürnberg,nuernberg:onlineprinters.de
+nuernberg:peter-brehm.de:1,draft,Peter Brehm GmbH,Achim Spallek,Leiter Personalwesen (head of HR),1,1,email,lunch without a kitchen,Mittagessen bei Peter Brehm GmbH,"Guten Tag Achim Spallek,
+
+PETER BREHM entwickelt und fertigt Hüft- und Knieendoprothesen sowie individuell angepasste Implantate, mit Hauptsitz in Weisendorf. Gutes Mittagessen ist auch ohne eigene Küche möglich: Bei Bella&Bona wählen Mitarbeitende ihr Gericht per App oder Browser, und es kommt frisch gekocht in Mehrwegschalen ins Büro.
+
+In Ihrer Region liefern wir noch nicht, möchten dort aber starten. Dafür suchen wir die ersten Unternehmen, die das Essen kostenlos und unverbindlich probieren möchten. Wäre das für Sie interessant?
+
+Viele Grüße
+[Ihr Name]
+Bella&Bona
+
+Bella & Bona GmbH, Kapellenstraße 12, 85622 Feldkirchen, Amtsgericht München HRB 241190, Geschäftsführer: Matteo Cricco, Niccolò Lapini
+
+Ihren Namen habe ich aus öffentlich zugänglichen Quellen. Wenn Sie keine weiteren Nachrichten möchten, genügt eine kurze Antwort.","Subject: Lunch at Peter Brehm GmbH
+
+PETER BREHM develops and manufactures hip and knee endoprostheses and individually fitted implants, with its head office in Weisendorf. A good lunch is possible even without your own kitchen: with Bella&Bona, employees choose their dish via app or browser, and it arrives at the office freshly cooked in reusable bowls.
+
+We do not deliver in your region yet, but we would like to start there. For that, we are looking for the first companies that would like to try the food free of charge and without obligation. Would that be of interest to you?","PETER BREHM GmbH develops and manufactures hip and knee endoprostheses and individually fitted implants, with its head office in Weisendorf.",corrected,"Invented HR responsibility, role used as contact reason, typo, implied current delivery, did not openly state we want to start in the region.","Mittagessen bei Peter Brehm GmbH
+Als Leiter Personalwesen bei der Peter Brehm GmbH in Weisendorf sorgen Sie dafür, dass die Entwicklung und Herstellung von Hüft- und Knieendopersonethesen reibungslos läuft. Für das gemeinsame Mittagessen der Teams im Büro braucht es dabei keine eigene Küche, da wir frische Gerichte direkt in Mehrwegschalen liefern.
+
+Da wir in Ihrer Region gerade die ersten Unternehmen für einen kostenlosen und unverbindlichen Test suchen, wollte ich fragen, ob das für Sie infrage kommt?",Nürnberg,nuernberg:peter-brehm.de
+nuernberg:peter-brehm.de:2,draft,Peter Brehm GmbH,Achim Spallek,Leiter Personalwesen (head of HR),2,3,linkedin_request,lunch without a kitchen,,"Guten Tag Achim Spallek, PETER BREHM entwickelt Hüft- und Knieendoprothesen in Weisendorf. Zum Thema Mittagessen ohne eigene Küche würde ich mich gern mit Ihnen vernetzen.",PETER BREHM develops hip and knee endoprostheses in Weisendorf. I would like to connect with you on the topic of lunch without your own kitchen.,The company develops hip and knee endoprostheses and has its head office in Weisendorf.,corrected,Started with a greeting and gave only a vague reason instead of a concrete one from the brief.,"Hallo, ich schreibe Ihnen bezüglich einer unkomplizierten Lösung für das Mittagessen im Büro der Peter Brehm GmbH.",Nürnberg,nuernberg:peter-brehm.de
+nuernberg:peter-brehm.de:3,draft,Peter Brehm GmbH,Achim Spallek,Leiter Personalwesen (head of HR),3,6,email,lunch without a kitchen,Mittagessen ohne eigene Küche,"Guten Tag Achim Spallek,
+
+bei einem Essensangebot stellt sich schnell die Frage nach Kosten und Verwaltung. Bei Bella&Bona würde Ihr Unternehmen nur zahlen, was bestellt wird, und selbst entscheiden, wie viel es zum Essen dazugibt. Dazu käme eine monatliche Rechnung, Unterlagen für die Lohnbuchhaltung inklusive.
+
+Wie ist das Mittagessen bei Ihnen in Weisendorf heute geregelt?
+
+Viele Grüße
+[Ihr Name]
+Bella&Bona
+
+Bella & Bona GmbH, Kapellenstraße 12, 85622 Feldkirchen, Amtsgericht München HRB 241190, Geschäftsführer: Matteo Cricco, Niccolò Lapini
+
+Wenn Sie keine weiteren Nachrichten möchten, genügt eine kurze Antwort.","Subject: Lunch without your own kitchen
+
+With a food offering, the question of costs and administration quickly comes up. With Bella&Bona, your company would only pay for what is ordered and would decide for itself how much it contributes to the food. There would be one monthly invoice, including documents for payroll accounting.
+
+How is lunch currently organised at your site in Weisendorf?",The company is based in Weisendorf; nothing is known about its current food arrangements.,corrected,"Exaggerated that all organisational effort disappears, implied current delivery, unsupported generalisation, and did not ask openly about current food arrangements.","Mittagessen ohne eigene Küche
+Oft scheitert die Verpflegung im Büro an fehlenden Kochmöglichkeiten oder dem Aufwand für die Organisation. Da wir täglich über 30 frisch gekochte Gerichte direkt ins Büro liefern und Mitarbeitende nur an ihren Bürotagen bestellen, entfällt für Sie jeder organisatorische Aufwand.
+
+Hat Ihr Team derzeit überhaupt Bedarf an einer solchen Mittagsversorgung?",Nürnberg,nuernberg:peter-brehm.de
+nuernberg:peter-brehm.de:4,draft,Peter Brehm GmbH,Achim Spallek,Leiter Personalwesen (head of HR),4,9,linkedin_message,lunch without a kitchen,,"Guten Tag Achim Spallek, falls bei PETER BREHM nicht alle jeden Tag im Büro sind: Mitarbeitende würden nur an ihren Bürotagen bestellen. Wäre das für Sie beim Mittagessen ein wichtiger Punkt?",In case not everyone at PETER BREHM is in the office every day: employees would only order on their office days. Would that be an important point for you when it comes to lunch?,The work model at PETER BREHM is unknown.,corrected,"LinkedIn message had a long subject duplicating the body, and asserted-style wording about a hybrid split instead of the permitted conditional.","Kurze Frage zum Mittagessen bei Peter Brehm GmbH, falls Sie dort flexibel zwischen Büro und Homeoffice aufgeteilt sind. Lohnt sich ein kurzer Austausch dazu?
+Kurze Frage zum Mittagessen bei Peter Brehm GmbH, falls Sie dort flexibel zwischen Büro und Homeoffice aufgeteilt sind. Lohnt sich ein kurzer Austausch dazu?",Nürnberg,nuernberg:peter-brehm.de
+nuernberg:peter-brehm.de:5,draft,Peter Brehm GmbH,Achim Spallek,Leiter Personalwesen (head of HR),5,14,email,lunch without a kitchen,Mittagessen für das Team,"Guten Tag Achim Spallek,
+
+zum Mittagessen bei PETER BREHM melde ich mich ein letztes Mal, ganz ohne Druck.
+
+Ist vielleicht jemand anderes bei Ihnen dafür die richtige Ansprechperson?
+
+Viele Grüße
+[Ihr Name]
+Bella&Bona
+
+Bella & Bona GmbH, Kapellenstraße 12, 85622 Feldkirchen, Amtsgericht München HRB 241190, Geschäftsführer: Matteo Cricco, Niccolò Lapini
+
+Wenn Sie keine weiteren Nachrichten möchten, genügt eine kurze Antwort.","Subject: Lunch for the team
+
+I am getting in touch one last time about lunch at PETER BREHM, with no pressure at all.
+
+Is someone else at your company perhaps the right contact for this?",The company is PETER BREHM GmbH.,corrected,"No paragraphs, no closing question, and awkward filler about not flooding the recipient with emails.","Mittagessen für das Team
+Ich melde mich noch einmal kurz, da ich Sie nicht mit E-Mails überhäufen möchte. Falls jemand anderes bei Ihnen das Thema Verpflegung betreut, geben Sie mir gerne einen kurzen Hinweis.",Nürnberg,nuernberg:peter-brehm.de
+nuernberg:loberon.de:1,draft,LOBERON,Susanne Töpfer,Einkauf und Design (purchasing and design),1,1,email,add to the current food offer,Mittagessen bei LOBERON in Nürnberg,"Guten Tag Susanne Töpfer,
+
+auf der Website von LOBERON werden ein kostenloses Frühstück und ein Mittagsangebot genannt. Bella&Bona könnte das mit Gerichten ergänzen, die jeden Morgen in eigenen Küchen frisch gekocht und in Mehrwegschalen ins Büro geliefert werden.
+
+In Nürnberg liefern wir noch nicht, möchten dort aber starten. Dafür suchen wir die ersten Unternehmen, die das Essen kostenlos und unverbindlich probieren möchten.
+
+Wer ist bei Ihnen für das Thema Mittagessen zuständig?
+
+Viele Grüße
+[Ihr Name]
+Bella&Bona
+
+Bella & Bona GmbH, Kapellenstraße 12, 85622 Feldkirchen, Amtsgericht München HRB 241190, Geschäftsführer: Matteo Cricco, Niccolò Lapini
+
+Ihren Namen habe ich aus öffentlich zugänglichen Quellen. Wenn Sie keine weiteren Nachrichten möchten, genügt eine kurze Antwort.","Subject: Lunch at LOBERON in Nuremberg
+
+LOBERON's website mentions a free breakfast and a lunch offer. Bella&Bona could add to that with dishes that are freshly cooked every morning in our own kitchens and delivered to the office in reusable containers.
+
+We do not deliver in Nuremberg yet, but we would like to start there. For that, we are looking for the first companies that would like to try the food free of charge and without obligation.
+
+Who is responsible for lunch at your company?",LOBERON's website mentions free breakfast and a lunch offer; the company is located in Nuremberg.,corrected,"Named role as contact reason, asserted hybrid work, implied existing Nuremberg delivery, and did not ask who handles lunch.","Mittagessen bei LOBERON in Nürnberg
+ich habe gesehen, dass Sie bei LOBERON im Einkauf und Design tätig sind und auf Ihrer Website bereits ein Mittagsangebot erwähnen. Das ist für Teams im hybriden Arbeitsmodell ein wichtiger Baustein.
+
+Da wir mit Bella&Bona in Nürnberg gerade die ersten Unternehmen für unsere frischen Gerichte suchen, die wir in Mehrwegschalen direkt ins Büro liefern, möchte ich Ihnen eine kostenlose und unverbindliche Probebestellung anbieten.
+
+Können wir das einmal für Ihr Team ausprobieren?",Nürnberg,nuernberg:loberon.de
+nuernberg:loberon.de:2,draft,LOBERON,Susanne Töpfer,Einkauf und Design (purchasing and design),2,3,linkedin_request,add to the current food offer,,"Guten Tag Susanne Töpfer, bei LOBERON gibt es ein Mittagsangebot. Wir möchten mit Büro-Mittagessen von Bella&Bona in Nürnberg starten und würden uns gern vernetzen.",There is a lunch offer at LOBERON. We would like to start in Nuremberg with office lunches from Bella&Bona and would be glad to connect.,LOBERON's website mentions a lunch offer.,corrected,"Started with a greeting, used the role and described the research as the reason, and omitted that we want to start in Nuremberg.; Did not say Bella&Bona offers office lunch, so the request was unclear without the first email.","Hallo, ich habe gesehen, dass Sie bei LOBERON im Einkauf und Design arbeiten, und würde mich gerne zu Ihrem bestehenden Mittagsangebot austauschen.",Nürnberg,nuernberg:loberon.de
+nuernberg:loberon.de:3,draft,LOBERON,Susanne Töpfer,Einkauf und Design (purchasing and design),3,6,email,add to the current food offer,Ergänzung zu Ihrem Mittagsangebot bei LOBERON,"Guten Tag Susanne Töpfer,
+
+ein vorhandenes Mittagsangebot muss für Bella&Bona nicht ersetzt werden: Wir können auch eine Ergänzung sein, zum Beispiel an Tagen, die noch nicht abgedeckt sind.
+
+Falls nicht alle jeden Tag im Büro sind: Mitarbeitende bestellen nur an den Tagen, an denen sie dort sind, und das Unternehmen zahlt nur, was bestellt wird. Eine eigene Küche ist nicht nötig.
+
+Gibt es bei Ihnen Tage, an denen noch kein Mittagessen angeboten wird?
+
+Viele Grüße
+[Ihr Name]
+Bella&Bona
+
+Bella & Bona GmbH, Kapellenstraße 12, 85622 Feldkirchen, Amtsgericht München HRB 241190, Geschäftsführer: Matteo Cricco, Niccolò Lapini
+
+Wenn Sie keine weiteren Nachrichten möchten, genügt eine kurze Antwort.","Subject: An addition to your lunch offer at LOBERON
+
+An existing lunch offer does not need to be replaced for Bella&Bona: we can also be an addition, for example on days that are not yet covered.
+
+In case not everyone is in the office every day: employees only order on the days they are there, and the company only pays for what is ordered. No kitchen of your own is needed.
+
+Are there days at your company when no lunch is offered yet?",LOBERON's website mentions a lunch offer; the work model is possibly hybrid (uncertain).,corrected,"Invented that their lunch offer is laborious and limited, implied hybrid work, and overlapped with step 4.; The opening ""dafür"" referred to nothing, so the first sentence did not make clear what was meant.","Ergänzung zu Ihrem Mittagsangebot bei LOBERON
+Ihr aktuelles Mittagsangebot ist ein guter Start, allerdings ist die Organisation oft aufwendig und die Auswahl begrenzt.
+
+Bei Bella&Bona wählen die Mitarbeitenden täglich aus über 30 Gerichten, die morgens frisch gekocht werden. Da nur für die tatsächlichen Bürotage bestellt wird und das Team flexibel bleibt, lässt sich das Angebot gut ergänzen.
+
+Wäre das eine interessante Option für Ihre Tage im Büro?",Nürnberg,nuernberg:loberon.de
+nuernberg:loberon.de:4,draft,LOBERON,Susanne Töpfer,Einkauf und Design (purchasing and design),4,9,linkedin_message,add to the current food offer,,"Guten Tag Susanne Töpfer, wenn wir in Nürnberg starten, könnten Mitarbeitende bei LOBERON täglich aus über 30 Gerichten wählen, per App oder Browser, auch vegan, vegetarisch und glutenfrei. Wäre das als Ergänzung zu Ihrem Mittagsangebot interessant?","If we start in Nuremberg, employees at LOBERON could choose from more than 30 dishes every day, by app or browser, including vegan, vegetarian and gluten-free. Would that be of interest as an addition to your lunch offer?",LOBERON's website mentions a lunch offer.,corrected,"Started with a greeting, implied we already serve them, repeated step 3's cost point, and asked two questions.; ""Nach unserem Start"" presented the Nuremberg launch as certain, and ""mehr Auswahl"" implied their current offer lacks choice.","Hallo, wie zufrieden sind Sie bei LOBERON mit der aktuellen Auswahl beim Mittagessen? Bei uns wählen Mitarbeitende täglich aus über 30 frisch gekochten Gerichten per App, und Sie zahlen nur, was tatsächlich bestellt wird. Passt das zu Ihren Planungen?",Nürnberg,nuernberg:loberon.de
+nuernberg:loberon.de:5,draft,LOBERON,Susanne Töpfer,Einkauf und Design (purchasing and design),5,14,email,add to the current food offer,Kurze Frage zu LOBERON und dem Mittagessen,"Guten Tag Susanne Töpfer,
+
+dies ist meine letzte Nachricht zum Mittagessen, ganz ohne Druck.
+
+Ist vielleicht jemand anderes bei LOBERON dafür die richtige Ansprechperson?
+
+Viele Grüße
+[Ihr Name]
+Bella&Bona
+
+Bella & Bona GmbH, Kapellenstraße 12, 85622 Feldkirchen, Amtsgericht München HRB 241190, Geschäftsführer: Matteo Cricco, Niccolò Lapini
+
+Wenn Sie keine weiteren Nachrichten möchten, genügt eine kurze Antwort.","Subject: A quick question about LOBERON and lunch
+
+This is my last message about lunch, with no pressure at all.
+
+Is someone else at LOBERON perhaps the right contact for this?",The company is LOBERON.,corrected,Described our search for a contact and did not end with a question.; The email had no paragraphs.,"Kurze Frage zu LOBERON und dem Mittagessen
+ich wollte mich noch einmal kurz melden, da ich aktuell noch die passende Ansprechperson für das Thema Verpflegung bei LOBERON suche.
+
+Falls das eher in einen anderen Bereich gehört, geben Sie mir gerne einen kurzen Hinweis.",Nürnberg,nuernberg:loberon.de
+nuernberg:corscience.com:1,draft,Corscience,Laura Haustein,Team Lead HR,1,1,email,pay only for office days,Gemeinsames Mittagessen bei Corscience in Erlangen,"Guten Tag Laura Haustein,
+
+Corscience entwickelt in Erlangen sicherheitskritische Medizintechnik, und wir von Bella&Bona würden dort gern für das Mittagessen sorgen. Noch liefern wir in Ihrer Region nicht, möchten aber in Erlangen starten und suchen erste Unternehmen, die unser frisch gekochtes Essen in Mehrwegschalen kostenlos und unverbindlich probieren möchten.
+
+Falls bei Corscience nicht alle jeden Tag im Büro sind, passt unser Modell gut: Mitarbeitende bestellen nur an ihren Bürotagen, und Sie als Unternehmen zahlen nur, was bestellt wird.
+
+Wäre das eine Idee für Ihren Standort in der Hartmannstraße?
+
+Viele Grüße
+[Ihr Name]
+Bella&Bona
+
+Bella & Bona GmbH, Kapellenstraße 12, 85622 Feldkirchen, Amtsgericht München HRB 241190, Geschäftsführer: Matteo Cricco, Niccolò Lapini
+
+Ihren Namen habe ich aus öffentlich zugänglichen Quellen. Wenn Sie keine weiteren Nachrichten möchten, genügt eine kurze Antwort.","Subject: Lunch together at Corscience in Erlangen
+
+Corscience develops safety-critical medical technology in Erlangen, and we at Bella&Bona would like to take care of lunch there. We don't deliver in your region yet, but we want to start in Erlangen and are looking for the first companies who would like to try our freshly cooked food in reusable containers, free of charge and with no obligation.
+
+If not everyone at Corscience is in the office every day, our model fits well: employees order only on their office days, and you as a company pay only for what is ordered.
+
+Would that be an idea for your site on Hartmannstraße?",Corscience develops safety-critical medical technology and is located on Hartmannstraße in Erlangen.,corrected,"Did not open with a company fact, as the step requires; sender was unnamed and missing current non-delivery was only implied.","Gemeinsames Mittagessen bei Corscience in Erlangen
+Wir möchten in Erlangen starten und suchen erste Unternehmen, die unser frisch gekochtes Mittagessen in Mehrwegschalen kostenlos und unverbindlich testen möchten.
+
+Falls bei Corscience im Team nicht alle jeden Tag im Büro sind, passt unser Modell gut, da Mitarbeitende nur an ihren Bürotagen bestellen und Sie als Unternehmen auch nur für tatsächlich bestellte Gerichte zahlen.
+
+Wäre das eine Idee für Ihren Standort in der Hartmannstraße?",Nürnberg,nuernberg:corscience.com
+nuernberg:corscience.com:2,draft,Corscience,Laura Haustein,Team Lead HR,2,3,linkedin_request,pay only for office days,,"Guten Tag Laura Haustein, wir von Bella&Bona möchten mit Büro-Mittagessen in Erlangen starten. Da Corscience dort Medizintechnik entwickelt, würde ich mich gern vernetzen.","We at Bella&Bona want to start offering office lunches in Erlangen. Since Corscience develops medical technology there, I would like to connect.",Corscience develops medical technology in Erlangen.,corrected,"Started with a greeting, wording was unnatural, and no concrete company-related reason for connecting was given.","Hallo, ich komme über unser geplantes Start-Angebot für frisches Office-Mittagessen in Erlangen auf Sie zu.",Nürnberg,nuernberg:corscience.com
+nuernberg:corscience.com:3,draft,Corscience,Laura Haustein,Team Lead HR,3,6,email,pay only for office days,Mittagessen für das Team in Erlangen,"Guten Tag Laura Haustein,
+
+Beim Mittagessen im Büro ist oft der Aufwand die entscheidende Frage. Bei unserem Angebot braucht es keine eigene Küche, und Sie erhalten eine monatliche Rechnung, inklusive Unterlagen für die Lohnbuchhaltung.
+
+Die Mitarbeitenden würden täglich per App oder Browser aus über 30 Gerichten wählen, auch vegan, vegetarisch und glutenfrei. Wir würden das Essen jeden Morgen frisch kochen und ins Büro liefern.
+
+Klingt das für Ihr Team in Erlangen grundsätzlich interessant?
+
+Viele Grüße
+[Ihr Name]
+Bella&Bona
+
+Bella & Bona GmbH, Kapellenstraße 12, 85622 Feldkirchen, Amtsgericht München HRB 241190, Geschäftsführer: Matteo Cricco, Niccolò Lapini
+
+Wenn Sie keine weiteren Nachrichten möchten, genügt eine kurze Antwort.","Subject: Lunch for the team in Erlangen
+
+With lunch at the office, the effort involved is often the deciding question. Our offer requires no kitchen of your own, and you receive one monthly invoice, including documents for payroll accounting.
+
+Employees would choose daily from more than 30 dishes via app or browser, including vegan, vegetarian and gluten-free. We would cook the food fresh every morning and deliver it to the office.
+
+Does that sound interesting for your team in Erlangen in principle?",Corscience has a site in Erlangen; nothing is known about its current food arrangements.,corrected,"""Wir liefern"" implied existing delivery in the region, and the pay-per-order point repeated the first email.","Mittagessen für das Team in Erlangen
+Für die Essensversorgung im Team ist oft die Frage nach dem Aufwand entscheidend, weshalb bei unserem Angebot keine eigene Küche nötig ist.
+
+Die Mitarbeitenden wählen täglich aus über 30 Gerichten per App oder Browser aus, und wir liefern frisch gekocht direkt ins Büro, wobei Sie nur für die tatsächlichen Bürotage und Bestellungen zahlen.
+
+Klingt das für Ihr Team in Erlangen grundsätzlich interessant?",Nürnberg,nuernberg:corscience.com
+nuernberg:corscience.com:4,draft,Corscience,Laura Haustein,Team Lead HR,4,9,linkedin_message,pay only for office days,,"Guten Tag Laura Haustein, mich würde interessieren: Wie ist das Mittagessen bei Corscience in Erlangen derzeit gelöst, auch falls nicht alle jeden Tag im Büro sind?","I'd be interested to know: how is lunch currently handled at Corscience in Erlangen, including if not everyone is in the office every day?",Corscience is in Erlangen; its work model is possibly hybrid (uncertain).,corrected,"Started with a greeting and presupposed that the team only comes to the office on certain days.; ""Gerade falls"" was unnatural German, and the bare question sounded abrupt rather than friendly.","Hallo, wie lösen Sie aktuell die Verpflegung im Büro an Tagen, an denen Ihr Team vor Ort in Erlangen zusammenkommt?",Nürnberg,nuernberg:corscience.com
+nuernberg:corscience.com:5,draft,Corscience,Laura Haustein,Team Lead HR,5,14,email,pay only for office days,Kurze Frage zu Corscience und Mittagessen,"Guten Tag Laura Haustein,
+
+falls Mittagessen für Ihr Team in Erlangen derzeit kein Thema ist, ist das völlig in Ordnung.
+
+Gibt es bei Corscience jemand anderen, an den ich mich dazu wenden sollte?
+
+Viele Grüße
+[Ihr Name]
+Bella&Bona
+
+Bella & Bona GmbH, Kapellenstraße 12, 85622 Feldkirchen, Amtsgericht München HRB 241190, Geschäftsführer: Matteo Cricco, Niccolò Lapini
+
+Wenn Sie keine weiteren Nachrichten möchten, genügt eine kurze Antwort.","Subject: Quick question about Corscience and lunch
+
+If lunch for your team in Erlangen is not a topic at the moment, that is completely fine.
+
+Is there someone else at Corscience I should contact about this?",Corscience has a team in Erlangen.,corrected,Contained a closing formula and did not end with a question.; The email had no paragraph break.,"Kurze Frage zu Corscience und Mittagessen
+Falls das Thema Mittagessen für Ihr Team in Erlangen aktuell nicht passt oder jemand anderes im Haus dafür zuständig ist, geben Sie mir gerne einen kurzen Hinweis.
+
+Viele Grüße",Nürnberg,nuernberg:corscience.com
+nuernberg:pkf-nuernberg.de:1,draft,PKF Sozietät Dr. Fischer PartmbB,Dr. Helmut Fischer,"Partner, legal representative (Vertretung)",1,1,email,pay only for office days,Mittagessen bei PKF Sozietät Dr. Fischer,"Guten Tag Dr. Helmut Fischer,
+
+PKF Sozietät Dr. Fischer bietet in Nürnberg als partnergeführtes Haus Wirtschaftsprüfung, Steuer-, Rechts- und Unternehmensberatung an, und zu einem Arbeitstag dort gehört auch die Mittagspause.
+
+Wir von Bella&Bona liefern in Ihrer Region noch nicht, möchten dort aber starten. Dafür suchen wir erste Unternehmen, die unser frisch gekochtes Essen kostenlos und unverbindlich probieren möchten. Falls bei Ihnen nicht alle jeden Tag im Büro sind: Das Unternehmen zahlt nur, was tatsächlich bestellt wird.
+
+Wäre eine solche Kostprobe für Ihr Team interessant?
+
+Viele Grüße
+[Ihr Name]
+Bella&Bona
+
+Bella & Bona GmbH, Kapellenstraße 12, 85622 Feldkirchen, Amtsgericht München HRB 241190, Geschäftsführer: Matteo Cricco, Niccolò Lapini
+
+Ihren Namen habe ich aus öffentlich zugänglichen Quellen. Wenn Sie keine weiteren Nachrichten möchten, genügt eine kurze Antwort.","Subject: Lunch at PKF Sozietät Dr. Fischer
+
+PKF Sozietät Dr. Fischer is a partner-led firm in Nuremberg offering audit, tax, legal and advisory services, and a working day there includes a lunch break too.
+
+We at Bella&Bona do not deliver in your region yet, but we would like to start there. For that we are looking for the first companies that would like to try our freshly cooked food, free and without obligation. In case not everyone is in the office every day: the company only pays for what is actually ordered.
+
+Would such a tasting be of interest for your team?","PKF Nürnberg is a partner-led Nuremberg firm offering audit, tax, legal and advisory services.",corrected,"Described the searching, misspelled Bella&Bona, omitted that we do not yet deliver there, implied a trial period, lacked paragraphs.","Mittagessen bei PKF Sozietät Dr. Fischer
+Ich sehe, dass Sie in der Rankestraße in Nürnberg als Partner bei PKF Sozietät Dr. Fischer aktiv sind. Wir möchten Bella und Bona bald auch in Ihrer Region starten und suchen dafür Unternehmen, die unser frisch gekochtes Essen kostenfrei probieren möchten. Falls bei Ihnen im Team nicht alle jeden Tag im Büro sind, zahlt das Unternehmen ohnehin nur für die Tage, an denen tatsächlich bestellt wird. Wäre eine solche unverbindliche Probezeit für Ihr Team interessant?",Nürnberg,nuernberg:pkf-nuernberg.de
+nuernberg:pkf-nuernberg.de:2,draft,PKF Sozietät Dr. Fischer PartmbB,Dr. Helmut Fischer,"Partner, legal representative (Vertretung)",2,3,linkedin_request,pay only for office days,,"Guten Tag Dr. Helmut Fischer, Ihre Kanzlei sitzt in der Nürnberger Rankestraße, und wir möchten mit unserem Büro-Mittagessen in Ihrer Region starten. Ich würde mich gern vernetzen.","Your firm is based on Rankestraße in Nuremberg, and we would like to start our office lunch service in your region. I would be glad to connect.",The firm is located at Rankestraße 56 in Nuremberg.,corrected,"Started with a greeting, pitched a ""new offer"", implied availability in Nuremberg, and gave no concrete reason from the brief.","Hallo, ich schreibe Ihnen wegen unseres neuen Mittagsangebots für Teams in Nürnberg.",Nürnberg,nuernberg:pkf-nuernberg.de
+nuernberg:pkf-nuernberg.de:3,draft,PKF Sozietät Dr. Fischer PartmbB,Dr. Helmut Fischer,"Partner, legal representative (Vertretung)",3,6,email,pay only for office days,Mittagessen für das Team in Nürnberg,"Guten Tag Dr. Helmut Fischer,
+
+So läuft es dort, wo Bella&Bona heute schon liefert: Mitarbeitende wählen täglich per App oder Browser aus über 30 Gerichten, auch vegan, vegetarisch und glutenfrei. Morgens wird in eigenen Küchen frisch gekocht und in Mehrwegschalen ins Büro geliefert.
+
+Eine eigene Küche brauchen Sie dafür nicht, und wie viel das Unternehmen zum Essen dazugibt, entscheidet es selbst.
+
+Wie ist das Mittagessen bei Ihnen derzeit geregelt?
+
+Viele Grüße
+[Ihr Name]
+Bella&Bona
+
+Bella & Bona GmbH, Kapellenstraße 12, 85622 Feldkirchen, Amtsgericht München HRB 241190, Geschäftsführer: Matteo Cricco, Niccolò Lapini
+
+Wenn Sie keine weiteren Nachrichten möchten, genügt eine kurze Antwort.","Subject: Lunch for the team in Nuremberg
+
+This is how it works where Bella&Bona already delivers today: employees choose daily, via app or browser, from more than 30 dishes, including vegan, vegetarian and gluten-free. The food is cooked fresh each morning in our own kitchens and delivered to the office in reusable bowls.
+
+You do not need your own kitchen for this, and the company decides for itself how much it contributes to the food.
+
+How is lunch currently arranged at your company?",The firm is in Nuremberg; its website says nothing about food at the company.,corrected,"Unsupported low-effort claim and sample offer, wrong payment basis, repeated step 1, implied local delivery, no open food question, no paragraphs.","Mittagessen für das Team in Nürnberg
+Bei unserem Angebot wählt jeder Mitarbeitende täglich aus über 30 frischen Gerichten aus, die direkt in Mehrwegschalen ins Büro geliefert werden. Da Sie nur für die tatsächlich anwesenden Tage zahlen, bleibt der Aufwand gering und es ist keine eigene Küche im Haus nötig. Möchten Sie, dass wir Ihnen dazu einmal unverbindlich ein paar Beispiele zuschicken?",Nürnberg,nuernberg:pkf-nuernberg.de
+nuernberg:pkf-nuernberg.de:4,draft,PKF Sozietät Dr. Fischer PartmbB,Dr. Helmut Fischer,"Partner, legal representative (Vertretung)",4,9,linkedin_message,pay only for office days,,"Guten Tag Dr. Helmut Fischer, Bevor wir in Ihrer Region starten, suchen wir erste Unternehmen zum Probieren, kostenlos und unverbindlich. Gibt es bei Ihnen einen Wochentag, an dem besonders viele im Büro sind und eine Kostprobe gut passen würde?","Before we start in your region, we are looking for the first companies to try our food, free and without obligation. Is there a weekday when particularly many people are in your office and a tasting would fit well?","The firm has a hybrid work model (uncertain, so not stated) and is in a region we do not serve yet.",corrected,"Claimed we are starting in the region now, used advertising phrasing, repeated the kitchen point, and asked two questions.","Kennen Sie schon die Möglichkeit, frisches Mittagessen ohne eigene Küche direkt ins Büro zu bekommen? Da wir gerade in Ihrer Region starten, könnten Sie das Angebot einfach einmal kostenfrei testen. Passt das aktuell bei Ihnen?",Nürnberg,nuernberg:pkf-nuernberg.de
+nuernberg:pkf-nuernberg.de:5,draft,PKF Sozietät Dr. Fischer PartmbB,Dr. Helmut Fischer,"Partner, legal representative (Vertretung)",5,14,email,pay only for office days,Kurze Frage zu Ihrem Team,"Guten Tag Dr. Helmut Fischer,
+
+da ich mir nicht sicher bin, ob Sie bei PKF Sozietät Dr. Fischer die richtige Ansprechperson für die Organisation des Mittagessens sind, frage ich lieber kurz nach.
+
+Ist jemand anderes aus Ihrem Haus dafür zuständig?
+
+Viele Grüße
+[Ihr Name]
+Bella&Bona
+
+Bella & Bona GmbH, Kapellenstraße 12, 85622 Feldkirchen, Amtsgericht München HRB 241190, Geschäftsführer: Matteo Cricco, Niccolò Lapini
+
+Wenn Sie keine weiteren Nachrichten möchten, genügt eine kurze Antwort.","Subject: Quick question about your team
+
+As I am not sure whether you are the right contact for organising lunch at PKF Sozietät Dr. Fischer, I would rather ask briefly.
+
+Is someone else at your firm responsible for this?",The company is PKF Sozietät Dr. Fischer.,corrected,Email had no paragraph break.,"Kurze Frage zu Ihrem Team
+Da ich mir nicht sicher bin, ob Sie bei PKF Sozietät Dr. Fischer die richtige Ansprechperson für die Organisation des Mittagessens sind, frage ich lieber kurz nach. Ist jemand anderes aus Ihrem Haus dafür zuständig?",Nürnberg,nuernberg:pkf-nuernberg.de

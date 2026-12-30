@@ -1,0 +1,273 @@
+{
+ "brief": {
+  "brief_id": "B1-03",
+  "batch": 1,
+  "city": "Nürnberg",
+  "lead_id": "nuernberg:umweltbank.de",
+  "company": "UmweltBank AG",
+  "persona": "Personalleitung einer Bank mit Nachhaltigkeitsfokus, rund 360 Leute vor Ort, viele offene Stellen",
+  "angle_id": "A07",
+  "angle": "Ein Tisch, vier Wünsche",
+  "character": "Ein runder Konferenztisch als geduldiger Diplomat",
+  "scenario": "Vegan, vegetarisch, glutenfrei, alles egal, ein Team findet nie ein gemeinsames Lokal, bis jede Person einfach selbst wählt",
+  "story": "Friedensverhandlung mit Lösung",
+  "hook": "Vier Wünsche bei euch? Setzt euch.",
+  "tone": "ruhig, diplomatisch, augenzwinkernd",
+  "why": "A large, growing, sustainability-minded team is likely to have varied food preferences, and individual choice adds something to the meal benefit already in place.",
+  "targeting": "LinkedIn: company list (UmweltBank AG) + job functions HR, Administration, Management; Meta: Nürnberg + 25 km, interests HR / office management"
+ },
+ "story": {
+  "character": "A friendly round conference table with a warm honey-wood top, three short dark-teal legs, a calm face on its front edge with gentle half-closed eyes and a small patient smile, a little coral bow tie, two tiny wooden arms.",
+  "pictures": [
+   {
+    "picture": "The round table character with open welcoming arms, four empty chairs in four different colors around it, one small white peace flag standing on its top."
+   },
+   {
+    "picture": "The round table looking nervous, four plates on top facing each other like delegations: a leaf, a carrot, a crossed-out wheat ear, a shrugging fork."
+   },
+   {
+    "picture": "The tired round table, four little restaurant buildings pulling in four directions with tangled coral strings, a knocked-over peace flag, empty plates."
+   },
+   {
+    "picture": "The relieved smiling round table holding pasta, curry, a rice bowl and roasted vegetables in reusable lidded bowls, hands sharing the food, a small peace flag."
+   }
+  ],
+  "image": {
+   "headline": "Vier Wünsche bei euch? Setzt euch.",
+   "sub": "Ich suche kein Lokal mehr für alle. Bei Bella&Bona wählt jede Person selbst.",
+   "post_text": "Vegan, vegetarisch, glutenfrei, alles egal. Ein gemeinsames Lokal? Die Verhandlungen dauern an. Mit Bella&Bona wählt jede Person ihr Gericht selbst. Für Nürnberg suchen wir die ersten Teams. Meldet euch zum kostenlosen Probeessen."
+  },
+  "carousel": {
+   "slides": [
+    {
+     "headline": "Vier Wünsche bei euch? Setzt euch.",
+     "sub": "Ich bin euer Konferenztisch. Neutral, rund und mit sehr viel Geduld."
+    },
+    {
+     "headline": "Die Delegationen sind vollzählig.",
+     "sub": "Vegan, vegetarisch, glutenfrei und alles egal. Gesucht wird ein Lokal für alle."
+    },
+    {
+     "headline": "Dritte Runde. Die Gespräche wackeln.",
+     "sub": "Ein Lokal ist zu weit, eins hat nur Beilagensalat. Sogar „Alles egal“ hat jetzt eine Meinung."
+    },
+    {
+     "headline": "Mein Vorschlag: Niemand muss sich einigen.",
+     "sub": "Jede Person wählt selbst, per App oder Browser. Täglich 30+ Gerichte, auch vegan und glutenfrei."
+    },
+    {
+     "headline": "Frieden. Und niemand hat nachgegeben.",
+     "sub": "Bella&Bona: jeden Morgen frisch gekocht, in Mehrwegschalen ins Büro geliefert. Nürnberg, probiert als Erste."
+    }
+   ],
+   "post_text": "Als Konferenztisch habe ich viel gehört. Vor allem: „Da finde ich nichts.“ Mein Friedensplan braucht kein gemeinsames Lokal und kommt in Mehrwegschalen. Für Nürnberg suchen wir die ersten Teams. Meldet euch zum kostenlosen Probeessen."
+  },
+  "video": {
+   "scenes": [
+    {
+     "headline": "Vier Wünsche? Setzt euch.",
+     "caption": "Ich bin der Tisch. Ich vermittle hier nur."
+    },
+    {
+     "headline": "Ein Lokal für alle?",
+     "caption": "Vegan, vegetarisch, glutenfrei, alles egal. Es hakt."
+    },
+    {
+     "headline": "Jede Person wählt selbst.",
+     "caption": "Mein Friedensplan: Bella&Bona, per App oder Browser."
+    },
+    {
+     "headline": "Sogar „Alles egal“ ist zufrieden.",
+     "caption": "Nürnberg, wollt ihr als Erste probieren? Ich decke schon mal."
+    }
+   ],
+   "post_text": "Protokoll vom Konferenztisch: vier Wünsche, keine Einigung, dann eine einfache Idee. Jede Person wählt selbst. Für Nürnberg suchen wir die ersten Teams. Meldet euch zum kostenlosen Probeessen."
+  },
+  "hook_english": "Four different wishes on your team? Have a seat.",
+  "facts_used": [
+   "Mitarbeitende wählen täglich aus 30+ Gerichten, per App oder Browser, auch vegan, vegetarisch und glutenfrei",
+   "Jeden Morgen in eigenen Küchen frisch gekocht und in Mehrwegschalen ins Büro geliefert"
+  ]
+ },
+ "design": {
+  "motif_worried": "<g stroke-linecap=\"round\" stroke-linejoin=\"round\"><g fill=\"#024930\" stroke=\"#8a9a5b\" stroke-width=\"5\"><path d=\"M-105 60L-75 66L-88 143L-112 143Z\"/><path d=\"M105 60L75 66L88 143L112 143Z\"/><path d=\"M-15 80H15L12 146H-12Z\"/></g><g fill=\"none\" stroke=\"#b27a3c\" stroke-width=\"15\"><path d=\"M-138 25Q-156 16 -148 -20\"/><path d=\"M138 25Q156 16 148 -20\"/></g><g fill=\"#d9a35b\" stroke=\"#b27a3c\" stroke-width=\"6\"><circle cx=\"-148\" cy=\"-24\" r=\"10\"/><circle cx=\"148\" cy=\"-24\" r=\"10\"/><path d=\"M-140 -40V42C-140 80 -75 96 0 96S140 80 140 42V-40Z\"/><ellipse cx=\"0\" cy=\"-40\" rx=\"140\" ry=\"42\" fill=\"#f2a33a\"/></g><g fill=\"none\" stroke=\"#043020\" stroke-width=\"8\"><path d=\"M-66 25L-32 15M66 25L32 15\"/><path d=\"M-27 60Q-18 50 -9 58T9 58T27 56\" stroke-width=\"7\"/></g><g fill=\"#043020\"><circle cx=\"-47\" cy=\"37\" r=\"9\"/><circle cx=\"47\" cy=\"37\" r=\"9\"/></g><path d=\"M98 8Q116 34 109 43Q98 54 88 43Q82 33 98 8Z\" fill=\"#ffffff\" stroke=\"#024930\" stroke-width=\"5\"/><g fill=\"#e8553f\" stroke=\"#043020\" stroke-width=\"5\"><path d=\"M0 90L-38 74V108Z\"/><path d=\"M0 90L38 74V108Z\"/><circle cx=\"0\" cy=\"90\" r=\"10\"/></g></g>",
+  "motif_happy": "<g stroke-linecap=\"round\" stroke-linejoin=\"round\"><g fill=\"#024930\" stroke=\"#8a9a5b\" stroke-width=\"5\"><path d=\"M-105 60L-75 66L-88 143L-112 143Z\"/><path d=\"M105 60L75 66L88 143L112 143Z\"/><path d=\"M-15 80H15L12 146H-12Z\"/></g><g fill=\"none\" stroke=\"#b27a3c\" stroke-width=\"15\"><path d=\"M-138 25Q-156 16 -148 -20\"/><path d=\"M138 25Q156 16 148 -20\"/></g><g fill=\"#d9a35b\" stroke=\"#b27a3c\" stroke-width=\"6\"><circle cx=\"-148\" cy=\"-24\" r=\"10\"/><circle cx=\"148\" cy=\"-24\" r=\"10\"/><path d=\"M-140 -40V42C-140 80 -75 96 0 96S140 80 140 42V-40Z\"/><ellipse cx=\"0\" cy=\"-40\" rx=\"140\" ry=\"42\" fill=\"#f2a33a\"/></g><g fill=\"none\" stroke=\"#043020\" stroke-width=\"8\"><path d=\"M-64 30Q-47 16 -30 30M30 30Q47 16 64 30\"/></g><path d=\"M-34 44Q0 52 34 44Q28 76 0 76Q-28 76 -34 44Z\" fill=\"#043020\" stroke=\"#043020\" stroke-width=\"5\"/><ellipse cx=\"0\" cy=\"68\" rx=\"15\" ry=\"6\" fill=\"#feaccf\"/><g fill=\"#feaccf\"><ellipse cx=\"-78\" cy=\"48\" rx=\"15\" ry=\"9\"/><ellipse cx=\"78\" cy=\"48\" rx=\"15\" ry=\"9\"/></g><g fill=\"#e8553f\" stroke=\"#043020\" stroke-width=\"5\"><path d=\"M0 90L-38 74V108Z\"/><path d=\"M0 90L38 74V108Z\"/><circle cx=\"0\" cy=\"90\" r=\"10\"/></g></g>",
+  "image": {
+   "theme": "pink",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 1000 700\"><path d=\"M40 652H960\" stroke=\"#024930\" stroke-width=\"10\" stroke-linecap=\"round\"/><g stroke=\"#043020\" stroke-width=\"6\" stroke-linejoin=\"round\"><g transform=\"translate(285 650) scale(1.5)\" fill=\"#024930\"><path d=\"M-40 -100H-26V0H-40ZM26 -100H40V0H26ZM-38 -260H-26V-120H-38ZM26 -260H38V-120H26Z\"/><rect x=\"-50\" y=\"-290\" width=\"100\" height=\"105\" rx=\"32\"/><rect x=\"-52\" y=\"-125\" width=\"104\" height=\"28\" rx=\"10\"/></g><g transform=\"translate(715 650) scale(1.5)\" fill=\"#f5d33f\"><path d=\"M-40 -100H-26V0H-40ZM26 -100H40V0H26ZM-38 -260H-26V-120H-38ZM26 -260H38V-120H26Z\"/><rect x=\"-50\" y=\"-290\" width=\"100\" height=\"105\" rx=\"32\"/><rect x=\"-52\" y=\"-125\" width=\"104\" height=\"28\" rx=\"10\"/></g><g transform=\"translate(125 650) scale(1.15)\" fill=\"#e8553f\"><path d=\"M-40 -100H-26V0H-40ZM26 -100H40V0H26ZM-38 -260H-26V-120H-38ZM26 -260H38V-120H26Z\"/><rect x=\"-50\" y=\"-290\" width=\"100\" height=\"105\" rx=\"32\"/><rect x=\"-52\" y=\"-125\" width=\"104\" height=\"28\" rx=\"10\"/></g><g transform=\"translate(875 650) scale(1.15)\" fill=\"#8a9a5b\"><path d=\"M-40 -100H-26V0H-40ZM26 -100H40V0H26ZM-38 -260H-26V-120H-38ZM26 -260H38V-120H26Z\"/><rect x=\"-50\" y=\"-290\" width=\"100\" height=\"105\" rx=\"32\"/><rect x=\"-52\" y=\"-125\" width=\"104\" height=\"28\" rx=\"10\"/></g></g><use href=\"#m-happy\" transform=\"translate(500 452) scale(1.35)\"/><path d=\"M500 400V125\" stroke=\"#043020\" stroke-width=\"12\" stroke-linecap=\"round\"/><path d=\"M506 130Q550 110 590 130T668 128V212Q630 228 590 210T506 214Z\" fill=\"#ffffff\" stroke=\"#043020\" stroke-width=\"7\" stroke-linejoin=\"round\"/><ellipse cx=\"500\" cy=\"401\" rx=\"32\" ry=\"11\" fill=\"#024930\"/></svg>"
+  },
+  "slides": [
+   {
+    "theme": "green",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 1000 700\"><path d=\"M40 652H960\" stroke=\"#e5ffa6\" stroke-width=\"10\" stroke-linecap=\"round\"/><g stroke=\"#043020\" stroke-width=\"6\" stroke-linejoin=\"round\"><g transform=\"translate(98 650)\" fill=\"#feaccf\"><path d=\"M-40 -100H-26V0H-40ZM26 -100H40V0H26ZM-38 -260H-26V-120H-38ZM26 -260H38V-120H26Z\"/><rect x=\"-50\" y=\"-290\" width=\"100\" height=\"105\" rx=\"32\"/><rect x=\"-52\" y=\"-125\" width=\"104\" height=\"28\" rx=\"10\"/></g><g transform=\"translate(215 650) scale(1.2)\" fill=\"#f5d33f\"><path d=\"M-40 -100H-26V0H-40ZM26 -100H40V0H26ZM-38 -260H-26V-120H-38ZM26 -260H38V-120H26Z\"/><rect x=\"-46\" y=\"-290\" width=\"92\" height=\"105\" rx=\"32\"/><rect x=\"-48\" y=\"-125\" width=\"96\" height=\"28\" rx=\"10\"/></g><g transform=\"translate(785 650) scale(1.2)\" fill=\"#e8553f\"><path d=\"M-40 -100H-26V0H-40ZM26 -100H40V0H26ZM-38 -260H-26V-120H-38ZM26 -260H38V-120H26Z\"/><rect x=\"-46\" y=\"-290\" width=\"92\" height=\"105\" rx=\"32\"/><rect x=\"-48\" y=\"-125\" width=\"96\" height=\"28\" rx=\"10\"/></g><g transform=\"translate(902 650)\" fill=\"#f9ffe9\"><path d=\"M-40 -100H-26V0H-40ZM26 -100H40V0H26ZM-38 -260H-26V-120H-38ZM26 -260H38V-120H26Z\"/><rect x=\"-50\" y=\"-290\" width=\"100\" height=\"105\" rx=\"32\"/><rect x=\"-52\" y=\"-125\" width=\"104\" height=\"28\" rx=\"10\"/></g></g><use href=\"#m-happy\" transform=\"translate(500 438) scale(1.45)\"/><path d=\"M500 382V120\" stroke=\"#f9ffe9\" stroke-width=\"12\" stroke-linecap=\"round\"/><path d=\"M506 125Q550 105 590 125T668 123V207Q630 223 590 205T506 209Z\" fill=\"#ffffff\" stroke=\"#8a9a5b\" stroke-width=\"6\" stroke-linejoin=\"round\"/><ellipse cx=\"500\" cy=\"383\" rx=\"32\" ry=\"11\" fill=\"#024930\"/></svg>"
+   },
+   {
+    "theme": "cream",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 1000 700\"><path d=\"M60 652H940\" stroke=\"#024930\" stroke-width=\"10\" stroke-linecap=\"round\"/><use href=\"#m-worried\" transform=\"translate(500 425) scale(1.55)\"/><g stroke=\"#043020\" stroke-width=\"10\" stroke-linecap=\"round\"><path d=\"M294 290L304 364M424 290L424 376M576 290L576 376M706 290L696 364\"/></g><g transform=\"translate(283 231) rotate(8)\"><circle r=\"65\" fill=\"#e5ffa6\" stroke=\"#043020\" stroke-width=\"8\"/><path d=\"M-30 28C-42 -18 -2 -44 36 -38C40 6 10 40 -30 28Z\" fill=\"#8a9a5b\" stroke=\"#024930\" stroke-width=\"6\"/><path d=\"M-38 38L18 -18\" stroke=\"#024930\" stroke-width=\"6\" stroke-linecap=\"round\"/></g><g transform=\"translate(419 227) rotate(4)\"><circle r=\"65\" fill=\"#ffffff\" stroke=\"#043020\" stroke-width=\"8\"/><path d=\"M-22 -12Q0 -28 22 -12L2 46Q0 50 -2 46Z\" fill=\"#f2a33a\" stroke=\"#b27a3c\" stroke-width=\"5\" stroke-linejoin=\"round\"/><path d=\"M0 -22L-18 -46M0 -22V-50M0 -22L18 -46\" stroke=\"#024930\" stroke-width=\"9\" stroke-linecap=\"round\"/></g><g transform=\"translate(581 227) rotate(-4)\"><circle r=\"65\" fill=\"#feaccf\" stroke=\"#043020\" stroke-width=\"8\"/><path d=\"M0 46V-30\" stroke=\"#b27a3c\" stroke-width=\"7\" stroke-linecap=\"round\"/><g fill=\"#f5d33f\" stroke=\"#b27a3c\" stroke-width=\"4\"><ellipse cx=\"0\" cy=\"-36\" rx=\"9\" ry=\"17\"/><ellipse cx=\"-15\" cy=\"-17\" rx=\"9\" ry=\"17\" transform=\"rotate(-35 -15 -17)\"/><ellipse cx=\"15\" cy=\"-17\" rx=\"9\" ry=\"17\" transform=\"rotate(35 15 -17)\"/><ellipse cx=\"-15\" cy=\"10\" rx=\"9\" ry=\"17\" transform=\"rotate(-35 -15 10)\"/><ellipse cx=\"15\" cy=\"10\" rx=\"9\" ry=\"17\" transform=\"rotate(35 15 10)\"/></g><path d=\"M-42 -42L42 42\" stroke=\"#e8553f\" stroke-width=\"13\" stroke-linecap=\"round\"/></g><g transform=\"translate(717 231) rotate(-8)\"><circle r=\"65\" fill=\"#f5d33f\" stroke=\"#043020\" stroke-width=\"8\"/><g fill=\"none\" stroke=\"#024930\" stroke-width=\"7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M-34 -44V-18Q-34 -4 -21 -4T-8 -18V-44M-21 -44V-4\"/><path d=\"M-21 -2V44\" stroke-width=\"11\"/></g><path d=\"M15 -46Q40 -30 34 6H24V44Q20 52 15 44Z\" fill=\"#024930\" stroke=\"#024930\" stroke-width=\"5\" stroke-linejoin=\"round\"/></g></svg>"
+   },
+   {
+    "theme": "pink",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 1000 700\"><g fill=\"#8a9a5b\"><path d=\"M80 650C95 380 130 270 215 270S330 420 350 650Z\"/><path d=\"M920 650C905 380 870 290 785 290S670 420 650 650Z\"/></g><path d=\"M209 274C280 330 150 370 200 450C240 520 270 560 250 648H335C345 560 290 510 250 450C200 370 320 330 222 274Z\" fill=\"#f9ffe9\"/><path d=\"M40 652H960\" stroke=\"#024930\" stroke-width=\"10\" stroke-linecap=\"round\"/><g stroke=\"#043020\" stroke-width=\"6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"><g transform=\"translate(215 275) scale(0.6)\"><path fill=\"#f9ffe9\" d=\"M-75 0V-130H75V0Z\"/><path fill=\"#024930\" d=\"M-20 0V-72H22V0Z\"/><path fill=\"#e8553f\" d=\"M-85 -140H85V-112Q68 -90 51 -112Q34 -90 17 -112Q0 -90 -17 -112Q-34 -90 -51 -112Q-68 -90 -85 -112Z\"/><path fill=\"#ffffff\" d=\"M-51 -140H-17V-112Q-34 -90 -51 -112ZM17 -140H51V-112Q34 -90 17 -112Z\"/><circle cy=\"-182\" r=\"42\" fill=\"#ffffff\"/><circle cy=\"-182\" r=\"17\" fill=\"#f5d33f\"/><path fill=\"none\" d=\"M-29 -200V-165M29 -200V-165\"/></g><g transform=\"translate(785 300)\"><path fill=\"#f9ffe9\" d=\"M-80 0V-110H80V0Z\"/><path fill=\"#f5d33f\" d=\"M-55 -68H-20V-35H-55Z\"/><path fill=\"#024930\" d=\"M10 0V-70H52V0Z\"/><path fill=\"#024930\" d=\"M-92 -132H92V-102Q74 -78 55 -102Q37 -78 18 -102Q0 -78 -18 -102Q-37 -78 -55 -102Q-74 -78 -92 -102Z\"/><path fill=\"#e7fe65\" d=\"M-55 -132H-18V-102Q-37 -78 -55 -102ZM18 -132H55V-102Q37 -78 18 -102Z\"/><circle cy=\"-188\" r=\"62\" fill=\"#ffffff\"/><g fill=\"#8a9a5b\" stroke-width=\"4\"><circle cx=\"-12\" cy=\"-187\" r=\"11\"/><circle cx=\"12\" cy=\"-187\" r=\"11\"/><circle cx=\"0\" cy=\"-196\" r=\"12\"/></g><circle cx=\"3\" cy=\"-188\" r=\"6\" fill=\"#e8553f\" stroke-width=\"3\"/><path fill=\"#d9a35b\" stroke-width=\"4\" d=\"M-27 -184H27Q22 -164 0 -164T-27 -184Z\"/></g><g transform=\"translate(125 650)\"><path fill=\"#f5d33f\" d=\"M-75 0V-130H75V0Z\"/><path fill=\"#ffffff\" d=\"M-55 -75H-20V-35H-55Z\"/><path fill=\"#b27a3c\" d=\"M5 0V-75H50V0Z\"/><path fill=\"#024930\" d=\"M-85 -140H85V-112Q68 -90 51 -112Q34 -90 17 -112Q0 -90 -17 -112Q-34 -90 -51 -112Q-68 -90 -85 -112Z\"/><path fill=\"#ffffff\" d=\"M-51 -140H-17V-112Q-34 -90 -51 -112ZM17 -140H51V-112Q34 -90 17 -112Z\"/><circle cy=\"-182\" r=\"42\" fill=\"#ffffff\"/><circle cy=\"-182\" r=\"17\" fill=\"#f9ffe9\"/><path fill=\"none\" d=\"M-33 -200V-188Q-28 -180 -23 -188V-200M-28 -200V-164M28 -164V-200Q37 -192 28 -178\"/></g><g transform=\"translate(875 650)\"><path fill=\"#ffffff\" d=\"M-75 0V-130H75V0Z\"/><path fill=\"#e7fe65\" d=\"M15 -75H55V-35H15Z\"/><path fill=\"#b27a3c\" d=\"M-50 0V-75H-5V0Z\"/><path fill=\"#f2a33a\" d=\"M-85 -140H85V-112Q68 -90 51 -112Q34 -90 17 -112Q0 -90 -17 -112Q-34 -90 -51 -112Q-68 -90 -85 -112Z\"/><path fill=\"#f9ffe9\" d=\"M-51 -140H-17V-112Q-34 -90 -51 -112ZM17 -140H51V-112Q34 -90 17 -112Z\"/><circle cy=\"-182\" r=\"42\" fill=\"#ffffff\"/><circle cy=\"-182\" r=\"17\" fill=\"#f9ffe9\"/><path fill=\"none\" d=\"M-33 -200V-188Q-28 -180 -23 -188V-200M-28 -200V-164M28 -164V-200Q37 -192 28 -178\"/></g></g><use href=\"#m-worried\" transform=\"translate(500 484) scale(1.15)\"/><g fill=\"#ffffff\" stroke=\"#043020\" stroke-width=\"5\"><ellipse cx=\"415\" cy=\"435\" rx=\"48\" ry=\"17\"/><ellipse cx=\"415\" cy=\"435\" rx=\"26\" ry=\"8\"/><ellipse cx=\"580\" cy=\"448\" rx=\"48\" ry=\"17\"/><ellipse cx=\"580\" cy=\"448\" rx=\"26\" ry=\"8\"/></g></svg>"
+   },
+   {
+    "theme": "lime",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 1000 700\"><path d=\"M40 652H960\" stroke=\"#024930\" stroke-width=\"10\" stroke-linecap=\"round\"/><use href=\"#m-happy\" transform=\"translate(500 440) scale(1.45)\"/><path d=\"M500 370V130\" stroke=\"#043020\" stroke-width=\"10\" stroke-linecap=\"round\"/><path d=\"M505 133Q530 120 555 133T600 132V190Q575 202 552 190T505 192Z\" fill=\"#ffffff\" stroke=\"#043020\" stroke-width=\"6\" stroke-linejoin=\"round\"/><g stroke=\"#043020\" stroke-width=\"6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"><g transform=\"translate(398 325)\"><path d=\"M-62 0C-55 -80 55 -80 62 0Z\" fill=\"#f5d33f\"/><path d=\"M-40 -18Q-20 -50 5 -25T42 -25M-25 -8Q0 -30 30 -8\" fill=\"none\" stroke=\"#b27a3c\"/><circle cx=\"0\" cy=\"-48\" r=\"17\" fill=\"#e8553f\"/><path d=\"M-70 0H70Q62 58 0 58T-70 0Z\" fill=\"#024930\"/></g><g transform=\"translate(602 325)\"><path d=\"M-62 0C-55 -70 -10 -70 8 -40V0Z\" fill=\"#ffffff\"/><path d=\"M-8 0C-10 -75 55 -75 62 0Z\" fill=\"#f2a33a\"/><circle cx=\"18\" cy=\"-30\" r=\"10\" fill=\"#e8553f\"/><circle cx=\"38\" cy=\"-18\" r=\"9\" fill=\"#8a9a5b\"/><path d=\"M-70 0H70Q62 58 0 58T-70 0Z\" fill=\"#feaccf\"/></g><g fill=\"#e8553f\"><circle cx=\"145\" cy=\"245\" r=\"40\"/><path d=\"M85 646V370Q85 300 145 300T205 370V646Z\"/></g><g fill=\"#024930\"><circle cx=\"855\" cy=\"245\" r=\"40\"/><path d=\"M795 646V370Q795 300 855 300T915 370V646Z\"/></g><g transform=\"translate(180 420)\"><path d=\"M-60 0C-55 -75 55 -75 60 0Z\" fill=\"#ffffff\"/><circle cx=\"-25\" cy=\"-30\" r=\"16\" fill=\"#8a9a5b\"/><circle cx=\"10\" cy=\"-45\" r=\"15\" fill=\"#feaccf\"/><circle cx=\"32\" cy=\"-20\" r=\"15\" fill=\"#f2a33a\"/><path d=\"M-70 0H70Q62 58 0 58T-70 0Z\" fill=\"#d9a35b\"/></g><g transform=\"translate(820 420)\"><g fill=\"#f2a33a\"><circle cx=\"-32\" cy=\"-18\" r=\"24\"/><circle cx=\"30\" cy=\"-18\" r=\"24\"/></g><circle cx=\"0\" cy=\"-36\" r=\"22\" fill=\"#e8553f\"/><path d=\"M-12 -28L10 -12L-8 4L-28 -10Z\" fill=\"#8a9a5b\"/><path d=\"M15 -15L40 -5L28 10Z\" fill=\"#b27a3c\"/><path d=\"M-70 0H70Q62 58 0 58T-70 0Z\" fill=\"#ffffff\"/></g><g fill=\"none\"><path d=\"M112 370Q95 480 172 486\" stroke=\"#043020\" stroke-width=\"42\"/><path d=\"M112 370Q95 480 172 486\" stroke=\"#e8553f\" stroke-width=\"30\"/><path d=\"M888 370Q905 480 828 486\" stroke=\"#043020\" stroke-width=\"42\"/><path d=\"M888 370Q905 480 828 486\" stroke=\"#024930\" stroke-width=\"30\"/></g><g fill=\"#d9a35b\"><ellipse cx=\"180\" cy=\"482\" rx=\"30\" ry=\"19\"/><ellipse cx=\"820\" cy=\"482\" rx=\"30\" ry=\"19\"/></g></g><g fill=\"none\" stroke=\"#8a9a5b\" stroke-width=\"9\" stroke-linecap=\"round\"><path d=\"M180 350Q162 334 180 320T180 295M380 240Q360 215 380 195T380 155M630 240Q610 215 630 195M820 350Q802 334 820 320T820 295\"/></g></svg>"
+   },
+   {
+    "theme": "green",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 1000 700\"><path d=\"M40 652H960\" stroke=\"#e5ffa6\" stroke-width=\"10\" stroke-linecap=\"round\"/><g><g fill=\"#feaccf\"><circle cx=\"290\" cy=\"230\" r=\"40\"/><path d=\"M230 460V350Q230 280 290 280T350 350V460Z\"/></g><g fill=\"#e7fe65\"><circle cx=\"710\" cy=\"230\" r=\"40\"/><path d=\"M650 460V350Q650 280 710 280T770 350V460Z\"/></g><g fill=\"#f9ffe9\"><circle cx=\"130\" cy=\"320\" r=\"38\"/><path d=\"M75 650V440Q75 368 130 368T185 440V650Z\"/></g><g fill=\"#f2a33a\"><circle cx=\"870\" cy=\"320\" r=\"38\"/><path d=\"M815 650V440Q815 368 870 368T925 440V650Z\"/></g></g><use href=\"#m-happy\" transform=\"translate(500 476) scale(1.2)\"/><path d=\"M500 425V135\" stroke=\"#f9ffe9\" stroke-width=\"10\" stroke-linecap=\"round\"/><path d=\"M505 138Q532 123 558 138T610 136V198Q585 212 558 198T505 200Z\" fill=\"#ffffff\" stroke=\"#8a9a5b\" stroke-width=\"6\" stroke-linejoin=\"round\"/><g stroke=\"#043020\" stroke-width=\"6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"><g transform=\"translate(400 405)\"><path d=\"M-50 0C-45 -62 45 -62 50 0Z\" fill=\"#f5d33f\"/><circle cx=\"0\" cy=\"-38\" r=\"14\" fill=\"#e8553f\"/><path d=\"M-58 0H58Q50 44 0 44T-58 0Z\" fill=\"#ffffff\"/></g><g transform=\"translate(600 405)\"><path d=\"M-50 0C-45 -62 45 -62 50 0Z\" fill=\"#f2a33a\"/><path d=\"M-45 -5C-40 -45 -10 -50 0 -40V-5Z\" fill=\"#ffffff\"/><circle cx=\"22\" cy=\"-22\" r=\"10\" fill=\"#8a9a5b\"/><path d=\"M-58 0H58Q50 44 0 44T-58 0Z\" fill=\"#feaccf\"/></g><g transform=\"translate(205 390)\"><path d=\"M-50 0C-45 -62 45 -62 50 0Z\" fill=\"#ffffff\"/><circle cx=\"-18\" cy=\"-28\" r=\"13\" fill=\"#8a9a5b\"/><circle cx=\"18\" cy=\"-28\" r=\"13\" fill=\"#e8553f\"/><path d=\"M-58 0H58Q50 44 0 44T-58 0Z\" fill=\"#d9a35b\"/></g><g transform=\"translate(795 390)\"><g fill=\"#f2a33a\"><circle cx=\"-24\" cy=\"-14\" r=\"20\"/><circle cx=\"24\" cy=\"-14\" r=\"20\"/></g><circle cx=\"0\" cy=\"-30\" r=\"19\" fill=\"#e8553f\"/><path d=\"M-58 0H58Q50 44 0 44T-58 0Z\" fill=\"#e5ffa6\"/></g><g fill=\"#d9a35b\"><ellipse cx=\"200\" cy=\"440\" rx=\"34\" ry=\"18\"/><ellipse cx=\"800\" cy=\"440\" rx=\"34\" ry=\"18\"/></g></g><g fill=\"none\" stroke=\"#f9ffe9\" stroke-width=\"8\" stroke-linecap=\"round\"><path d=\"M205 310Q188 290 205 270T205 232M400 325Q383 305 400 285T400 248M600 325Q583 305 600 285T600 248M795 310Q778 290 795 270T795 232\"/></g></svg>"
+   }
+  ],
+  "scenes": [
+   {
+    "theme": "cream",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 1000 1000\"><style>.a-1l,.a-1r,.a-1b,.a-1t,.a-1f,.a-1w,.a-1i{transform-box:fill-box;transform-origin:center;animation-fill-mode:both}.a-1l{animation:a-1l .7s ease-out}.a-1r{animation:a-1r .7s ease-out}.a-1b{animation:a-1b .6s .15s ease-out both}.a-1t{animation:a-1t .7s ease-out}.a-1f{transform-origin:50% 100%;animation:a-1f .6s .9s cubic-bezier(.3,1.6,.5,1) both}.a-1w{transform-origin:0% 50%;animation:a-1w .6s 1.5s ease-in-out 3 both}.a-1i{animation:a-1i 1.4s 1s ease-in-out 2 both}@keyframes a-1l{from{transform:translateX(-260px)}to{transform:none}}@keyframes a-1r{from{transform:translateX(260px)}to{transform:none}}@keyframes a-1b{from{transform:translateY(90px);opacity:0}to{transform:none;opacity:1}}@keyframes a-1t{0%{transform:scale(.6)}70%{transform:scale(1.05)}100%{transform:scale(1)}}@keyframes a-1f{from{transform:scale(0)}to{transform:scale(1)}}@keyframes a-1w{50%{transform:scaleX(.82) skewY(6deg)}}@keyframes a-1i{50%{transform:translateY(-10px)}}</style><path d=\"M40 900H960\" stroke=\"#b27a3c\" stroke-width=\"12\" stroke-linecap=\"round\"/><g class=\"a-1b\" stroke=\"#043020\" stroke-width=\"7\" stroke-linejoin=\"round\"><g fill=\"#f2a33a\"><path d=\"M235 420H265V860H235ZM345 420H375V860H345Z\"/><rect x=\"215\" y=\"300\" width=\"180\" height=\"150\" rx=\"45\"/></g><g fill=\"#8a9a5b\"><path d=\"M625 420H655V860H625ZM735 420H765V860H735Z\"/><rect x=\"605\" y=\"300\" width=\"180\" height=\"150\" rx=\"45\"/></g></g><g class=\"a-1l\" fill=\"#e8553f\" stroke=\"#043020\" stroke-width=\"7\" stroke-linejoin=\"round\"><path d=\"M62 770H92V897H62ZM180 770H210V897H180Z\"/><rect x=\"52\" y=\"520\" width=\"50\" height=\"240\" rx=\"24\"/><rect x=\"52\" y=\"735\" width=\"180\" height=\"44\" rx=\"18\"/></g><g class=\"a-1r\" fill=\"#feaccf\" stroke=\"#043020\" stroke-width=\"7\" stroke-linejoin=\"round\"><path d=\"M908 770H938V897H908ZM790 770H820V897H790Z\"/><rect x=\"898\" y=\"520\" width=\"50\" height=\"240\" rx=\"24\"/><rect x=\"768\" y=\"735\" width=\"180\" height=\"44\" rx=\"18\"/></g><g class=\"a-1t\"><g class=\"a-1i\"><use href=\"#m-happy\" transform=\"translate(500 645) scale(1.72)\"/><g class=\"a-1f\"><path d=\"M500 575V225\" stroke=\"#b27a3c\" stroke-width=\"14\" stroke-linecap=\"round\"/><ellipse cx=\"500\" cy=\"576\" rx=\"36\" ry=\"13\" fill=\"#043020\"/><g class=\"a-1w\"><path d=\"M507 232Q560 205 610 232T700 232V344Q655 368 610 344T507 344Z\" fill=\"#ffffff\" stroke=\"#043020\" stroke-width=\"7\" stroke-linejoin=\"round\"/></g></g></g></g></svg>"
+   },
+   {
+    "theme": "pink",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 1000 1000\"><style>.a-2t,.a-2p,.a-2q,.a-2r,.a-2s,.a-2v,.a-2l,.a-2m,.a-2d{transform-box:fill-box;transform-origin:center;animation-fill-mode:both}.a-2t{animation:a-2t .6s ease-out}.a-2p,.a-2q,.a-2r,.a-2s{transform-origin:50% 100%;animation:a-2p .5s cubic-bezier(.3,1.6,.5,1) both}.a-2q{animation-delay:.1s}.a-2r{animation-delay:.2s}.a-2s{animation-delay:.3s}.a-2l{transform-origin:100% 100%;animation:a-2l 1s 1.1s ease-in-out both}.a-2m{transform-origin:0% 100%;animation:a-2m 1s 1.1s ease-in-out both}.a-2v{animation:a-2v .12s 1.5s linear 10 both}.a-2d{animation:a-2d .8s 1.6s ease-in both}@keyframes a-2t{from{transform:translateY(80px);opacity:0}to{transform:none;opacity:1}}@keyframes a-2p{from{transform:scale(0)}to{transform:scale(1)}}@keyframes a-2l{50%,100%{transform:rotate(7deg)}}@keyframes a-2m{50%,100%{transform:rotate(-7deg)}}@keyframes a-2v{25%{transform:translateX(-7px)}75%{transform:translateX(7px)}}@keyframes a-2d{from{transform:translateY(-30px);opacity:0}to{transform:translateY(20px);opacity:1}}</style><path d=\"M40 932H960\" stroke=\"#024930\" stroke-width=\"12\" stroke-linecap=\"round\"/><g class=\"a-2t\"><g class=\"a-2v\"><use href=\"#m-worried\" transform=\"translate(500 665) scale(1.8)\"/></g></g><g class=\"a-2l\"><g class=\"a-2p\"><path d=\"M300 585L150 440\" stroke=\"#043020\" stroke-width=\"14\" stroke-linecap=\"round\"/><circle cx=\"150\" cy=\"440\" r=\"95\" fill=\"#ffffff\" stroke=\"#043020\" stroke-width=\"8\"/><path d=\"M105 485Q85 385 205 385Q210 495 105 485Z\" fill=\"#8a9a5b\" stroke=\"#024930\" stroke-width=\"8\"/><path d=\"M100 492L175 415\" stroke=\"#024930\" stroke-width=\"8\" stroke-linecap=\"round\"/></g></g><g class=\"a-2l\"><g class=\"a-2q\"><path d=\"M410 560L350 330\" stroke=\"#043020\" stroke-width=\"14\" stroke-linecap=\"round\"/><circle cx=\"350\" cy=\"330\" r=\"95\" fill=\"#ffffff\" stroke=\"#043020\" stroke-width=\"8\"/><path d=\"M315 300Q345 275 375 305L320 395Q305 398 308 383Z\" fill=\"#f2a33a\" stroke=\"#b27a3c\" stroke-width=\"7\" stroke-linejoin=\"round\"/><path d=\"M348 290Q340 250 360 260Q362 275 355 292Q372 255 392 265Q390 285 362 295Q390 280 405 298Q390 315 365 303Z\" fill=\"#024930\"/></g></g><g class=\"a-2m\"><g class=\"a-2r\"><path d=\"M590 560L650 330\" stroke=\"#043020\" stroke-width=\"14\" stroke-linecap=\"round\"/><circle cx=\"650\" cy=\"330\" r=\"95\" fill=\"#ffffff\" stroke=\"#043020\" stroke-width=\"8\"/><path d=\"M650 395V290\" stroke=\"#b27a3c\" stroke-width=\"9\" stroke-linecap=\"round\"/><g fill=\"#f5d33f\" stroke=\"#b27a3c\" stroke-width=\"5\"><ellipse cx=\"650\" cy=\"272\" rx=\"13\" ry=\"24\"/><ellipse cx=\"627\" cy=\"300\" rx=\"12\" ry=\"24\" transform=\"rotate(-35 627 300)\"/><ellipse cx=\"673\" cy=\"300\" rx=\"12\" ry=\"24\" transform=\"rotate(35 673 300)\"/><ellipse cx=\"627\" cy=\"342\" rx=\"12\" ry=\"24\" transform=\"rotate(-35 627 342)\"/><ellipse cx=\"673\" cy=\"342\" rx=\"12\" ry=\"24\" transform=\"rotate(35 673 342)\"/></g><path d=\"M590 270L710 390\" stroke=\"#e8553f\" stroke-width=\"18\" stroke-linecap=\"round\"/></g></g><g class=\"a-2m\"><g class=\"a-2s\"><path d=\"M700 585L850 440\" stroke=\"#043020\" stroke-width=\"14\" stroke-linecap=\"round\"/><circle cx=\"850\" cy=\"440\" r=\"95\" fill=\"#ffffff\" stroke=\"#043020\" stroke-width=\"8\"/><g fill=\"#024930\"><path d=\"M797 380H807V420H815V380H825V420H833V380H843V435Q843 457 828 463V513Q828 523 820 523T812 513V463Q797 457 797 435Z\"/><path d=\"M866 515V380Q866 372 874 374Q904 394 902 474H886V515Q886 525 876 525T866 515Z\"/></g></g></g><g class=\"a-2d\"><path d=\"M810 590Q838 630 826 645Q810 660 794 645Q782 630 810 590Z\" fill=\"#ffffff\" stroke=\"#024930\" stroke-width=\"6\"/></g></svg>"
+   },
+   {
+    "theme": "lime",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 1000 1000\"><style>.a-3t,.a-3h,.a-3a,.a-3b,.a-3c,.a-3d,.a-3k,.a-3m,.a-3n,.a-3o,.a-3s{transform-box:fill-box;transform-origin:center;animation-fill-mode:both}.a-3t{animation:a-3t .6s ease-out}.a-3h{animation:a-3h .6s .15s ease-out both}.a-3k,.a-3m,.a-3n,.a-3o{animation:a-3k .4s .8s cubic-bezier(.3,1.6,.5,1) both}.a-3m{animation-delay:1.15s}.a-3n{animation-delay:1.5s}.a-3o{animation-delay:1.85s}.a-3a{animation:a-3a .6s .95s ease-out both}.a-3b{animation:a-3b .6s 1.3s ease-out both}.a-3c{animation:a-3c .6s 1.65s ease-out both}.a-3d{animation:a-3d .6s 2s ease-out both}.a-3s{animation:a-3s .5s 2.6s ease-in-out 2 both}@keyframes a-3t{from{transform:translateY(70px);opacity:0}to{transform:none;opacity:1}}@keyframes a-3h{from{transform:scale(.4);opacity:0}to{transform:none;opacity:1}}@keyframes a-3k{from{transform:scale(0)}to{transform:scale(1)}}@keyframes a-3a{from{transform:translate(365px,-340px) scale(.2);opacity:0}to{transform:none;opacity:1}}@keyframes a-3b{from{transform:translate(190px,-260px) scale(.2);opacity:0}to{transform:none;opacity:1}}@keyframes a-3c{from{transform:translate(-190px,-260px) scale(.2);opacity:0}to{transform:none;opacity:1}}@keyframes a-3d{from{transform:translate(-365px,-340px) scale(.2);opacity:0}to{transform:none;opacity:1}}@keyframes a-3s{50%{transform:translateY(-10px)}}</style><path d=\"M40 915H960\" stroke=\"#024930\" stroke-width=\"12\" stroke-linecap=\"round\"/><g fill=\"#d9a35b\" stroke=\"#043020\" stroke-width=\"7\" stroke-linejoin=\"round\"><path d=\"M80 700H105V910H80ZM165 700H190V910H165ZM810 700H835V910H810ZM895 700H920V910H895Z\"/><rect x=\"45\" y=\"680\" width=\"180\" height=\"34\" rx=\"12\"/><rect x=\"775\" y=\"680\" width=\"180\" height=\"34\" rx=\"12\"/></g><g class=\"a-3t\"><use href=\"#m-happy\" transform=\"translate(500 665) scale(1.7)\"/></g><g class=\"a-3h\"><rect x=\"380\" y=\"140\" width=\"240\" height=\"450\" rx=\"36\" fill=\"#043020\"/><rect x=\"396\" y=\"178\" width=\"208\" height=\"374\" rx=\"12\" fill=\"#ffffff\"/><path d=\"M470 160H530\" stroke=\"#f9ffe9\" stroke-width=\"9\" stroke-linecap=\"round\"/><g fill=\"#f9ffe9\"><path d=\"M406 220H496V310H406ZM504 220H594V310H504ZM406 320H496V410H406ZM504 320H594V410H504Z\"/></g><g fill=\"#024930\"><path d=\"M418 265H484Q480 298 451 298T418 265ZM516 265H582Q578 298 549 298T516 265ZM418 365H484Q480 398 451 398T418 365ZM516 365H582Q578 398 549 398T516 365Z\"/></g><circle cx=\"451\" cy=\"258\" r=\"20\" fill=\"#f5d33f\"/><circle cx=\"549\" cy=\"258\" r=\"20\" fill=\"#f2a33a\"/><circle cx=\"451\" cy=\"358\" r=\"20\" fill=\"#8a9a5b\"/><circle cx=\"549\" cy=\"358\" r=\"20\" fill=\"#e8553f\"/><rect x=\"425\" y=\"460\" width=\"150\" height=\"54\" rx=\"27\" fill=\"#e8553f\"/><g fill=\"none\" stroke=\"#e8553f\" stroke-width=\"9\"><g class=\"a-3k\"><rect x=\"406\" y=\"220\" width=\"90\" height=\"90\" rx=\"14\"/></g><g class=\"a-3m\"><rect x=\"504\" y=\"220\" width=\"90\" height=\"90\" rx=\"14\"/></g><g class=\"a-3n\"><rect x=\"406\" y=\"320\" width=\"90\" height=\"90\" rx=\"14\"/></g><g class=\"a-3o\"><rect x=\"504\" y=\"320\" width=\"90\" height=\"90\" rx=\"14\"/></g></g></g><g class=\"a-3a\"><g transform=\"translate(135 680) scale(.8)\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"><path d=\"M-92 -70Q-80 -150 0 -145Q80 -150 92 -70Z\" fill=\"#f5d33f\" stroke=\"#b27a3c\"/><path d=\"M-70 -88Q-35 -135 0 -100T68 -95M-45 -75Q0 -120 45 -78\" fill=\"none\" stroke=\"#f2a33a\"/><g fill=\"#e8553f\"><circle cx=\"-25\" cy=\"-122\" r=\"17\"/><circle cx=\"35\" cy=\"-112\" r=\"15\"/></g><path d=\"M-108 -72H108Q102 0 45 0H-45Q-102 0 -108 -72Z\" fill=\"#024930\" stroke=\"#043020\"/></g></g><g class=\"a-3b\"><g transform=\"translate(310 610) scale(.62)\" stroke-width=\"9\" stroke-linejoin=\"round\"><path d=\"M-92 -70Q-70 -155 5 -120V-70Z\" fill=\"#ffffff\" stroke=\"#b27a3c\"/><path d=\"M-5 -70Q0 -145 50 -135Q95 -120 92 -70Z\" fill=\"#f2a33a\" stroke=\"#b27a3c\"/><g fill=\"#8a9a5b\"><circle cx=\"28\" cy=\"-105\" r=\"13\"/><circle cx=\"63\" cy=\"-90\" r=\"11\"/></g><path d=\"M-108 -72H108Q102 0 45 0H-45Q-102 0 -108 -72Z\" fill=\"#e8553f\" stroke=\"#043020\"/></g></g><g class=\"a-3c\"><g transform=\"translate(690 610) scale(.62)\" stroke-width=\"9\" stroke-linejoin=\"round\"><path d=\"M-90 -70Q-80 -145 0 -140Q80 -145 90 -70Z\" fill=\"#ffffff\" stroke=\"#b27a3c\"/><g fill=\"#8a9a5b\"><ellipse cx=\"-45\" cy=\"-98\" rx=\"30\" ry=\"16\"/><ellipse cx=\"-20\" cy=\"-120\" rx=\"28\" ry=\"14\"/></g><g fill=\"#e8553f\"><circle cx=\"25\" cy=\"-112\" r=\"18\"/><circle cx=\"57\" cy=\"-90\" r=\"16\"/></g><circle cx=\"5\" cy=\"-88\" r=\"17\" fill=\"#f5d33f\"/><path d=\"M-108 -72H108Q102 0 45 0H-45Q-102 0 -108 -72Z\" fill=\"#024930\" stroke=\"#043020\"/></g></g><g class=\"a-3d\"><g transform=\"translate(865 680) scale(.8)\" stroke-width=\"7\" stroke-linejoin=\"round\"><g stroke=\"#043020\"><path d=\"M-85 -70L-70 -125L-30 -105L-35 -70Z\" fill=\"#f2a33a\"/><circle cx=\"-8\" cy=\"-105\" r=\"30\" fill=\"#e8553f\"/><path d=\"M15 -75L30 -138L65 -125L55 -70Z\" fill=\"#8a9a5b\"/><circle cx=\"70\" cy=\"-90\" r=\"24\" fill=\"#d9a35b\"/></g><path d=\"M-108 -72H108Q102 0 45 0H-45Q-102 0 -108 -72Z\" fill=\"#e8553f\" stroke=\"#043020\"/></g></g><g class=\"a-3s\" fill=\"none\" stroke=\"#8a9a5b\" stroke-width=\"10\" stroke-linecap=\"round\"><path d=\"M135 545Q112 520 135 495T135 450M310 505Q290 482 310 460T310 420M690 505Q670 482 690 460T690 420M865 545Q842 520 865 495T865 450\"/></g></svg>"
+   },
+   {
+    "theme": "green",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 1000 1000\"><style>.a-4l,.a-4r,.a-4a,.a-4b,.a-4w,.a-4h,.a-4s,.a-4i,.a-4f{transform-box:fill-box;transform-origin:center;animation-fill-mode:both}.a-4l,.a-4a{animation:a-4l .8s ease-out both}.a-4r,.a-4b{animation:a-4r .8s ease-out both}.a-4a,.a-4b{animation-delay:.15s}.a-4w{animation:a-4w .5s 1.4s both}.a-4h{animation:a-4h .5s 1.4s both}.a-4i{animation:a-4i 1.2s 2s ease-in-out 2 both}.a-4s{animation:a-4s 1.3s .9s ease-in-out 2 both}.a-4f{transform-origin:0% 50%;animation:a-4f .7s 2s ease-in-out 3 both}@keyframes a-4l{from{transform:translateX(-500px);opacity:0}to{transform:none;opacity:1}}@keyframes a-4r{from{transform:translateX(500px);opacity:0}to{transform:none;opacity:1}}@keyframes a-4w{from{opacity:1}to{opacity:0}}@keyframes a-4h{from{opacity:0}to{opacity:1}}@keyframes a-4i{50%{transform:translateY(-12px)}}@keyframes a-4s{from{transform:translateY(15px);opacity:.2}50%{opacity:1}to{transform:translateY(-15px);opacity:.7}}@keyframes a-4f{50%{transform:scaleX(.82) skewY(6deg)}}</style><path d=\"M50 920V600C50 300 250 180 500 180S950 300 950 600V920Z\" fill=\"#f9ffe9\"/><path d=\"M50 912H950\" stroke=\"#b27a3c\" stroke-width=\"16\" stroke-linecap=\"round\"/><g class=\"a-4i\"><g class=\"a-4w\"><use href=\"#m-worried\" transform=\"translate(500 660) scale(1.7)\"/></g><g class=\"a-4h\"><use href=\"#m-happy\" transform=\"translate(500 660) scale(1.7)\"/></g></g><path d=\"M500 560V225\" stroke=\"#b27a3c\" stroke-width=\"11\" stroke-linecap=\"round\"/><g class=\"a-4f\"><path d=\"M505 230Q535 212 565 230T625 230V300Q595 318 565 300T505 300Z\" fill=\"#ffffff\" stroke=\"#043020\" stroke-width=\"6\"/></g><g class=\"a-4l\"><g transform=\"translate(375 600)\" stroke-width=\"7\" stroke-linejoin=\"round\" stroke-linecap=\"round\"><path d=\"M-92 -70Q-80 -150 0 -145Q80 -150 92 -70Z\" fill=\"#f5d33f\" stroke=\"#b27a3c\"/><path d=\"M-70 -88Q-35 -135 0 -100T68 -95M-45 -75Q0 -120 45 -78\" fill=\"none\" stroke=\"#f2a33a\"/><g fill=\"#e8553f\"><circle cx=\"-25\" cy=\"-122\" r=\"17\"/><circle cx=\"35\" cy=\"-112\" r=\"15\"/></g><path d=\"M-108 -72H108Q102 0 45 0H-45Q-102 0 -108 -72Z\" fill=\"#024930\" stroke=\"#043020\"/><path d=\"M-106 -66H106\" stroke=\"#e7fe65\" stroke-width=\"13\"/></g></g><g class=\"a-4r\"><g transform=\"translate(625 600)\" stroke-width=\"7\" stroke-linejoin=\"round\" stroke-linecap=\"round\"><path d=\"M-92 -70Q-70 -155 5 -120V-70Z\" fill=\"#ffffff\" stroke=\"#b27a3c\"/><path d=\"M-5 -70Q0 -145 50 -135Q95 -120 92 -70Z\" fill=\"#f2a33a\" stroke=\"#b27a3c\"/><g fill=\"#8a9a5b\"><circle cx=\"28\" cy=\"-105\" r=\"13\"/><circle cx=\"63\" cy=\"-90\" r=\"11\"/></g><path d=\"M-108 -72H108Q102 0 45 0H-45Q-102 0 -108 -72Z\" fill=\"#e8553f\" stroke=\"#043020\"/><path d=\"M-106 -66H106\" stroke=\"#feaccf\" stroke-width=\"13\"/></g></g><g class=\"a-4a\"><path d=\"M115 750V900M175 750V900\" stroke=\"#043020\" stroke-width=\"30\" stroke-linecap=\"round\"/><path d=\"M85 770V525Q85 455 145 455T205 525V770Z\" fill=\"#024930\"/><circle cx=\"145\" cy=\"390\" r=\"48\" fill=\"#b27a3c\"/><g transform=\"translate(145 695) scale(.85)\" stroke-width=\"7\" stroke-linejoin=\"round\"><path d=\"M-90 -70Q-80 -145 0 -140Q80 -145 90 -70Z\" fill=\"#ffffff\" stroke=\"#b27a3c\"/><g fill=\"#8a9a5b\"><ellipse cx=\"-45\" cy=\"-98\" rx=\"30\" ry=\"16\"/><ellipse cx=\"-20\" cy=\"-120\" rx=\"28\" ry=\"14\"/></g><g fill=\"#e8553f\"><circle cx=\"25\" cy=\"-112\" r=\"18\"/><circle cx=\"57\" cy=\"-90\" r=\"16\"/></g><circle cx=\"5\" cy=\"-88\" r=\"17\" fill=\"#f5d33f\"/><path d=\"M-108 -72H108Q102 0 45 0H-45Q-102 0 -108 -72Z\" fill=\"#f2a33a\" stroke=\"#043020\"/><path d=\"M-106 -66H106\" stroke=\"#e7fe65\" stroke-width=\"13\"/></g><g fill=\"#b27a3c\" stroke=\"#043020\" stroke-width=\"5\"><circle cx=\"100\" cy=\"678\" r=\"22\"/><circle cx=\"190\" cy=\"678\" r=\"22\"/></g></g><g class=\"a-4b\"><path d=\"M825 750V900M885 750V900\" stroke=\"#043020\" stroke-width=\"30\" stroke-linecap=\"round\"/><path d=\"M795 770V525Q795 455 855 455T915 525V770Z\" fill=\"#8a9a5b\"/><circle cx=\"855\" cy=\"390\" r=\"48\" fill=\"#d9a35b\"/><g transform=\"translate(855 695) scale(.85)\" stroke-width=\"7\" stroke-linejoin=\"round\"><g stroke=\"#043020\" stroke-width=\"5\"><path d=\"M-85 -70L-70 -125L-30 -105L-35 -70Z\" fill=\"#f2a33a\"/><circle cx=\"-8\" cy=\"-105\" r=\"30\" fill=\"#e8553f\"/><path d=\"M15 -75L30 -138L65 -125L55 -70Z\" fill=\"#8a9a5b\"/><circle cx=\"70\" cy=\"-90\" r=\"24\" fill=\"#d9a35b\"/></g><path d=\"M-108 -72H108Q102 0 45 0H-45Q-102 0 -108 -72Z\" fill=\"#e8553f\" stroke=\"#043020\"/><path d=\"M-106 -66H106\" stroke=\"#feaccf\" stroke-width=\"13\"/></g><g fill=\"#d9a35b\" stroke=\"#043020\" stroke-width=\"5\"><circle cx=\"810\" cy=\"678\" r=\"22\"/><circle cx=\"900\" cy=\"678\" r=\"22\"/></g></g><g class=\"a-4s\" fill=\"none\" stroke=\"#8a9a5b\" stroke-width=\"10\" stroke-linecap=\"round\"><path d=\"M360 430Q335 400 360 375T360 325M665 430Q640 400 665 375T665 325\"/></g><g class=\"a-4s\" fill=\"none\" stroke=\"#ffffff\" stroke-width=\"10\" stroke-linecap=\"round\"><path d=\"M145 560Q125 540 145 520T145 485M855 560Q835 540 855 520T855 485\"/></g></svg>"
+   }
+  ]
+ },
+ "checks": [
+  {
+   "round": 1,
+   "problems": {
+    "carousel": [
+     "Slide 5: 'Bella&Bona kocht jeden Morgen frisch, für Mehrwegschalen.' is broken German and says they cook for the containers. Say that the food is cooked fresh each morning and delivered to the office in reusable containers (Mehrwegschalen).",
+     "Slide 3: 'Sogar Alles egal hat jetzt eine Meinung' reads like a grammar mistake, because 'Alles egal' is used as a name without quotation marks. Write „Alles egal“ in quotes, or name it clearly as a delegation."
+    ],
+    "video": [
+     "Scene 4 headline: 'Sogar Alles egal ist zufrieden.' is hard to parse. Put „Alles egal“ in quotation marks.",
+     "Scene 4 caption: 'wollt ihr zuerst probieren?' means 'do you want to taste before doing something else'. The intended meaning is 'be the first to try', so write e.g. 'wollt ihr als Erste probieren?'."
+    ]
+   },
+   "design_problems": {
+    "carousel": [
+     "Slide 2: a stray red '<' shape sits between the carrot sign and the wheat sign and looks like a typo. Remove it.",
+     "Slide 2: the fourth sign ('alles egal') shows a strange rake or trident shape that is hard to recognise. Draw a clear fork and knife, or another clear symbol.",
+     "Slide 3: the buildings look like plain houses, not restaurants, and the crossing red lines have no clear meaning. The paper and stick lying on the table cannot be recognised. Draw clear restaurants (awning, plate sign), show one far away and one with a small side salad, and remove the lines and the unclear object.",
+     "Slide 4: the two dark flat ovals on the floor cannot be recognised, and the two outer bowls are held by cut-off arms floating in the air. Remove the ovals and attach the arms to simple figures, or set the bowls down."
+    ],
+    "video": [
+     "Scene 3: the graphic contradicts the text. The text gives the solution (everyone chooses, Bella&Bona by app or browser), but the table is still worried and sweating, tangled in red strings to restaurants, with its white flag fallen. It can also look as if Bella&Bona connects to these restaurants. Show a happy table with individual dishes and a phone or laptop for choosing.",
+     "Scene 4: the two yellow-green ovals beside the table legs cannot be recognised, and the outer bowls sit on floating brown stubs that look like pan handles. Remove the ovals and show the bowls held by simple figures or placed on the table."
+    ]
+   },
+   "note": "The table as a patient diplomat is a strong, friendly and consistent idea, but the middle of the story (restaurants, strings, props) is visually unclear and weakens the peace-solution payoff."
+  },
+  {
+   "round": 2,
+   "problems": {},
+   "design_problems": {
+    "video": [
+     "Scene 2: the icon on the fourth sign (for 'alles egal') cannot be recognised. It looks like a trident or rake, not cutlery. Redraw it as a clear fork and knife side by side, like on carousel slide 2."
+    ]
+   },
+   "note": "The table as a patient peace negotiator is a clear, friendly idea that fits the topic of different food wishes and stays consistent across all three formats."
+  },
+  {
+   "round": 3,
+   "problems": {},
+   "design_problems": {},
+   "note": "The table as a patient diplomat is a strong, consistent idea that fits the claims; the only weak spot is that \\\"Sogar „Alles egal“ ist zufrieden\\\" in the video lacks the setup the carousel gives it (that \\\"Alles egal\\\" suddenly has an opinion)."
+  }
+ ],
+ "rows": [
+  {
+   "creative_id": "B1-03-IMG",
+   "batch": "1",
+   "city": "Nürnberg",
+   "brief_id": "B1-03",
+   "lead_id": "nuernberg:umweltbank.de",
+   "target_company": "UmweltBank AG",
+   "persona": "Personalleitung einer Bank mit Nachhaltigkeitsfokus, rund 360 Leute vor Ort, viele offene Stellen",
+   "angle_id": "A07",
+   "angle": "Ein Tisch, vier Wünsche",
+   "character": "Ein runder Konferenztisch als geduldiger Diplomat",
+   "hook": "Vier Wünsche bei euch? Setzt euch.",
+   "hook_english": "Four different wishes on your team? Have a seat.",
+   "format": "image",
+   "file": "output/creatives/nuernberg_batch_1/B1-03-IMG_ein-tisch-vier-wuensche.png",
+   "post_text": "Vegan, vegetarisch, glutenfrei, alles egal. Ein gemeinsames Lokal? Die Verhandlungen dauern an. Mit Bella&Bona wählt jede Person ihr Gericht selbst. Für Nürnberg suchen wir die ersten Teams. Meldet euch zum kostenlosen Probeessen.",
+   "cta": "Kostenloses Probeessen",
+   "all_text": "Vier Wünsche bei euch? Setzt euch. / Ich suche kein Lokal mehr für alle. Bei Bella&Bona wählt jede Person selbst.",
+   "facts_used": "Mitarbeitende wählen täglich aus 30+ Gerichten, per App oder Browser, auch vegan, vegetarisch und glutenfrei | Jeden Morgen in eigenen Küchen frisch gekocht und in Mehrwegschalen ins Büro geliefert",
+   "quality_check": "passed",
+   "check_notes": "The table as a patient diplomat is a strong, consistent idea that fits the claims; the only weak spot is that \\\"Sogar „Alles egal“ ist zufrieden\\\" in the video lacks the setup the carousel gives it (that \\\"Alles egal\\\" suddenly has an opinion).",
+   "made_with": "Claude design (vector graphics), no picture model",
+   "seconds": "",
+   "approval": "waiting",
+   "utm_link": "?utm_source=meta_or_linkedin&utm_campaign=bb_nuernberg_b1&utm_content=B1-03-IMG",
+   "targeting": "LinkedIn: company list (UmweltBank AG) + job functions HR, Administration, Management; Meta: Nürnberg + 25 km, interests HR / office management",
+   "why_this_angle": "A large, growing, sustainability-minded team is likely to have varied food preferences, and individual choice adds something to the meal benefit already in place.",
+   "made_at": "2026-12-30 10:54"
+  },
+  {
+   "creative_id": "B1-03-CAR",
+   "batch": "1",
+   "city": "Nürnberg",
+   "brief_id": "B1-03",
+   "lead_id": "nuernberg:umweltbank.de",
+   "target_company": "UmweltBank AG",
+   "persona": "Personalleitung einer Bank mit Nachhaltigkeitsfokus, rund 360 Leute vor Ort, viele offene Stellen",
+   "angle_id": "A07",
+   "angle": "Ein Tisch, vier Wünsche",
+   "character": "Ein runder Konferenztisch als geduldiger Diplomat",
+   "hook": "Vier Wünsche bei euch? Setzt euch.",
+   "hook_english": "Four different wishes on your team? Have a seat.",
+   "format": "carousel",
+   "file": "output/creatives/nuernberg_batch_1/B1-03-CAR_ein-tisch-vier-wuensche.pdf",
+   "post_text": "Als Konferenztisch habe ich viel gehört. Vor allem: „Da finde ich nichts.“ Mein Friedensplan braucht kein gemeinsames Lokal und kommt in Mehrwegschalen. Für Nürnberg suchen wir die ersten Teams. Meldet euch zum kostenlosen Probeessen.",
+   "cta": "Kostenloses Probeessen",
+   "all_text": "Vier Wünsche bei euch? Setzt euch. / Ich bin euer Konferenztisch. Neutral, rund und mit sehr viel Geduld. | Die Delegationen sind vollzählig. / Vegan, vegetarisch, glutenfrei und alles egal. Gesucht wird ein Lokal für alle. | Dritte Runde. Die Gespräche wackeln. / Ein Lokal ist zu weit, eins hat nur Beilagensalat. Sogar „Alles egal“ hat jetzt eine Meinung. | Mein Vorschlag: Niemand muss sich einigen. / Jede Person wählt selbst, per App oder Browser. Täglich 30+ Gerichte, auch vegan und glutenfrei. | Frieden. Und niemand hat nachgegeben. / Bella&Bona: jeden Morgen frisch gekocht, in Mehrwegschalen ins Büro geliefert. Nürnberg, probiert als Erste.",
+   "facts_used": "Mitarbeitende wählen täglich aus 30+ Gerichten, per App oder Browser, auch vegan, vegetarisch und glutenfrei | Jeden Morgen in eigenen Küchen frisch gekocht und in Mehrwegschalen ins Büro geliefert",
+   "quality_check": "passed after fix",
+   "check_notes": "fixed in 2 round(s): Slide 5: 'Bella&Bona kocht jeden Morgen frisch, für Mehrwegschalen.' is broken German and says they cook for the containers. Say that the food is cooked fresh each morning and delivered to the office in reusable containers (Mehrwegschalen).; Slide 3: 'Sogar Alles egal hat jetzt eine Meinung' reads like a grammar mistake, because 'Alles egal' is used as a name without quotation marks. Write „Alles egal“ in quotes, or name it clearly as a delegation.",
+   "made_with": "Claude design (vector graphics), no picture model",
+   "seconds": "",
+   "approval": "waiting",
+   "utm_link": "?utm_source=meta_or_linkedin&utm_campaign=bb_nuernberg_b1&utm_content=B1-03-CAR",
+   "targeting": "LinkedIn: company list (UmweltBank AG) + job functions HR, Administration, Management; Meta: Nürnberg + 25 km, interests HR / office management",
+   "why_this_angle": "A large, growing, sustainability-minded team is likely to have varied food preferences, and individual choice adds something to the meal benefit already in place.",
+   "made_at": "2026-12-30 10:54"
+  },
+  {
+   "creative_id": "B1-03-VID",
+   "batch": "1",
+   "city": "Nürnberg",
+   "brief_id": "B1-03",
+   "lead_id": "nuernberg:umweltbank.de",
+   "target_company": "UmweltBank AG",
+   "persona": "Personalleitung einer Bank mit Nachhaltigkeitsfokus, rund 360 Leute vor Ort, viele offene Stellen",
+   "angle_id": "A07",
+   "angle": "Ein Tisch, vier Wünsche",
+   "character": "Ein runder Konferenztisch als geduldiger Diplomat",
+   "hook": "Vier Wünsche? Setzt euch.",
+   "hook_english": "Four different wishes on your team? Have a seat.",
+   "format": "video",
+   "file": "output/creatives/nuernberg_batch_1/B1-03-VID_ein-tisch-vier-wuensche.mp4",
+   "post_text": "Protokoll vom Konferenztisch: vier Wünsche, keine Einigung, dann eine einfache Idee. Jede Person wählt selbst. Für Nürnberg suchen wir die ersten Teams. Meldet euch zum kostenlosen Probeessen.",
+   "cta": "Kostenloses Probeessen",
+   "all_text": "Vier Wünsche? Setzt euch. / Ich bin der Tisch. Ich vermittle hier nur. | Ein Lokal für alle? / Vegan, vegetarisch, glutenfrei, alles egal. Es hakt. | Jede Person wählt selbst. / Mein Friedensplan: Bella&Bona, per App oder Browser. | Sogar „Alles egal“ ist zufrieden. / Nürnberg, wollt ihr als Erste probieren? Ich decke schon mal.",
+   "facts_used": "Mitarbeitende wählen täglich aus 30+ Gerichten, per App oder Browser, auch vegan, vegetarisch und glutenfrei | Jeden Morgen in eigenen Küchen frisch gekocht und in Mehrwegschalen ins Büro geliefert",
+   "quality_check": "passed after fix",
+   "check_notes": "fixed in 2 round(s): Scene 4 headline: 'Sogar Alles egal ist zufrieden.' is hard to parse. Put „Alles egal“ in quotation marks.; Scene 4 caption: 'wollt ihr zuerst probieren?' means 'do you want to taste before doing something else'. The intended meaning is 'be the first to try', so write e.g. 'wollt ihr als Erste probieren?'.",
+   "made_with": "Claude design (vector graphics), no picture model, silent",
+   "seconds": 15.0,
+   "approval": "waiting",
+   "utm_link": "?utm_source=meta_or_linkedin&utm_campaign=bb_nuernberg_b1&utm_content=B1-03-VID",
+   "targeting": "LinkedIn: company list (UmweltBank AG) + job functions HR, Administration, Management; Meta: Nürnberg + 25 km, interests HR / office management",
+   "why_this_angle": "A large, growing, sustainability-minded team is likely to have varied food preferences, and individual choice adds something to the meal benefit already in place.",
+   "made_at": "2026-12-30 10:54"
+  }
+ ]
+}

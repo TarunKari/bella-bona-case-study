@@ -1,0 +1,161 @@
+{
+ "brief": {
+  "brief_id": "C-D9C9",
+  "batch": "custom",
+  "city": "Nürnberg",
+  "lead_id": "",
+  "company": "",
+  "persona": "manager",
+  "angle_id": "custom",
+  "angle": "manager waiting for the lunch time",
+  "character": "eine passende, freundliche Figur aus dem Büroalltag",
+  "scenario": "manager waiting for the lunch time",
+  "story": "kurze Geschichte mit Pointe",
+  "hook": "",
+  "tone": "trocken-humorvoll",
+  "why": "typed in the form",
+  "targeting": "LinkedIn: company list (Top 10 list) + job functions HR, Administration, Management; Meta: Nürnberg + 25 km, interests HR / office management"
+ },
+ "story": {
+  "character": "A friendly office coffee mug icon: rounded teal body, coral handle on the right, cream rim, dark coffee inside, two small oval eyes, soft rosy cheeks, tiny curved mouth, a little curl of steam. Flat vector, thick simple shapes.",
+  "pictures": [
+   {
+    "picture": "The teal mug with tired, dreamy eyes on a desk, three brown coffee rings beside it, a thought bubble above showing one steaming plate with a fork."
+   },
+   {
+    "picture": "The mug, sleepy, being refilled by a coffee pot, next to a tall stack of plain closed folders and a lonely empty plate with fork and knife."
+   },
+   {
+    "picture": "The nervous mug surrounded by three simple faceless figures, each with an empty speech bubble holding a different food icon: pizza slice, sandwich, noodle box."
+   },
+   {
+    "picture": "The relieved, smiling mug beside reusable bowls with warm pasta, curry, a rice bowl and roasted vegetables, hands sharing the food."
+   }
+  ],
+  "image": {
+   "headline": "Vierter Kaffee. Immer noch kein Mittag.",
+   "sub": "Ich bin die Tasse der Teamleitung. Wir warten beide. Nur ich werde dabei ständig leer.",
+   "post_text": "Zwischen zweitem Meeting und Mittagspause liegen gefühlt drei Werktage. Bei Bella&Bona wählt euer Team aus 30+ Gerichten, frisch gekocht in eigenen Küchen. Für Nürnberg suchen wir die ersten Unternehmen. Meldet euch für ein kostenloses Probeessen."
+  },
+  "carousel": {
+   "slides": [
+    {
+     "headline": "Vierter Kaffee. Immer noch kein Mittag.",
+     "sub": "Ich bin die Tasse. Mein Mensch leitet ein Team und schaut heute auffällig oft in mich hinein."
+    },
+    {
+     "headline": "Noch ein kurzes Thema vor dem Essen.",
+     "sub": "Das Thema ist nicht kurz. Mein Mensch hält tapfer durch. Ich werde wieder gefüllt."
+    },
+    {
+     "headline": "Dann fragt das Team: Wo essen wir?",
+     "sub": "Drei Vorschläge, kein Beschluss. Mein Mensch greift nach mir. Schon wieder."
+    },
+    {
+     "headline": "So geht Mittag mit Bella&Bona",
+     "sub": "Morgens frisch in eigenen Küchen gekocht, ins Büro geliefert. Alle wählen selbst aus 30+ Gerichten."
+    },
+    {
+     "headline": "Und ich? Stehe jetzt kalt daneben.",
+     "sub": "Bella&Bona sucht in Nürnberg die ersten Teams. Probiert das Essen kostenlos und unverbindlich."
+    }
+   ],
+   "post_text": "Die Bürotasse hat heute viel gesehen, nur kein Mittagessen. Bella&Bona kocht jeden Morgen in eigenen Küchen und liefert in Mehrwegschalen. Nach Nürnberg noch nicht, dafür suchen wir die ersten Teams. Meldet euch für ein kostenloses Probeessen."
+  },
+  "video": {
+   "scenes": [
+    {
+     "headline": "Vierter Kaffee. Kein Mittag.",
+     "caption": "Ich bin die Tasse. Mein Mensch wartet auf Mittag."
+    },
+    {
+     "headline": "Dann fragt das Team",
+     "caption": "„Wo essen wir?“ Mein Mensch trinkt erst mal. Aus mir."
+    },
+    {
+     "headline": "Bella&Bona: Alle wählen selbst",
+     "caption": "30+ Gerichte. Die Frage ist damit durch."
+    },
+    {
+     "headline": "Jetzt werde nur ich kalt",
+     "caption": "Probiert es mit eurem Team. Ich halte das aus."
+    }
+   ],
+   "post_text": "Die längste Strecke im Büro führt vom Vormittag zur Mittagspause. Fragt die Tasse. Mit Bella&Bona wählt euer Team aus 30+ Gerichten, per App oder Browser. Für Nürnberg suchen wir die ersten Teams. Meldet euch für ein kostenloses Probeessen."
+  },
+  "hook_english": "Fourth coffee. Still no lunch.",
+  "facts_used": [
+   "Mitarbeitende wählen täglich aus 30+ Gerichten, per App oder Browser, auch vegan, vegetarisch und glutenfrei",
+   "Jeden Morgen in eigenen Küchen frisch gekocht und in Mehrwegschalen ins Büro geliefert"
+  ]
+ },
+ "design": {
+  "motif_worried": "<g stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M80 -30C165 -45 165 95 75 88\" fill=\"none\" stroke=\"#f9ffe9\" stroke-width=\"42\"/><path d=\"M80 -30C165 -45 165 95 75 88\" fill=\"none\" stroke=\"#e8553f\" stroke-width=\"28\"/><path d=\"M-125 -70H85V80Q85 145 20 145H-60Q-125 145 -125 80Z\" fill=\"#024930\" stroke=\"#f9ffe9\" stroke-width=\"10\"/><ellipse cx=\"-20\" cy=\"-70\" rx=\"105\" ry=\"28\" fill=\"#f9ffe9\" stroke=\"#024930\" stroke-width=\"6\"/><ellipse cx=\"-20\" cy=\"-69\" rx=\"86\" ry=\"17\" fill=\"#b27a3c\"/><path d=\"M-32 -108q-26 -18 -4 -36q16 -12 4 -24\" fill=\"none\" stroke=\"#8a9a5b\" stroke-width=\"12\"/><circle cx=\"-84\" cy=\"55\" r=\"17\" fill=\"#feaccf\"/><circle cx=\"44\" cy=\"55\" r=\"17\" fill=\"#feaccf\"/><ellipse cx=\"-55\" cy=\"26\" rx=\"11\" ry=\"15\" fill=\"#f9ffe9\"/><ellipse cx=\"15\" cy=\"26\" rx=\"11\" ry=\"15\" fill=\"#f9ffe9\"/><path d=\"M-76 2L-45 -14M5 -14L36 2\" fill=\"none\" stroke=\"#f9ffe9\" stroke-width=\"10\"/><path d=\"M-48 80q14 -16 28 0t28 0\" fill=\"none\" stroke=\"#f9ffe9\" stroke-width=\"10\"/><path d=\"M60 -30Q82 4 60 12Q38 4 60 -30Z\" fill=\"#e5ffa6\"/></g>",
+  "motif_happy": "<g stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M80 -30C165 -45 165 95 75 88\" fill=\"none\" stroke=\"#f9ffe9\" stroke-width=\"42\"/><path d=\"M80 -30C165 -45 165 95 75 88\" fill=\"none\" stroke=\"#e8553f\" stroke-width=\"28\"/><path d=\"M-125 -70H85V80Q85 145 20 145H-60Q-125 145 -125 80Z\" fill=\"#024930\" stroke=\"#f9ffe9\" stroke-width=\"10\"/><ellipse cx=\"-20\" cy=\"-70\" rx=\"105\" ry=\"28\" fill=\"#f9ffe9\" stroke=\"#024930\" stroke-width=\"6\"/><ellipse cx=\"-20\" cy=\"-69\" rx=\"86\" ry=\"17\" fill=\"#b27a3c\"/><path d=\"M-32 -108q-26 -18 -4 -36q16 -12 4 -24\" fill=\"none\" stroke=\"#8a9a5b\" stroke-width=\"12\"/><circle cx=\"-84\" cy=\"55\" r=\"17\" fill=\"#feaccf\"/><circle cx=\"44\" cy=\"55\" r=\"17\" fill=\"#feaccf\"/><path d=\"M-70 26q15 -22 30 0M0 26q15 -22 30 0\" fill=\"none\" stroke=\"#f9ffe9\" stroke-width=\"11\"/><path d=\"M-60 56Q-20 64 20 56Q12 106 -20 106Q-52 106 -60 56Z\" fill=\"#f9ffe9\"/><path d=\"M-40 94q20 -18 40 0q-20 16 -40 0Z\" fill=\"#e8553f\"/></g>",
+  "image": {
+   "theme": "green",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 1000 700\"><g stroke-linecap=\"round\" stroke-linejoin=\"round\"><rect x=\"40\" y=\"530\" width=\"920\" height=\"120\" rx=\"30\" fill=\"#d9a35b\"/><g fill=\"none\" stroke=\"#b27a3c\" stroke-width=\"12\"><ellipse cx=\"120\" cy=\"585\" rx=\"52\" ry=\"22\"/><ellipse cx=\"215\" cy=\"615\" rx=\"52\" ry=\"22\"/><ellipse cx=\"880\" cy=\"595\" rx=\"52\" ry=\"22\"/></g><use href=\"#m-worried\" transform=\"translate(660 370) scale(1.45)\"/><g fill=\"#f9ffe9\"><circle cx=\"445\" cy=\"350\" r=\"18\"/><circle cx=\"395\" cy=\"320\" r=\"28\"/><circle cx=\"140\" cy=\"200\" r=\"80\"/><circle cx=\"225\" cy=\"135\" r=\"90\"/><circle cx=\"330\" cy=\"170\" r=\"90\"/><circle cx=\"290\" cy=\"230\" r=\"80\"/><circle cx=\"190\" cy=\"240\" r=\"72\"/></g><ellipse cx=\"235\" cy=\"220\" rx=\"132\" ry=\"48\" fill=\"#ffffff\" stroke=\"#024930\" stroke-width=\"10\"/><path d=\"M150 225Q160 140 235 145Q315 140 320 225Q235 255 150 225Z\" fill=\"#f5d33f\"/><path d=\"M170 210q30 -40 60 -5t60 -5M185 228q30 -30 60 -5t50 -8\" fill=\"none\" stroke=\"#f2a33a\" stroke-width=\"10\"/><circle cx=\"215\" cy=\"175\" r=\"22\" fill=\"#e8553f\"/><circle cx=\"260\" cy=\"185\" r=\"18\" fill=\"#e8553f\"/><path d=\"M195 125q-18 -18 0 -34t0 -30M270 125q-18 -18 0 -34t0 -30\" fill=\"none\" stroke=\"#8a9a5b\" stroke-width=\"11\"/><path d=\"M75 145V180Q75 200 92 200Q109 200 109 180V145M92 145V270\" fill=\"none\" stroke=\"#024930\" stroke-width=\"10\"/></g></svg>"
+  },
+  "slides": [
+   {
+    "theme": "pink",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 1000 700\"><g stroke-linecap=\"round\" stroke-linejoin=\"round\"><rect x=\"40\" y=\"530\" width=\"920\" height=\"120\" rx=\"30\" fill=\"#d9a35b\"/><g fill=\"none\" stroke=\"#b27a3c\" stroke-width=\"12\"><ellipse cx=\"640\" cy=\"580\" rx=\"55\" ry=\"23\"/><ellipse cx=\"750\" cy=\"610\" rx=\"55\" ry=\"23\"/><ellipse cx=\"870\" cy=\"578\" rx=\"55\" ry=\"23\"/></g><use href=\"#m-worried\" transform=\"translate(310 372) scale(1.45)\"/><g fill=\"#ffffff\"><circle cx=\"550\" cy=\"360\" r=\"18\"/><circle cx=\"600\" cy=\"325\" r=\"28\"/><circle cx=\"670\" cy=\"200\" r=\"85\"/><circle cx=\"760\" cy=\"140\" r=\"90\"/><circle cx=\"860\" cy=\"180\" r=\"90\"/><circle cx=\"820\" cy=\"245\" r=\"80\"/><circle cx=\"725\" cy=\"250\" r=\"75\"/></g><ellipse cx=\"755\" cy=\"230\" rx=\"130\" ry=\"48\" fill=\"#f9ffe9\" stroke=\"#024930\" stroke-width=\"10\"/><path d=\"M670 235Q680 150 755 155Q835 150 840 235Q755 265 670 235Z\" fill=\"#f5d33f\"/><path d=\"M690 220q30 -40 60 -5t60 -5M705 238q30 -30 60 -5t50 -8\" fill=\"none\" stroke=\"#f2a33a\" stroke-width=\"10\"/><circle cx=\"735\" cy=\"185\" r=\"22\" fill=\"#e8553f\"/><circle cx=\"780\" cy=\"195\" r=\"18\" fill=\"#e8553f\"/><path d=\"M715 135q-18 -18 0 -34t0 -28M790 135q-18 -18 0 -34t0 -28\" fill=\"none\" stroke=\"#8a9a5b\" stroke-width=\"11\"/><path d=\"M908 155V190Q908 210 925 210Q942 210 942 190V155M925 155V280\" fill=\"none\" stroke=\"#024930\" stroke-width=\"10\"/></g></svg>"
+   },
+   {
+    "theme": "cream",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 1000 700\"><g stroke-linecap=\"round\" stroke-linejoin=\"round\"><rect x=\"40\" y=\"540\" width=\"920\" height=\"110\" rx=\"28\" fill=\"#d9a35b\"/><g stroke=\"#043020\" stroke-width=\"6\"><path fill=\"#e8553f\" d=\"M70 530H280V580H70Z\"/><path fill=\"#f2a33a\" d=\"M85 480H290V530H85Z\"/><path fill=\"#8a9a5b\" d=\"M65 430H270V480H65Z\"/><path fill=\"#feaccf\" d=\"M80 380H285V430H80Z\"/><path fill=\"#f5d33f\" d=\"M70 330H275V380H70Z\"/><path fill=\"#e8553f\" d=\"M90 280H290V330H90Z\"/><path fill=\"#8a9a5b\" d=\"M68 230H272V280H68Z\"/><path fill=\"#f2a33a\" d=\"M80 180H282V230H80ZM100 180V158H170L185 180\"/></g><use href=\"#m-worried\" transform=\"translate(470 420) scale(1.1)\"/><path d=\"M553 222Q470 235 455 340\" fill=\"none\" stroke=\"#b27a3c\" stroke-width=\"22\"/><g transform=\"translate(680 215) rotate(-35)\"><path d=\"M55 -60C150 -60 150 60 60 55\" fill=\"none\" stroke=\"#e8553f\" stroke-width=\"26\"/><path d=\"M-65 -80L-115 -75L-70 -40Q-100 90 -40 95H45Q105 90 70 -80Z\" fill=\"#ffffff\" stroke=\"#043020\" stroke-width=\"10\"/><path d=\"M-76 0Q0 -25 82 5Q90 80 42 83H-40Q-85 80 -76 0Z\" fill=\"#b27a3c\"/><rect x=\"-68\" y=\"-107\" width=\"140\" height=\"28\" rx=\"12\" fill=\"#024930\"/></g><ellipse cx=\"790\" cy=\"590\" rx=\"105\" ry=\"36\" fill=\"#ffffff\" stroke=\"#043020\" stroke-width=\"8\"/><ellipse cx=\"790\" cy=\"590\" rx=\"62\" ry=\"19\" fill=\"none\" stroke=\"#8a9a5b\" stroke-width=\"6\"/><g fill=\"none\" stroke=\"#043020\" stroke-width=\"10\"><path d=\"M652 555V575Q652 590 665 590Q678 590 678 575V555M665 555V630\"/><path d=\"M920 630V555Q945 575 920 600\"/></g></g></svg>"
+   },
+   {
+    "theme": "lime",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 1000 700\"><g stroke-linecap=\"round\" stroke-linejoin=\"round\"><g fill=\"#ffffff\" stroke=\"#043020\" stroke-width=\"8\"><path d=\"M80 60H270Q300 60 300 90V210Q300 240 270 240H190L150 290L140 240H80Q50 240 50 210V90Q50 60 80 60Z\"/><path d=\"M405 45H595Q625 45 625 75V170Q625 200 595 200H525L500 232L475 200H405Q375 200 375 170V75Q375 45 405 45Z\"/><path d=\"M730 60H920Q950 60 950 90V210Q950 240 920 240H860L850 290L810 240H730Q700 240 700 210V90Q700 60 730 60Z\"/></g><path d=\"M110 100Q175 70 245 100L177 215Z\" fill=\"#f5d33f\"/><path d=\"M110 100Q175 70 245 100\" fill=\"none\" stroke=\"#b27a3c\" stroke-width=\"20\"/><g fill=\"#e8553f\"><circle cx=\"150\" cy=\"120\" r=\"14\"/><circle cx=\"200\" cy=\"125\" r=\"14\"/><circle cx=\"175\" cy=\"165\" r=\"13\"/></g><path d=\"M430 130Q430 65 500 65Q570 65 570 130Z\" fill=\"#d9a35b\"/><path d=\"M425 140q19 18 38 0t38 0t37 0t37 0\" fill=\"none\" stroke=\"#8a9a5b\" stroke-width=\"16\"/><rect x=\"433\" y=\"148\" width=\"134\" height=\"14\" fill=\"#e8553f\"/><rect x=\"430\" y=\"162\" width=\"140\" height=\"24\" rx=\"10\" fill=\"#b27a3c\"/><path d=\"M815 125L785 75M840 125L870 75\" stroke=\"#b27a3c\" stroke-width=\"10\"/><path d=\"M775 130q15 -35 35 0t35 0t35 -5\" fill=\"none\" stroke=\"#f2a33a\" stroke-width=\"13\"/><path d=\"M765 135H885L865 215H785Z\" fill=\"#e8553f\"/><circle cx=\"825\" cy=\"172\" r=\"18\" fill=\"#f9ffe9\"/><circle cx=\"500\" cy=\"285\" r=\"40\" fill=\"#d9a35b\"/><path d=\"M420 440Q420 335 500 335Q580 335 580 440Z\" fill=\"#e8553f\"/><circle cx=\"160\" cy=\"365\" r=\"48\" fill=\"#d9a35b\"/><path d=\"M65 610V500Q65 425 160 425Q255 425 255 500V610Z\" fill=\"#024930\"/><circle cx=\"840\" cy=\"365\" r=\"48\" fill=\"#b27a3c\"/><path d=\"M745 610V500Q745 425 840 425Q935 425 935 500V610Z\" fill=\"#8a9a5b\"/><rect x=\"40\" y=\"610\" width=\"920\" height=\"35\" rx=\"17\" fill=\"#b27a3c\"/><use href=\"#m-worried\" transform=\"translate(500 449) scale(1.08)\"/><path d=\"M310 370l-30 -20M305 420h-38M700 370l30 -20M705 420h35\" stroke=\"#043020\" stroke-width=\"11\"/></g></svg>"
+   },
+   {
+    "theme": "green",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 1000 700\"><g stroke-linecap=\"round\" stroke-linejoin=\"round\"><use href=\"#m-happy\" transform=\"translate(500 310) scale(1.2)\"/><rect x=\"40\" y=\"600\" width=\"920\" height=\"48\" rx=\"20\" fill=\"#d9a35b\"/><path d=\"M75 515Q80 430 160 445Q240 430 245 515Z\" fill=\"#f5d33f\"/><path d=\"M100 500q30 -45 60 -5t60 -10\" fill=\"none\" stroke=\"#f2a33a\" stroke-width=\"11\"/><circle cx=\"140\" cy=\"465\" r=\"19\" fill=\"#e8553f\"/><circle cx=\"190\" cy=\"475\" r=\"16\" fill=\"#e8553f\"/><path d=\"M295 515Q300 445 375 450V515Z\" fill=\"#ffffff\"/><path d=\"M375 515V450Q455 440 460 515Z\" fill=\"#f2a33a\"/><circle cx=\"405\" cy=\"485\" r=\"15\" fill=\"#e8553f\"/><circle cx=\"435\" cy=\"498\" r=\"11\" fill=\"#8a9a5b\"/><path d=\"M540 515Q545 440 625 445Q705 440 710 515Z\" fill=\"#ffffff\"/><path d=\"M580 480l35 -15M635 470l35 15\" stroke=\"#8a9a5b\" stroke-width=\"18\"/><circle cx=\"625\" cy=\"495\" r=\"17\" fill=\"#e8553f\"/><g fill=\"#f2a33a\"><circle cx=\"800\" cy=\"490\" r=\"28\"/><circle cx=\"885\" cy=\"490\" r=\"26\"/></g><circle cx=\"842\" cy=\"470\" r=\"30\" fill=\"#e8553f\"/><path d=\"M778 462l30 -20M870 448l25 22\" stroke=\"#8a9a5b\" stroke-width=\"20\"/><path d=\"M65 515H255Q245 605 160 605Q75 605 65 515Z\" fill=\"#feaccf\"/><path d=\"M283 515H473Q463 605 378 605Q293 605 283 515Z\" fill=\"#e5ffa6\"/><path d=\"M530 515H720Q710 605 625 605Q540 605 530 515Z\" fill=\"#e8553f\"/><path d=\"M748 515H938Q928 605 843 605Q758 605 748 515Z\" fill=\"#f9ffe9\"/><g fill=\"none\" stroke=\"#f9ffe9\" stroke-width=\"10\"><path d=\"M160 420q-18 -18 0 -34t0 -30M378 420q-18 -18 0 -34t0 -30M625 420q-18 -18 0 -34t0 -30M842 420q-18 -18 0 -34t0 -30\"/></g><path d=\"M65 235L150 310\" stroke=\"#feaccf\" stroke-width=\"56\"/><circle cx=\"172\" cy=\"330\" r=\"32\" fill=\"#d9a35b\"/><path d=\"M185 345L225 430\" stroke=\"#e5ffa6\" stroke-width=\"16\"/><ellipse cx=\"230\" cy=\"443\" rx=\"18\" ry=\"27\" fill=\"#e5ffa6\" transform=\"rotate(-28 230 443)\"/><path d=\"M935 220L850 300\" stroke=\"#e7fe65\" stroke-width=\"56\"/><circle cx=\"828\" cy=\"322\" r=\"32\" fill=\"#b27a3c\"/><path d=\"M815 338L775 425\" stroke=\"#f9ffe9\" stroke-width=\"16\"/><ellipse cx=\"770\" cy=\"438\" rx=\"18\" ry=\"27\" fill=\"#f9ffe9\" transform=\"rotate(28 770 438)\"/></g></svg>"
+   },
+   {
+    "theme": "pink",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 1000 700\"><g stroke-linecap=\"round\" stroke-linejoin=\"round\"><rect x=\"40\" y=\"600\" width=\"920\" height=\"48\" rx=\"20\" fill=\"#b27a3c\"/><use href=\"#m-happy\" transform=\"translate(725 390) scale(1.4)\"/><path d=\"M105 430Q110 280 285 285Q460 280 465 430Z\" fill=\"#f5d33f\" stroke=\"#b27a3c\" stroke-width=\"8\"/><path d=\"M140 410q45 -80 95 -15t95 -20t100 20M180 360q45 -45 90 -10t110 -5\" fill=\"none\" stroke=\"#f2a33a\" stroke-width=\"15\"/><g fill=\"#e8553f\"><circle cx=\"230\" cy=\"320\" r=\"32\"/><circle cx=\"320\" cy=\"315\" r=\"28\"/><circle cx=\"375\" cy=\"385\" r=\"24\"/></g><path d=\"M262 290q25 -30 55 -12q-20 30 -55 12Z\" fill=\"#024930\"/><path d=\"M75 430H495Q480 605 285 605Q90 605 75 430Z\" fill=\"#024930\"/><path d=\"M75 430H495\" stroke=\"#f9ffe9\" stroke-width=\"22\"/><path d=\"M200 245q-28 -28 0 -55t0 -55M285 230q-28 -28 0 -55t0 -55M370 245q-28 -28 0 -55t0 -55\" fill=\"none\" stroke=\"#ffffff\" stroke-width=\"16\"/><g fill=\"none\" stroke=\"#043020\" stroke-width=\"13\"><path d=\"M510 590L520 300M495 205V270Q495 300 520 300Q545 300 545 270V205M520 205V295\"/></g><circle cx=\"515\" cy=\"475\" r=\"32\" fill=\"#d9a35b\"/><path d=\"M525 495L560 580\" stroke=\"#e8553f\" stroke-width=\"48\"/></g></svg>"
+   }
+  ]
+ },
+ "checks": [
+  {
+   "round": 1,
+   "problems": {},
+   "design_problems": {},
+   "note": "The worried coffee mug dreaming of pasta makes the lunch wait clear and funny at a glance, though the link to a team lunch offer mostly comes from the post text and the button."
+  }
+ ],
+ "rows": [
+  {
+   "creative_id": "C-D9C9-IMG",
+   "batch": "custom",
+   "city": "Nürnberg",
+   "brief_id": "C-D9C9",
+   "lead_id": "",
+   "target_company": "",
+   "persona": "manager",
+   "angle_id": "custom",
+   "angle": "manager waiting for the lunch time",
+   "character": "eine passende, freundliche Figur aus dem Büroalltag",
+   "hook": "Vierter Kaffee. Immer noch kein Mittag.",
+   "hook_english": "Fourth coffee. Still no lunch.",
+   "format": "image",
+   "file": "output/creatives/nuernberg_batch_custom/C-D9C9-IMG_manager-waiting-for-the-lunch-time.png",
+   "post_text": "Zwischen zweitem Meeting und Mittagspause liegen gefühlt drei Werktage. Bei Bella&Bona wählt euer Team aus 30+ Gerichten, frisch gekocht in eigenen Küchen. Für Nürnberg suchen wir die ersten Unternehmen. Meldet euch für ein kostenloses Probeessen.",
+   "cta": "Kostenloses Probeessen",
+   "all_text": "Vierter Kaffee. Immer noch kein Mittag. / Ich bin die Tasse der Teamleitung. Wir warten beide. Nur ich werde dabei ständig leer.",
+   "facts_used": "Mitarbeitende wählen täglich aus 30+ Gerichten, per App oder Browser, auch vegan, vegetarisch und glutenfrei | Jeden Morgen in eigenen Küchen frisch gekocht und in Mehrwegschalen ins Büro geliefert",
+   "quality_check": "passed",
+   "check_notes": "The worried coffee mug dreaming of pasta makes the lunch wait clear and funny at a glance, though the link to a team lunch offer mostly comes from the post text and the button.",
+   "made_with": "Claude design (vector graphics), no picture model",
+   "seconds": "",
+   "approval": "waiting",
+   "utm_link": "?utm_source=meta_or_linkedin&utm_campaign=bb_nuernberg_bcustom&utm_content=C-D9C9-IMG",
+   "targeting": "LinkedIn: company list (Top 10 list) + job functions HR, Administration, Management; Meta: Nürnberg + 25 km, interests HR / office management",
+   "why_this_angle": "typed in the form",
+   "made_at": "2026-12-30 12:28"
+  }
+ ]
+}

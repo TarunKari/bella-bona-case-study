@@ -1,0 +1,8 @@
+﻿angle_id,angle,spend_eur,clicks,impressions,leads,qualified_leads,cost_per_qualified_eur,cost_per_lead_eur,ctr_pct,best_creative,rank,decision,data
+A05,"Der Raum, der Kantine werden wollte",100.0,88,7059,5,2,50.0,20.0,1.25,B1-04-IMG,1,scale: make variations,MOCK
+A07,"Ein Tisch, vier Wünsche",100.0,88,7786,2,2,50.0,50.0,1.13,B1-03-IMG,2,scale: make variations,MOCK
+A04,Die überlastete Mikrowelle,100.0,60,6775,4,1,100.0,25.0,0.89,B1-02-IMG,3,scale: make variations,MOCK
+A06,Der Obstkorb im Bewerbungsgespräch,100.0,56,8422,2,1,100.0,50.0,0.66,B1-01-IMG,4,keep running,MOCK
+A10,Die Kaffeemaschine um 15 Uhr,300.0,100,15582,3,1,300.0,100.0,0.64,B1-05-IMG,5,stop,MOCK
+A01,Der Bürokühlschrank packt aus,100.0,120,8953,4,0,,25.0,1.34,,6,stop,MOCK
+A03,Der Gruppenchat um zwölf,100.0,47,7476,0,0,,,0.63,,7,stop,MOCK

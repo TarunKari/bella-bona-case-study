@@ -1,0 +1,215 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kantine oder Lieferung? Der Kostenvergleich fürs Büro</title>
+<meta name="description" content="In 30 Sekunden: Was kostet eine eigene Kantine, was ein geliefertes Mittagessen? Mit Steuerhinweis zum Essenszuschuss 2027.">
+<meta name="robots" content="noindex">
+<style>
+@font-face{font-family:F;src:url(Figtree.ttf);font-weight:300 900;font-display:swap}
+:root{--g:#035d3d;--gd:#043020;--c:#f5f4f0;--l:#e5ffa6;--p:#fff0ed;--r:#9a0103;--ink:#13241c}
+*{box-sizing:border-box}body{margin:0;font-family:F,system-ui,sans-serif;background:var(--c);color:var(--ink);line-height:1.45}
+.note{background:var(--gd);color:#f9ffe9;font-size:14px;padding:9px 18px;text-align:center}
+header{background:var(--g);color:#f9ffe9;padding:44px 20px 64px}
+.wrap{max-width:1040px;margin:0 auto}
+.logo{font-weight:800;font-size:22px;letter-spacing:-.02em}
+h1{font-size:clamp(34px,5vw,54px);line-height:1.04;letter-spacing:-.03em;margin:26px 0 12px;color:var(--l)}
+header p{font-size:19px;max-width:640px;margin:0;opacity:.95}
+main{margin-top:-36px;padding:0 20px 60px}
+.grid{display:grid;grid-template-columns:minmax(0,380px) minmax(0,1fr);gap:22px}
+@media(max-width:820px){.grid{grid-template-columns:1fr}}
+.card{background:#fff;border-radius:18px;padding:24px;box-shadow:0 6px 30px rgba(4,48,32,.08)}
+h2{font-size:22px;margin:0 0 16px;letter-spacing:-.01em}
+label{display:block;font-weight:600;font-size:15px;margin:16px 0 6px}
+label small{font-weight:400;color:#5c6b63}
+input[type=number],input[type=text],input[type=email]{width:100%;font:inherit;font-size:17px;padding:11px 13px;border:1.5px solid #cfd6d1;border-radius:11px;background:#fff}
+input:focus{outline:2px solid var(--g);border-color:var(--g)}
+input[type=range]{width:100%;accent-color:var(--g)}
+.row{display:flex;justify-content:space-between;font-size:15px}
+details{margin-top:18px;border-top:1px solid #e7ebe8;padding-top:12px}summary{cursor:pointer;font-weight:600;color:var(--g)}
+details label{font-size:14px;margin-top:10px}details input{font-size:15px!important;padding:8px 10px!important}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+@media(max-width:560px){.two{grid-template-columns:1fr}}
+.opt{border-radius:16px;padding:20px;border:2px solid transparent}
+.opt.can{background:var(--p)}.opt.del{background:#effbe0}.opt.win{border-color:var(--g)}
+.opt h3{margin:0 0 4px;font-size:17px}.big{font-size:34px;font-weight:800;letter-spacing:-.02em}
+.small{font-size:14px;color:#46564e}
+.badge{display:inline-block;background:var(--g);color:#fff;font-size:12px;font-weight:700;border-radius:99px;padding:3px 10px;margin-left:6px;vertical-align:2px}
+.bar{height:12px;border-radius:9px;background:#e7ebe8;margin:12px 0 4px;overflow:hidden}.bar i{display:block;height:100%;border-radius:9px}
+.verdict{margin:18px 0 0;font-size:18px;font-weight:600}
+.facts{margin:16px 0 0;padding-left:18px;font-size:15px}.facts li{margin:4px 0}
+.tax{background:#f6f8f6;border-radius:12px;padding:14px 16px;font-size:14.5px;margin-top:16px}
+.gate{margin-top:22px;background:var(--gd);color:#f9ffe9}.gate h2{color:var(--l)}
+.gate label{color:#f9ffe9}.gate input[type=text],.gate input[type=email],.gate input[type=number]{border-color:#2b5a45}
+.check{display:flex;gap:10px;align-items:flex-start;font-weight:400;font-size:14px;margin-top:14px}.check input{margin-top:3px;width:18px;height:18px;flex:none;accent-color:var(--l)}
+.gate a{color:var(--l)}
+button{font:inherit;font-weight:700;font-size:18px;background:#e7fe65;color:var(--gd);border:0;border-radius:99px;padding:15px 30px;margin-top:18px;cursor:pointer}
+button:disabled{opacity:.6;cursor:wait}
+.msg{margin-top:14px;font-size:15px}.err{color:#ffb4a8}
+.hp{position:absolute;left:-5000px}
+footer{font-size:13px;color:#5c6b63;text-align:center;padding:0 20px 40px}footer a{color:inherit}
+</style>
+</head>
+<body>
+<div class="note">Prototyp aus einer Bewerbungs-Fallstudie, kein offizielles Angebot von Bella&amp;Bona. Alle Werte sind Richtwerte.</div>
+<header><div class="wrap">
+  <div class="logo">Bella&amp;Bona</div>
+  <h1>Kantine oder Lieferung?</h1>
+  <p>Was kostet eure eigene Kantine im Vergleich zu frisch geliefertem Mittagessen? Vier Angaben, 30 Sekunden, mit Steuerhinweis zum Essenszuschuss 2027.</p>
+</div></header>
+
+<main><div class="wrap">
+<div class="grid">
+  <section class="card" aria-label="Eure Angaben">
+    <h2>Eure Angaben</h2>
+    <label for="hc">Mitarbeitende am Standort</label>
+    <input id="hc" type="number" min="5" max="5000" value="120" inputmode="numeric">
+    <label for="days">Bürotage pro Woche <small>(im Schnitt)</small></label>
+    <input id="days" type="range" min="1" max="5" step="0.5" value="3"><div class="row"><span>1</span><b id="daysv"></b><span>5</span></div>
+    <label for="rate">Wie viele essen mit? <small>(an Bürotagen)</small></label>
+    <input id="rate" type="range" min="20" max="90" step="5" value="50"><div class="row"><span>20 %</span><b id="ratev"></b><span>90 %</span></div>
+    <label for="own">Eigenanteil der Mitarbeitenden pro Essen <small>(€)</small></label>
+    <input id="own" type="number" min="0" max="10" step="0.5" value="3">
+    <details>
+      <summary>Annahmen ändern</summary>
+      <label for="price">Preis pro geliefertem Gericht (€) <small>Bella&amp;Bona: meist 7,50 bis 12 €</small></label><input id="price" type="number" step="0.1" value="9.5">
+      <label for="inv">Investition Küche und Ausstattung (€)</label><input id="inv" type="number" step="10000" value="200000">
+      <label for="yrs">Abschreibung über Jahre</label><input id="yrs" type="number" value="10">
+      <label for="fte">Kosten pro Vollzeitstelle Küche, Monat (€)</label><input id="fte" type="number" step="100" value="5000">
+      <label for="perfte">Essen pro Vollzeitstelle und Tag</label><input id="perfte" type="number" value="80">
+      <label for="minfte">Mindestbesetzung (Vollzeitstellen)</label><input id="minfte" type="number" step="0.5" value="1.5">
+      <label for="ops">Energie, Wartung, Hygiene pro Monat (€)</label><input id="ops" type="number" step="100" value="1500">
+      <label for="food">Wareneinsatz pro Essen in der Kantine (€)</label><input id="food" type="number" step="0.1" value="4.5">
+      <label for="rent">Büromiete pro m² und Monat (€)</label><input id="rent" type="number" step="0.5" value="14">
+      <label for="m2">Fläche pro Sitzplatz inkl. Küche (m²)</label><input id="m2" type="number" step="0.1" value="1.8">
+    </details>
+  </section>
+
+  <section class="card" aria-live="polite">
+    <h2>Euer Ergebnis pro Monat</h2>
+    <div class="two">
+      <div class="opt can" id="can"><h3>Eigene Kantine</h3><div class="big" id="canm"></div><div class="small" id="canmeal"></div>
+        <div class="bar"><i id="canbar" style="background:var(--r)"></i></div><div class="small" id="cand"></div></div>
+      <div class="opt del" id="del"><h3>Lieferung ins Büro</h3><div class="big" id="delm"></div><div class="small" id="delmeal"></div>
+        <div class="bar"><i id="delbar" style="background:var(--g)"></i></div><div class="small" id="deld"></div></div>
+    </div>
+    <p class="verdict" id="verdict"></p>
+    <ul class="facts" id="facts"></ul>
+    <div class="tax" id="tax"></div>
+  </section>
+</div>
+
+<section class="card gate" id="gate">
+  <h2>Die ausführliche Auswertung per E-Mail</h2>
+  <p style="margin:0">Mit allen Rechenschritten, euren Annahmen, dem Hinweis zum Essenszuschuss und einer Einladung zum kostenlosen Probeessen für euer Team.</p>
+  <form id="form" novalidate>
+    <div class="two">
+      <div><label for="name">Name</label><input id="name" type="text" autocomplete="name" required maxlength="80"></div>
+      <div><label for="company">Firma</label><input id="company" type="text" autocomplete="organization" required maxlength="120"></div>
+      <div><label for="email">Geschäftliche E-Mail</label><input id="email" type="email" autocomplete="email" required maxlength="120"></div>
+      <div><label for="fhc">Mitarbeitende am Standort</label><input id="fhc" type="number" min="1" required></div>
+      <div><label for="city">Standort <small>(Stadt)</small></label><input id="city" type="text" value="Nürnberg" maxlength="60"></div>
+    </div>
+    <input class="hp" id="website" name="website" tabindex="-1" autocomplete="off" aria-hidden="true">
+    <label class="check"><input type="checkbox" id="c1" required><span>Ja, schickt mir die Auswertung per E-Mail. Dafür werden meine Angaben gespeichert, siehe <a href="datenschutz.html" target="_blank">Datenschutz</a>. (Pflicht)</span></label>
+    <label class="check"><input type="checkbox" id="c2"><span>Ihr dürft mich per E-Mail oder Telefon zu einem kostenlosen Probeessen kontaktieren. Jederzeit widerrufbar. (Freiwillig)</span></label>
+    <button id="send" type="submit">Auswertung schicken</button>
+    <div class="msg" id="msg" role="status"></div>
+  </form>
+</section>
+</div></main>
+
+<footer>Quellen der Richtwerte: Sachbezugswert 2027 (4,70 € Mittagessen) laut BMF, Regel zu Essenszuschüssen nach R 8.1 Abs. 7 LStR; Kosten einer Betriebskantine nach Branchenratgebern
+(Investition 150.000 bis 400.000 €, 40 bis 60 % Teilnahme, Wareneinsatz 3 bis 6 €). Keine Steuer- oder Rechtsberatung.
+· <a href="datenschutz.html">Datenschutz</a></footer>
+
+<script>
+const $ = id => document.getElementById(id);
+const v = id => Number($(id).value) || 0;
+const eur = (n, d = 0) => n.toLocaleString("de-DE", { style: "currency", currency: "EUR", maximumFractionDigits: d, minimumFractionDigits: d });
+const TAX_MAX = 7.80, SACHBEZUG = 4.70;                         // 2027: 4,70 € Sachbezugswert + 3,10 € steuerfreier Zuschuss
+
+function model(hc) {
+  const days = v("days"), rate = v("rate") / 100, own = v("own");
+  const mealsDay = Math.max(1, Math.round(hc * rate)), daysMonth = days * 52 / 12, meals = mealsDay * daysMonth;
+  const invest = v("inv") / (Math.max(1, v("yrs")) * 12);
+  const staff = Math.max(v("minfte"), mealsDay / Math.max(1, v("perfte"))) * v("fte");
+  const space = Math.ceil(mealsDay / 2) * v("m2") * v("rent");    // two lunch shifts share the seats
+  const food = (v("food") - own) * meals;
+  const canteen = invest + staff + v("ops") + space + food;
+  const subsidy = Math.max(0, v("price") - own), delivery = subsidy * meals;
+  return { mealsDay, daysMonth, meals, invest, staff, space, food, ops: v("ops"), canteen, delivery, subsidy, own };
+}
+
+function breakEven() {
+  for (let hc = 10; hc <= 5000; hc += 10) { const m = model(hc); if (m.canteen <= m.delivery) return hc; }
+  return null;
+}
+
+let last = {};
+function update() {
+  $("daysv").textContent = String(v("days")).replace(".", ",") + " Tage";
+  $("ratev").textContent = v("rate") + " %";
+  const hc = Math.max(5, v("hc")), m = model(hc), be = breakEven();
+  if (!$("fhc").dataset.touched) $("fhc").value = hc;
+  const max = Math.max(m.canteen, m.delivery, 1);
+  $("canm").textContent = eur(m.canteen); $("delm").textContent = eur(m.delivery);
+  $("canmeal").textContent = `${eur(m.canteen / m.meals, 2)} pro Essen fürs Unternehmen`;
+  $("delmeal").textContent = `${eur(m.delivery / m.meals, 2)} pro Essen fürs Unternehmen`;
+  $("canbar").style.width = (100 * m.canteen / max) + "%"; $("delbar").style.width = (100 * m.delivery / max) + "%";
+  $("cand").textContent = `Fixkosten ${eur(m.invest + m.staff + m.ops + m.space)} laufen auch an leeren Tagen`;
+  $("deld").textContent = `Zuschuss ${eur(m.subsidy, 2)} nur für bestellte Essen`;
+  const cheaper = m.delivery <= m.canteen;
+  $("can").classList.toggle("win", !cheaper); $("del").classList.toggle("win", cheaper);
+  $(cheaper ? "del" : "can").querySelector("h3").innerHTML = (cheaper ? "Lieferung ins Büro" : "Eigene Kantine") + ' <span class="badge">günstiger</span>';
+  $(cheaper ? "can" : "del").querySelector("h3").textContent = cheaper ? "Eigene Kantine" : "Lieferung ins Büro";
+  const diff = Math.abs(m.canteen - m.delivery) * 12;
+  $("verdict").textContent = cheaper
+    ? `Bei euren Angaben spart Lieferung rund ${eur(diff)} im Jahr gegenüber einer eigenen Kantine.`
+    : `Bei euren Angaben ist eine eigene Kantine rund ${eur(diff)} im Jahr günstiger, wenn sie so ausgelastet ist wie angenommen.`;
+  $("facts").innerHTML = [
+    `Rund <b>${m.mealsDay} Essen</b> pro Bürotag, etwa <b>${Math.round(m.meals).toLocaleString("de-DE")}</b> im Monat.`,
+    be ? `Eine eigene Kantine wird mit diesen Annahmen erst ab etwa <b>${be.toLocaleString("de-DE")} Mitarbeitenden</b> günstiger.` : `Mit diesen Annahmen wird eine eigene Kantine bis 5.000 Mitarbeitende nicht günstiger.`,
+    `Kantine heißt auch: Küche, Personal und Platz planen, Ausfälle abfangen. Bei Lieferung entfällt das, eine eigene Küche ist nicht nötig.`,
+  ].map(x => `<li>${x}</li>`).join("");
+  const ok = m.subsidy <= TAX_MAX, taxable = Math.max(0, SACHBEZUG - m.own);
+  $("tax").innerHTML = `<b>Essenszuschuss 2027:</b> Ein Zuschuss bis ${eur(TAX_MAX, 2)} pro Arbeitstag wird nur mit dem Sachbezugswert von ${eur(SACHBEZUG, 2)} bewertet.
+    Zahlen eure Mitarbeitenden mindestens ${eur(SACHBEZUG, 2)} selbst, bleibt der Zuschuss in der Regel steuer- und beitragsfrei.
+    Euer Zuschuss: <b>${eur(m.subsidy, 2)}</b> pro Essen, ${ok ? "innerhalb der Grenze" : "über der Grenze; der Teil darüber wäre voll Arbeitslohn"}.
+    ${taxable > 0 ? `Bei ${eur(m.own, 2)} Eigenanteil wären rund ${eur(taxable, 2)} pro Essen zu versteuern (pauschal mit 25 % möglich).` : "Euer Eigenanteil deckt den Sachbezugswert."}
+    Keine Steuerberatung: bitte mit eurer Steuerberatung klären.`;
+  const r = x => Math.round(x * 100) / 100;
+  last = { inputs: { headcount: hc, office_days: v("days"), participation_pct: v("rate"), own_share_eur: v("own"), price_eur: v("price"), invest_eur: v("inv"),
+             years: v("yrs"), fte_cost_eur: v("fte"), meals_per_fte: v("perfte"), min_fte: v("minfte"), ops_eur: v("ops"), food_eur: v("food"), rent_eur_m2: v("rent"), m2_per_seat: v("m2") },
+           results: { meals_per_day: m.mealsDay, meals_per_month: Math.round(m.meals), canteen_month_eur: Math.round(m.canteen), delivery_month_eur: Math.round(m.delivery),
+             canteen_per_meal_eur: r(m.canteen / m.meals), delivery_per_meal_eur: r(m.delivery / m.meals), saving_year_eur: Math.round((m.canteen - m.delivery) * 12),
+             cheaper: cheaper ? "delivery" : "canteen", break_even_headcount: be, subsidy_eur: r(m.subsidy), subsidy_within_tax_limit: ok, taxable_per_meal_eur: r(taxable),
+             canteen_parts_month_eur: { investment: Math.round(m.invest), staff: Math.round(m.staff), energy_etc: Math.round(m.ops), space: Math.round(m.space), food_net: Math.round(m.food) } } };
+}
+document.querySelectorAll("section input").forEach(i => i.addEventListener("input", update));
+$("fhc").addEventListener("input", () => $("fhc").dataset.touched = 1);
+update();
+
+const utm = Object.fromEntries(["utm_source", "utm_campaign", "utm_content"].map(k => [k, new URLSearchParams(location.search).get(k) || ""]));
+$("form").addEventListener("submit", async e => {
+  e.preventDefault();
+  const msg = $("msg"); msg.className = "msg"; msg.textContent = "";
+  if (!$("form").checkValidity() || !$("c1").checked) { msg.className = "msg err"; msg.textContent = "Bitte alle Felder ausfüllen und der E-Mail zustimmen."; return; }
+  $("send").disabled = true; $("send").textContent = "Wird gesendet …";
+  try {
+    const res = await fetch("/api/lead", { method: "POST", headers: { "content-type": "application/json" }, body: JSON.stringify({
+      name: $("name").value, company: $("company").value, email: $("email").value, headcount: Number($("fhc").value), city: $("city").value,
+      website: $("website").value, consent_result: $("c1").checked, consent_contact: $("c2").checked, calc: last, ...utm }) });
+    const data = await res.json();
+    if (!data.ok) throw new Error(data.error || "Fehler");
+    $("form").innerHTML = `<p style="font-size:19px;margin:18px 0 6px"><b>Danke! Eure Auswertung ist unterwegs.</b></p>
+      <p class="small" style="color:#d9eadf">Hinweis: Das ist ein Prototyp aus einer Fallstudie. Während der Fallstudie gehen E-Mails nur an eine Testadresse; eure Anfrage wird gespeichert und nicht weitergegeben.</p>`;
+  } catch (err) {
+    msg.className = "msg err"; msg.textContent = err.message || "Das hat nicht geklappt. Bitte versucht es noch einmal.";
+    $("send").disabled = false; $("send").textContent = "Auswertung schicken";
+  }
+});
+</script>
+</body>
+</html>

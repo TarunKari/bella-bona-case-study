@@ -1,0 +1,137 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><title>Bella&amp;Bona voice agent (simulated call)</title>
+<meta name="viewport" content="width=device-width">
+<style>
+:root{--ink:#22302a;--soft:#6c7a72;--line:#dfe5e0;--green:#1f6b4a;--pale:#e9f3ed;--red:#b3392f}
+*{box-sizing:border-box}body{margin:0;font:16px/1.5 -apple-system,system-ui,sans-serif;color:var(--ink);background:#f6f8f6}
+main{max-width:1120px;margin:0 auto;padding:28px 24px;display:grid;grid-template-columns:1fr 340px;gap:24px}
+header{grid-column:1/-1}h1{font-size:26px;margin:0}h2{font-size:16px;margin:0 0 8px}p{margin:4px 0;color:var(--soft)}
+section{background:#fff;border:1px solid var(--line);border-radius:12px;padding:18px}
+.bar{display:flex;gap:10px;align-items:center;flex-wrap:wrap}select,button,input{font:inherit;padding:9px 12px;border:1px solid var(--line);border-radius:8px;background:#fff;color:inherit}
+button{background:var(--green);border-color:var(--green);color:#fff;font-weight:600;cursor:pointer}button.stop{background:var(--red);border-color:var(--red)}button:disabled{opacity:.45;cursor:default}
+#state{margin-left:auto;color:var(--soft);font-variant-numeric:tabular-nums}
+#voice{display:flex;align-items:center;gap:12px;margin-top:14px;padding:14px;background:var(--pale);border-radius:10px}#go{font-size:18px;padding:13px 22px}#mute,#mocked{background:#fff;color:var(--ink);border-color:var(--line)}
+#meter{width:110px;height:10px;border-radius:5px;background:#fff;overflow:hidden;flex:none}#meter i{display:block;height:100%;width:0;background:var(--green)}#hear{color:var(--soft);font-size:14px}
+#talk{height:400px;overflow:auto;margin:16px 0;display:flex;flex-direction:column;gap:10px}
+.t{max-width:82%;padding:9px 13px;border-radius:12px;background:var(--pale);align-self:flex-start}.t.customer{align-self:flex-end;background:#eef0f4}
+.t b{display:block;font-size:12px;color:var(--soft)}.t.note{align-self:center;background:#fff6df;font-size:14px}
+aside{display:flex;flex-direction:column;gap:16px}li{margin:6px 0}ul{padding-left:18px;margin:0}dl{margin:0}dt{font-size:12px;color:var(--soft);margin-top:8px}dd{margin:0;white-space:pre-line}
+form{display:flex;gap:8px}form input{flex:1}.err{color:var(--red)}
+@media(max-width:860px){main{grid-template-columns:1fr}}
+</style>
+<main>
+<header><h1>Bella&amp;Bona voice agent</h1><p>Simulated call. You play the customer in your browser, no phone number is used and no company is called.</p></header>
+<section>
+ <div class="bar"><select id="lead" aria-label="Company"></select>
+ <select id="lang" aria-label="Language"><option value="de">Deutsch</option><option value="en">English</option></select>
+ <span id="state">Ready</span></div>
+ <div id="voice"><button id="go">🎤 Start voice call</button><button id="mute" disabled>Mute</button><button id="mocked">Use a mocked call</button><div id="meter" aria-hidden="true"><i></i></div><span id="hear">Click the button, allow the microphone and just talk</span></div>
+ <div id="talk" aria-live="polite"></div>
+ <form id="typed"><input id="text" placeholder="Backup: type an answer here" aria-label="Type your answer" disabled><button disabled>Send</button></form>
+</section>
+<aside>
+ <section><h2>Your role: the customer</h2><ul id="hints"></ul></section>
+ <section><h2>Call notes</h2><div id="notes"><p>Claude fills this in after the call.</p></div></section>
+</aside>
+</main>
+<script>
+const $=id=>document.getElementById(id);
+const HINTS={de:["„Ja, passt. Aufzeichnen ist okay.“","„Etwa 120 Leute sind vor Ort.“","„Wir haben schon eine Kantine.“ (we already have a canteen)","„Das ist uns zu teuer.“ (too expensive)","„Das entscheide ich mit der Geschäftsführung.“ (I decide with management)","Then pick one of the two dates, and answer the question about the tasting."],
+ en:["“Yes, now is fine. You may record.”","“About 120 people are on site.”","“We already have a canteen.”","“That is too expensive.”","“I decide together with management.”","Then pick one of the two dates, and answer the question about the tasting."]};
+const hints=()=>$("hints").replaceChildren(...HINTS[$("lang").value].map(x=>Object.assign(document.createElement("li"),{textContent:x})));
+$("lang").onchange=hints;hints();
+const api=async(path,body)=>{const r=await fetch(path,body?{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify(body)}:{});const d=await r.json();if(!r.ok)throw Error(d.error||r.status);return d};
+api("/voice/companies").then(l=>{const g=(label,xs)=>{const o=Object.assign(document.createElement("optgroup"),{label});o.append(...xs.map(x=>new Option(`${x.company} (${x.city})`,x.lead_id)));return o};$("lead").replaceChildren(g("Live voice call",l.filter(x=>x.live)),g("Mocked result (a live call replaces it)",l.filter(x=>!x.live)))});
+
+let c=null; // the current call
+const say=(who,text)=>{let last=c.turns.at(-1);
+  if(!last||last.who!==who||last.done){last={who,text:"",el:document.createElement("div")};last.el.className="t "+who;last.el.append(Object.assign(document.createElement("b"),{textContent:who==="agent"?"AI agent":"You (customer)"}),document.createElement("span"));
+    c.turns.push(last);$("talk").append(last.el)}
+  last.text+=text;last.el.lastChild.textContent=last.text.trim();$("talk").scrollTop=1e9};
+const note=text=>{$("talk").append(Object.assign(document.createElement("div"),{className:"t note",textContent:text}));$("talk").scrollTop=1e9};
+const send=m=>c?.ws?.readyState===1&&c.ws.send(JSON.stringify(m));
+
+const WORKLET=`registerProcessor("mic",class extends AudioWorkletProcessor{constructor(){super();this.b=[]}process(i){const x=i[0][0];if(x){for(const v of x)this.b.push(Math.max(-1,Math.min(1,v))*32767);
+ if(this.b.length>=1600){const p=Int16Array.from(this.b);this.port.postMessage(p.buffer,[p.buffer]);this.b=[]}}return true}})`;
+const b64=buf=>{let s="";for(const x of new Uint8Array(buf))s+=String.fromCharCode(x);return btoa(s)};
+
+function play(data){const raw=Uint8Array.from(atob(data),x=>x.charCodeAt(0)),pcm=new Int16Array(raw.buffer,0,raw.length>>1),buf=c.out.createBuffer(1,pcm.length,24000),ch=buf.getChannelData(0);
+  for(let i=0;i<pcm.length;i++)ch[i]=pcm[i]/32768;
+  const s=c.out.createBufferSource();s.buffer=buf;s.connect(c.out.destination);s.connect(c.mix);c.next=Math.max(c.next,c.out.currentTime+.04);s.start(c.next);c.next+=buf.duration;c.playing.add(s);s.onended=()=>c?.playing.delete(s)}
+const hush=()=>{for(const s of c.playing)try{s.stop()}catch{}c.playing.clear();c.next=0};
+
+function tool(f){const a=f.args||{};
+  if(f.name==="book_demo"){const slot=c.slots.find(s=>s.id===a.slot);if(!slot)return{error:"Dieser Termin ist nicht frei."};c.booking=a;note(`Booked: online demo, ${slot.spoken}${a.tasting_interest?" + interested in a tasting":""}`);return{booked:slot.spoken}}
+  if(f.name==="save_callback"){c.callback=a;note(`Call back by a person: ${a.when}`);return{saved:true}}
+  if(f.name==="stop_recording"){c.record=false;if(c.rec?.state==="recording")c.rec.stop();note("Audio recording stopped and deleted");return{stopped:true}}
+  if(f.name==="end_call"){c.ending=true;return{ok:true,hint:"Falls du dich schon verabschiedet hast, sage nichts mehr."}}
+  return{error:"unknown"}}
+
+const endSoon=()=>{if(c.ending&&!c.bye)c.bye=setInterval(()=>{if(c&&!c.playing.size&&Date.now()-c.heard>2500)hangUp()},300)};
+function onMessage(d){
+  if(d.setupComplete){$("state").textContent="Connected";send({realtimeInput:{text:c.first}});c.live=true;return}
+  if(d.toolCall)send({toolResponse:{functionResponses:d.toolCall.functionCalls.map(f=>({id:f.id,name:f.name,response:tool(f)}))}});
+  if(c.ending)endSoon();
+  const s=d.serverContent;if(!s)return;
+  if(s.interrupted)hush();
+  if(s.turnComplete&&c.turns.at(-1)?.who==="agent")c.turns.at(-1).done=true;
+  if(s.inputTranscription?.text)say("customer",s.inputTranscription.text);
+  if(s.outputTranscription?.text)say("agent",s.outputTranscription.text);
+  // Sometimes the model says goodbye without really hanging up
+  if(s.turnComplete){const t=c.turns.at(-1);if(t?.who==="agent"&&/end_call|wiederh(ö|oe)ren|goodbye/i.test(t.text)){t.text=t.text.replace(/[*(\[`]*end_call[*)\]`]*(\(\))?/g,"").trim();t.el.lastChild.textContent=t.text;c.ending=true;endSoon()}}
+  for(const p of s.modelTurn?.parts||[])if(p.inlineData){c.heard=Date.now();play(p.inlineData.data)}
+}
+
+async function startCall(){
+  $("go").disabled=$("mocked").disabled=true;$("talk").replaceChildren();$("notes").innerHTML="<p>Claude fills this in after the call.</p>";$("state").textContent="Connecting";
+  c={turns:[],playing:new Set(),next:0,heard:Date.now(),record:true,parts:[],lead_id:$("lead").value,language:$("lang").value};
+  try{
+    c.out=new AudioContext({sampleRate:24000});c.mix=c.out.createMediaStreamDestination();
+    try{c.mic=await navigator.mediaDevices.getUserMedia({audio:{echoCancellation:true,noiseSuppression:true,autoGainControl:true}})}catch{note("The microphone is blocked. Allow it in the browser and start again, or open http://127.0.0.1:8765/call in Chrome. You can also type below.");$("hear").textContent="Microphone is blocked"}
+    Object.assign(c,await api("/voice/start",{lead_id:c.lead_id,language:c.language}));
+    if(c.mic){c.in=new AudioContext({sampleRate:16000});await c.in.audioWorklet.addModule(URL.createObjectURL(new Blob([WORKLET],{type:"text/javascript"})));
+      const n=new AudioWorkletNode(c.in,"mic");n.port.onmessage=e=>{if(!c)return;const p=new Int16Array(e.data);if(c.muted)p.fill(0);$("meter").firstChild.style.width=Math.min(100,Math.sqrt(p.reduce((a,x)=>a+x*x,0)/p.length)/40)+"%";if(c.live)send({realtimeInput:{audio:{data:b64(e.data),mimeType:"audio/pcm;rate=16000"}}})};$("mute").disabled=false;$("hear").textContent="Microphone is on. Just talk, you can also interrupt";c.in.createMediaStreamSource(c.mic).connect(n);c.out.createMediaStreamSource(c.mic).connect(c.mix)}
+    const type=["audio/mp4","audio/webm"].find(t=>MediaRecorder.isTypeSupported(t));c.rec=new MediaRecorder(c.mix.stream,{mimeType:type});c.rec.ondataavailable=e=>c?.parts.push(e.data);c.rec.start(1000);
+    c.ws=new WebSocket("wss://generativelanguage.googleapis.com/ws/google.ai.generativelanguage.v1beta.GenerativeService.BidiGenerateContentConstrained?access_token="+encodeURIComponent(c.token));
+    c.ws.onopen=()=>send({setup:c.setup});
+    c.ws.onmessage=async e=>{const d=JSON.parse(typeof e.data==="string"?e.data:await e.data.text());if(c)onMessage(d)};
+    c.ws.onclose=e=>{if(c&&!c.closing){note(`The connection ended (${e.code} ${e.reason||""})`);hangUp()}};
+    c.began=Date.now();c.clock=setInterval(()=>{const s=Math.floor((Date.now()-c.began)/1000);if(c.live)$("state").textContent=`Live ${Math.floor(s/60)}:${String(s%60).padStart(2,"0")}`;if(s>600)hangUp()},500);
+    $("go").textContent="📞 Hang up";$("go").className="stop";$("go").disabled=false;for(const e of $("typed").elements)e.disabled=false;
+  }catch(e){$("state").innerHTML='<span class="err"></span>';$("state").firstChild.textContent=e.message;c.mic?.getTracks().forEach(t=>t.stop());c=null;$("go").disabled=$("mocked").disabled=false}
+}
+
+// A plain WAV file plays everywhere
+async function wav(parts){const a=await new OfflineAudioContext(1,1,24000).decodeAudioData(await new Blob(parts).arrayBuffer()),n=a.length,v=new DataView(new ArrayBuffer(44+n*2)),l=a.getChannelData(0),r=a.getChannelData(a.numberOfChannels-1);
+  const str=(o,s)=>[...s].forEach((x,i)=>v.setUint8(o+i,x.charCodeAt(0)));str(0,"RIFF");v.setUint32(4,36+n*2,true);str(8,"WAVEfmt ");v.setUint32(16,16,true);v.setUint16(20,1,true);v.setUint16(22,1,true);
+  v.setUint32(24,24000,true);v.setUint32(28,48000,true);v.setUint16(32,2,true);v.setUint16(34,16,true);str(36,"data");v.setUint32(40,n*2,true);
+  for(let i=0;i<n;i++)v.setInt16(44+i*2,Math.max(-1,Math.min(1,(l[i]+r[i])/2))*32767,true);return v.buffer}
+
+async function waitForNotes(id){$("state").textContent="Sent to n8n, Claude is writing the notes";
+  for(let i=0;i<60;i++){await new Promise(r=>setTimeout(r,2500));const x=await fetch("/voice/result/"+id);if(x.ok){showNotes(await x.json());$("state").textContent="Done, saved in the CRM";return}}
+  $("state").textContent="No notes yet, please check n8n"}
+
+$("mocked").onclick=async()=>{if(c)return;$("go").disabled=$("mocked").disabled=true;$("talk").replaceChildren();
+  try{const r=await api("/voice/scripted",{lead_id:$("lead").value});c={turns:[]};note("Mocked call: a fixed made-up dialogue, nobody spoke");for(const t of r.transcript)say(t.who,t.text);c=null;
+    if(r.n8n)await waitForNotes(r.call_id);else $("state").textContent="Saved, but n8n is not listening"}
+  catch(e){c=null;$("state").textContent=e.message}finally{$("go").disabled=$("mocked").disabled=false}};
+
+async function hangUp(){
+  if(!c||c.closing)return;c.closing=true;const call=c;clearInterval(call.clock);clearInterval(call.bye);call.ws?.close();hush();
+  $("go").disabled=$("mute").disabled=true;$("mute").textContent="Mute";$("meter").firstChild.style.width=0;$("hear").textContent="Call ended";for(const e of $("typed").elements)e.disabled=true;$("state").textContent="Saving";
+  if(call.rec?.state==="recording")await new Promise(r=>{call.rec.onstop=r;call.rec.stop()});
+  call.mic?.getTracks().forEach(t=>t.stop());call.in?.close();call.out.close();c=null;
+  try{
+    if(call.record&&call.parts.length)await fetch("/voice/audio",{method:"POST",headers:{"Content-Type":"audio/wav","X-Call":call.call_id},body:await wav(call.parts)}).catch(()=>0);
+    if(!call.turns.some(t=>t.who==="customer")){$("state").textContent="Ended, nothing was said";return}
+    const r=await api("/voice/finish",{call_id:call.call_id,lead_id:call.lead_id,language:call.language,seconds:Math.round((Date.now()-call.began)/1000),slots:call.slots,booking:call.booking,callback:call.callback,transcript:call.turns.map(t=>({who:t.who,text:t.text.trim()}))});
+    if(!r.n8n){$("state").innerHTML='<span class="err">Saved, but n8n is not listening</span>';return}
+    await waitForNotes(call.call_id);
+  }catch(e){$("state").textContent=e.message}
+  finally{$("go").textContent="🎤 Start voice call";$("go").className="";$("go").disabled=$("mocked").disabled=false}
+}
+function showNotes(r){const dl=document.createElement("dl");for(const[k,v]of[["Outcome",r.outcome.replaceAll("_"," ")],["Booked for",r.booked_for],["Next step",r.next_step],["Summary",r.summary],["People on site",r.people_on_site],["Lunch today",r.lunch_today],["Decision maker",r.decision_maker],["Objections",r.objections],["Fact check",r.fact_check]])if(v)dl.append(Object.assign(document.createElement("dt"),{textContent:k}),Object.assign(document.createElement("dd"),{textContent:v}));$("notes").replaceChildren(dl)}
+$("mute").onclick=()=>{if(!c)return;c.muted=!c.muted;c.mic?.getTracks().forEach(t=>t.enabled=!c.muted);$("mute").textContent=c.muted?"Unmute":"Mute";$("hear").textContent=c.muted?"Muted, the agent cannot hear you":"Microphone is on. Just talk, you can also interrupt"};
+$("go").onclick=()=>c?hangUp():startCall();
+$("typed").onsubmit=e=>{e.preventDefault();const t=$("text").value.trim();if(!t||!c?.live)return;hush();say("customer",t+" ");send({realtimeInput:{text:t}});$("text").value=""};
+</script></html>

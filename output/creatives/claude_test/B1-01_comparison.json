@@ -1,0 +1,43 @@
+{
+ "A": {
+  "image": 7,
+  "carousel": 6,
+  "video": 5
+ },
+ "B": {
+  "image": 6,
+  "carousel": 7,
+  "video": 7
+ },
+ "A_problems": [
+  "All formats: the basket has two mouths (a drawn mouth and a banana smile). The face is confusing, and the happy banana weakens the 'nervous' idea.",
+  "All formats: the banana is used as a mouth and no fruit is visible inside the basket, so 'fruit basket with one banana' is less clear.",
+  "All formats: there is an odd red blob on the basket's cheek, which looks like an image-model error.",
+  "All formats: the job interview is not clear from the picture. It looks like a basket sitting at a meeting or dining table.",
+  "Image: the subline runs over the basket handle, which makes the layout crowded and the last line a bit harder to read.",
+  "Image: the bottom area with the chair legs adds nothing.",
+  "Carousel: almost the same shot on all 5 slides, so there is little reason to keep swiping.",
+  "Carousel: slide 3 says 'Ich stehe in eurer Anzeige', but no job ad is shown, only a darker room.",
+  "Carousel: slides 4 and 5 show small fruit salads, not freshly cooked lunch in reusable bowls. This works against the main offer.",
+  "Carousel: body text is small for mobile, especially on slide 4.",
+  "Carousel: on the last slide the dark fade and the button push the character into the background, and the small city line is weak.",
+  "Video: there are no subtitles in the frames. Without sound you only get four short headlines and the story has gaps.",
+  "Video: scenes 1 to 3 look nearly the same, so the video feels static.",
+  "Video: the last frame is faded, the logo and city line sit on top of the face and bowls, and the food is hard to see."
+ ],
+ "B_problems": [
+  "All formats: the style looks like simple clip art or an app onboarding screen. It is clean but less special and less premium than a food brand should look.",
+  "All formats: the food is shown as flat shapes. It does not look tasty or freshly cooked.",
+  "Image: the objects float with no clear scene. The pink shape does not read well as a chair, and the plate hangs in empty space.",
+  "Image: there is a large empty gap between the subline and the illustration.",
+  "Image: the story of a job interview is not clear from the picture alone.",
+  "Carousel: the same worried basket repeats on slides 1 to 3.",
+  "Carousel: slide 3 shows a tablet with chat bubbles, which does not clearly read as a job ad.",
+  "Carousel: the brand name is small on slides 1 to 4.",
+  "Video: the captions under the pictures are small and thin for mobile.",
+  "Video: a lot of empty space at the top and bottom, so the character looks small.",
+  "Video: the applicant is shown only as a chair outline with a speech bubble, so no person is visible.",
+  "Video: the AI label is very small and hard to read."
+ ],
+ "verdict": "Use B for the 30-ad batch, because its pictures change with the text and its video can be understood without sound, but make the character and food richer, since A's single image is the stronger scroll stopper (I judged still strips only, not motion or voice-over)."
+}

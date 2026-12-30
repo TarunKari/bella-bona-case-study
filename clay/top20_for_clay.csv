@@ -1,0 +1,21 @@
+rank,company,domain,website,city,our_headcount_site,our_headcount_total,our_industry
+1,UmweltBank AG,umweltbank.de,https://www.umweltbank.de/,90419 Nürnberg,360,360,finance
+2,Bechtle AG,bechtle.com,https://www.bechtle.com/,90429 Nürnberg,190,16500,tech
+3,noris network AG,noris.de,https://www.noris.de/,90471 Nürnberg,350,650,tech
+4,Brodos AG,brodos.com,https://brodos.com/en/,91083 Baiersdorf,400,450,other
+5,MR Datentechnik Vertriebs- und Service GmbH,mr-daten.de,https://mr-daten.de/,90411 Nürnberg,500,490,tech
+6,Corscience,corscience.com,https://www.corscience.com/,91052 Erlangen,100,,professional_services
+7,Onlineprinters GmbH,onlineprinters.de,https://www.onlineprinters.de/,90762 Fürth,150,1700,industrial
+8,Schmitt GmbH,schmitt-engineering.de,https://www.schmitt-engineering.de/,91058 Erlangen,145,145,professional_services
+9,Peter Brehm GmbH,peter-brehm.de,https://www.peter-brehm.de/,91085 Weisendorf,160,,industrial
+10,Helmreich Gruppe,helmreich-gruppe.de,https://www.helmreich-gruppe.de/,90491 Nürnberg,130,120,professional_services
+11,SINTEC Informatik GmbH,sintec.de,https://www.sintec.de,90762 Fürth,160,,tech
+12,Heinloth Transport GmbH,heinloth.com,https://www.heinloth.com/,91154 Roth,400,400,other
+13,LOBERON,loberon.de,https://www.loberon.de/,90419 Nürnberg,150,,other
+14,PKF Sozietät Dr. Fischer PartmbB,pkf-nuernberg.de,https://www.pkf-nuernberg.de,90461 Nürnberg,60,60,professional_services
+15,ASTRUM IT GmbH,astrum-it.de,https://www.astrum-it.de/,90411 Nürnberg,150,140,tech
+16,Innovationszentrum für Telekommunikationstechnik GmbH IZT,izt-labs.de,https://izt-labs.de,91058 Erlangen,50,,tech
+17,Emch+Berger GmbH Ingenieure und Planer Nürnberg,emchundberger.de,https://www.emchundberger.de,90443 Nürnberg,200,500,professional_services
+18,Helmsauer & Kollegen Assekuranzmakler AG,se-gruppe.de,https://www.se-gruppe.de,90402 Nürnberg,120,250,professional_services
+19,Sembach GmbH & Co. KG,sembach.de,https://www.sembach.de,91207 Lauf an der Pegnitz,200,200,industrial
+20,immowelt,immowelt.de,https://www.immowelt.de/,90482 Nürnberg,320,319,tech

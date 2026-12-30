@@ -1,0 +1,238 @@
+{
+ "brief": {
+  "brief_id": "B1-07",
+  "batch": 1,
+  "city": "Nürnberg",
+  "lead_id": "nuernberg:peter-brehm.de",
+  "company": "Peter Brehm GmbH",
+  "persona": "Personalleitung in einem Medizintechnik-Hersteller, rund 160 Leute vor Ort, mit Essenszuschuss oder ähnlichem Angebot",
+  "angle_id": "A01",
+  "angle": "Der Bürokühlschrank packt aus",
+  "character": "Ein alter, müder Bürokühlschrank mit Detektivhut, der alles gesehen hat",
+  "scenario": "Der Kühlschrank ermittelt in \"Fällen\" wie dem Joghurt ohne Besitzer und merkt, dass um zwölf alle ihn anstarren, obwohl er kein Mittagessen ist",
+  "story": "Krimi in Fällen (Fall eins, Fall zwei, Fall gelöst)",
+  "hook": "Ich habe in eurem Büro Dinge gesehen.",
+  "tone": "wie ein müder Detektiv in einem alten Krimi",
+  "voice": "Algenib",
+  "why": "A manufacturer with an existing meal benefit may still rely on food brought from home, so the fridge detective shows that lunch itself is still unsolved.",
+  "targeting": "LinkedIn: company list (Peter Brehm GmbH) + job functions HR, Administration, Management; Meta: Nürnberg + 25 km, interests HR / office management"
+ },
+ "story": {
+  "character": "An old, tired office refrigerator, rounded retro shape, cream white enamel with slight yellowing and a few small scratches, one tall door with a curved chrome handle, short stubby black feet. Its face is on the upper door: two large droopy half-closed eyes with heavy lids, thick grey eyebrows, a small gentle mouth. It wears a brown tweed deerstalker detective hat on top. Kind, weary, likeable expression.",
+  "voice_style": "Weary film noir detective, low, dry, warm, brisk pace",
+  "pictures": [
+   {
+    "picture": "The old cream white fridge with droopy eyes and brown tweed detective hat stands in a dim office kitchen at night, lit by a single hanging lamp. Its door is slightly open, casting a cool glow. A magnifying glass lies on the floor in front of it. It looks tired and knowing. No people, no text."
+   },
+   {
+    "picture": "The same fridge with detective hat, door wide open, one single plain unlabeled yogurt cup sitting alone on an empty shelf under a spotlight-like glow. The fridge glances down at it with a puzzled, sleepy look, a magnifying glass leaning beside it. No people, no text."
+   },
+   {
+    "picture": "The same fridge with detective hat in a bright office kitchen, surrounded by several empty chairs all turned toward it, each with an empty plate and fork in front. A round wall clock without numbers shows both hands pointing straight up. The fridge looks nervous, with one small drop of sweat. No people, no text."
+   },
+   {
+    "picture": "The same fridge with detective hat in the background, eyes closed in a relieved, content smile. In the foreground a table with fresh colorful meals in plain reusable bowls, several hands and forearms passing the bowls around. Warm daylight. No faces, no logo, no text."
+   }
+  ],
+  "image": {
+   "headline": "Ich habe in eurem Büro Dinge gesehen.",
+   "sub": "Ich bin der Kühlschrank. Kein Mittagessen.",
+   "post_text": "Akte Teeküche: Der Kühlschrank hat alles gesehen, nur kein Mittagessen. Bella&Bona kocht jeden Morgen frisch in eigenen Küchen. Für Nürnberg suchen wir die ersten Teams. Holt euch das kostenlose Probeessen."
+  },
+  "carousel": {
+   "slides": [
+    {
+     "headline": "Ich sah Dinge.",
+     "sub": "Euer Kühlschrank."
+    },
+    {
+     "headline": "Fall eins.",
+     "sub": "Der Joghurt schweigt."
+    },
+    {
+     "headline": "Fall zwei.",
+     "sub": "Alle starren."
+    },
+    {
+     "headline": "Fall gelöst.",
+     "sub": "Frisch gekocht."
+    },
+    {
+     "headline": "Der Detektiv hat jetzt Mittagspause.",
+     "sub": "Für Bella&Bona braucht ihr keine eigene Küche. Wir suchen die ersten Teams in Nürnberg."
+    }
+   ],
+   "post_text": "Aus den Akten der Teeküche: ein herrenloser Joghurt, hungrige Blicke um zwölf und ein Kühlschrank am Limit. Die Spur führt zu Bella&Bona. Für Nürnberg suchen wir die ersten Teams. Holt euch das kostenlose Probeessen."
+  },
+  "video": {
+   "scenes": [
+    {
+     "headline": "Ich habe Dinge gesehen.",
+     "voice": "Ich habe in eurem Büro Dinge gesehen."
+    },
+    {
+     "headline": "Fall eins: der Joghurt",
+     "voice": "Fall eins: Joghurt ohne Besitzer."
+    },
+    {
+     "headline": "Zwölf Uhr. Ich bin kein Essen.",
+     "voice": "Fall zwei: Um zwölf starren mich alle an. Ich bin kein Mittagessen. Bella und Bona, übernehmt."
+    },
+    {
+     "headline": "Fall gelöst. Ich bin raus.",
+     "voice": "Frisch gekocht. Fall gelöst, probiert kostenlos."
+    }
+   ],
+   "post_text": "Ein Kühlschrank ermittelt, bis er selbst nicht mehr kann. Bella&Bona kocht jeden Morgen frisch, eine eigene Küche braucht ihr nicht. Für Nürnberg suchen wir die ersten Teams. Holt euch das kostenlose Probeessen."
+  },
+  "hook_english": "I have seen things in your office.",
+  "facts_used": [
+   "Jeden Morgen in eigenen Küchen frisch gekocht und in Mehrwegschalen ins Büro geliefert",
+   "Keine eigene Küche nötig"
+  ]
+ },
+ "checks": [
+  {
+   "round": 1,
+   "bad_pictures": [],
+   "problems": {
+    "image": [
+     "The sub text and the dark gradient cover the detective hat, so it is barely visible and the fridge detective idea gets lost. Move the fridge lower or make it smaller so the hat sits clearly below the text."
+    ],
+    "carousel": [
+     "Slide 1: the sub text and gradient lie over the fridge's hat and upper face. Move the picture down so the hat and eyes are fully clear of the text.",
+     "Slides 2 and 3: the colored text panel cuts through the fridge's face (slide 2 cuts the eyes in half, slide 3 cuts off the brows and hat). Shift or scale the picture so the whole head with hat is visible.",
+     "Slides 4 and 5: the fridge's face and hat are completely hidden by the text area, so the detective is missing from the solution and the ending. Reframe so the smiling face with hat is visible.",
+     "Slide 5: 'Bella&Bona braucht bei euch keine eigene Küche' says the wrong thing, as if Bella&Bona itself needs no kitchen. Change to 'Für Bella&Bona braucht ihr keine eigene Küche.'"
+    ],
+    "video": [
+     "Scene 3: the joke does not land because neither the headline nor the voice says it is noon or that the fridge is not lunch. Use for example voice 'Fall zwei: Um zwölf starren mich alle an. Ich bin kein Mittagessen. Bella und Bona, übernehmt.'",
+     "Scene 4: the dark overlay hides most of the food, and the logo and region line sit on top of the bowls, so the lunch payoff is hard to see. Lighten the overlay and keep the bowls clear."
+    ]
+   },
+   "note": "The tired fridge detective is a strong, consistent and charming idea, but the layouts often hide its face and hat, which are what make the joke work."
+  },
+  {
+   "round": 2,
+   "bad_pictures": [],
+   "problems": {
+    "carousel": [
+     "Slide 1: the dark gradient and the subline 'Ich bin der Kühlschrank. Ich ermittle.' cover the top of the fridge. The detective hat disappears and the face is faded. Move the picture down so hat and face sit fully below the text.",
+     "Slide 2: the white text panel cuts off the fridge's eyes and hat. Move or scale the picture so the whole face and hat show below the panel.",
+     "Slide 3: the pink text panel cuts through the eyes and removes the hat and the clock showing twelve. Move or scale the picture so face, hat and clock are visible.",
+     "Slide 4: the green text panel hides the whole face and hat, so the fridge detective can no longer be recognised when the case is solved. Move or scale the picture so the happy face shows."
+    ]
+   },
+   "note": "The tired fridge detective is a strong, consistent idea with a clear case-by-case story, but the carousel crop cuts off the character's face and hat and so loses much of the charm."
+  },
+  {
+   "round": 3,
+   "bad_pictures": [
+    2,
+    3
+   ],
+   "problems": {
+    "carousel": [
+     "Slides 2, 3 and 4: the colour panel at the top cuts off the fridge's face and hat. Slide 2 shows only the mouth and cheeks, slide 3 only part of the eyes, slide 4 no face at all. Move the picture down or scale it so the whole head with the hat is visible below the panel.",
+     "Slide 1: the dark gradient behind the headline hides the detective hat almost completely, so the fridge does not read as a detective. Keep the gradient above the hat or move the picture down."
+    ],
+    "video": [
+     "Last scene: the dark overlay covers almost all the food, and the Bella&Bona logo and region line sit on top of the bowls. The solution of the case, the lunch, is hardly visible. Keep the bowls bright and place the logo and region line below or away from them."
+    ]
+   },
+   "note": "The tired fridge detective is a strong, consistent idea with a clear case-by-case story, but the carousel crop loses the character, and the pictures for the yoghurt (looks like a plain paper cup) and for noon (clock reads like six o'clock and nobody is staring) do not carry their jokes."
+  }
+ ],
+ "rows": [
+  {
+   "creative_id": "B1-07-IMG",
+   "batch": "1",
+   "city": "Nürnberg",
+   "brief_id": "B1-07",
+   "lead_id": "nuernberg:peter-brehm.de",
+   "target_company": "Peter Brehm GmbH",
+   "persona": "Personalleitung in einem Medizintechnik-Hersteller, rund 160 Leute vor Ort, mit Essenszuschuss oder ähnlichem Angebot",
+   "angle_id": "A01",
+   "angle": "Der Bürokühlschrank packt aus",
+   "character": "Ein alter, müder Bürokühlschrank mit Detektivhut, der alles gesehen hat",
+   "hook": "Ich habe in eurem Büro Dinge gesehen.",
+   "hook_english": "I have seen things in your office.",
+   "format": "image",
+   "file": "output/creatives/nuernberg_batch_1/B1-07-IMG_der-buerokuehlschrank-packt-aus.png",
+   "post_text": "Akte Teeküche: Der Kühlschrank hat alles gesehen, nur kein Mittagessen. Bella&Bona kocht jeden Morgen frisch in eigenen Küchen. Für Nürnberg suchen wir die ersten Teams. Holt euch das kostenlose Probeessen.",
+   "cta": "Kostenloses Probeessen",
+   "all_text": "Ich habe in eurem Büro Dinge gesehen. / Ich bin der Kühlschrank. Kein Mittagessen.",
+   "facts_used": "Jeden Morgen in eigenen Küchen frisch gekocht und in Mehrwegschalen ins Büro geliefert | Keine eigene Küche nötig",
+   "quality_check": "passed after fix",
+   "check_notes": "fixed in 2 round(s): The sub text and the dark gradient cover the detective hat, so it is barely visible and the fridge detective idea gets lost. Move the fridge lower or make it smaller so the hat sits clearly below the text.",
+   "seconds": "",
+   "voice": "",
+   "voice_match": "",
+   "approval": "waiting",
+   "utm_link": "?utm_source=meta_or_linkedin&utm_campaign=bb_nuernberg_b1&utm_content=B1-07-IMG",
+   "targeting": "LinkedIn: company list (Peter Brehm GmbH) + job functions HR, Administration, Management; Meta: Nürnberg + 25 km, interests HR / office management",
+   "why_this_angle": "A manufacturer with an existing meal benefit may still rely on food brought from home, so the fridge detective shows that lunch itself is still unsolved.",
+   "made_at": "2026-12-29 23:33"
+  },
+  {
+   "creative_id": "B1-07-CAR",
+   "batch": "1",
+   "city": "Nürnberg",
+   "brief_id": "B1-07",
+   "lead_id": "nuernberg:peter-brehm.de",
+   "target_company": "Peter Brehm GmbH",
+   "persona": "Personalleitung in einem Medizintechnik-Hersteller, rund 160 Leute vor Ort, mit Essenszuschuss oder ähnlichem Angebot",
+   "angle_id": "A01",
+   "angle": "Der Bürokühlschrank packt aus",
+   "character": "Ein alter, müder Bürokühlschrank mit Detektivhut, der alles gesehen hat",
+   "hook": "Ich sah Dinge.",
+   "hook_english": "I have seen things in your office.",
+   "format": "carousel",
+   "file": "output/creatives/nuernberg_batch_1/B1-07-CAR_der-buerokuehlschrank-packt-aus.pdf",
+   "post_text": "Aus den Akten der Teeküche: ein herrenloser Joghurt, hungrige Blicke um zwölf und ein Kühlschrank am Limit. Die Spur führt zu Bella&Bona. Für Nürnberg suchen wir die ersten Teams. Holt euch das kostenlose Probeessen.",
+   "cta": "Kostenloses Probeessen",
+   "all_text": "Ich sah Dinge. / Euer Kühlschrank. | Fall eins. / Der Joghurt schweigt. | Fall zwei. / Alle starren. | Fall gelöst. / Frisch gekocht. | Der Detektiv hat jetzt Mittagspause. / Für Bella&Bona braucht ihr keine eigene Küche. Wir suchen die ersten Teams in Nürnberg.",
+   "facts_used": "Jeden Morgen in eigenen Küchen frisch gekocht und in Mehrwegschalen ins Büro geliefert | Keine eigene Küche nötig",
+   "quality_check": "needs human review",
+   "check_notes": "Slides 2, 3 and 4: the colour panel at the top cuts off the fridge's face and hat. Slide 2 shows only the mouth and cheeks, slide 3 only part of the eyes, slide 4 no face at all. Move the picture down or scale it so the whole head with the hat is visible below the panel.; Slide 1: the dark gradient behind the headline hides the detective hat almost completely, so the fridge does not read as a detective. Keep the gradient above the hat or move the picture down.; picture 2 looks wrong; picture 3 looks wrong",
+   "seconds": "",
+   "voice": "",
+   "voice_match": "",
+   "approval": "waiting",
+   "utm_link": "?utm_source=meta_or_linkedin&utm_campaign=bb_nuernberg_b1&utm_content=B1-07-CAR",
+   "targeting": "LinkedIn: company list (Peter Brehm GmbH) + job functions HR, Administration, Management; Meta: Nürnberg + 25 km, interests HR / office management",
+   "why_this_angle": "A manufacturer with an existing meal benefit may still rely on food brought from home, so the fridge detective shows that lunch itself is still unsolved.",
+   "made_at": "2026-12-29 23:33"
+  },
+  {
+   "creative_id": "B1-07-VID",
+   "batch": "1",
+   "city": "Nürnberg",
+   "brief_id": "B1-07",
+   "lead_id": "nuernberg:peter-brehm.de",
+   "target_company": "Peter Brehm GmbH",
+   "persona": "Personalleitung in einem Medizintechnik-Hersteller, rund 160 Leute vor Ort, mit Essenszuschuss oder ähnlichem Angebot",
+   "angle_id": "A01",
+   "angle": "Der Bürokühlschrank packt aus",
+   "character": "Ein alter, müder Bürokühlschrank mit Detektivhut, der alles gesehen hat",
+   "hook": "Ich habe Dinge gesehen.",
+   "hook_english": "I have seen things in your office.",
+   "format": "video",
+   "file": "output/creatives/nuernberg_batch_1/B1-07-VID_der-buerokuehlschrank-packt-aus.mp4",
+   "post_text": "Ein Kühlschrank ermittelt, bis er selbst nicht mehr kann. Bella&Bona kocht jeden Morgen frisch, eine eigene Küche braucht ihr nicht. Für Nürnberg suchen wir die ersten Teams. Holt euch das kostenlose Probeessen.",
+   "cta": "Kostenloses Probeessen",
+   "all_text": "Ich habe in eurem Büro Dinge gesehen. | Fall eins: Joghurt ohne Besitzer. | Fall zwei: Um zwölf starren mich alle an. Ich bin kein Mittagessen. Bella und Bona, übernehmt. | Frisch gekocht. Fall gelöst, probiert kostenlos.",
+   "facts_used": "Jeden Morgen in eigenen Küchen frisch gekocht und in Mehrwegschalen ins Büro geliefert | Keine eigene Küche nötig",
+   "quality_check": "needs human review",
+   "check_notes": "Last scene: the dark overlay covers almost all the food, and the Bella&Bona logo and region line sit on top of the bowls. The solution of the case, the lunch, is hardly visible. Keep the bowls bright and place the logo and region line below or away from them.; picture 2 looks wrong; picture 3 looks wrong",
+   "seconds": 17.0,
+   "voice": "macOS Grandpa (backup)",
+   "voice_match": "",
+   "approval": "waiting",
+   "utm_link": "?utm_source=meta_or_linkedin&utm_campaign=bb_nuernberg_b1&utm_content=B1-07-VID",
+   "targeting": "LinkedIn: company list (Peter Brehm GmbH) + job functions HR, Administration, Management; Meta: Nürnberg + 25 km, interests HR / office management",
+   "why_this_angle": "A manufacturer with an existing meal benefit may still rely on food brought from home, so the fridge detective shows that lunch itself is still unsolved.",
+   "made_at": "2026-12-29 23:33"
+  }
+ ]
+}

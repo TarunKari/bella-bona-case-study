@@ -1,0 +1,20 @@
+# Keys and private settings: never on GitHub (see README, "Keys you need")
+.env
+.env.*
+
+# Python and Node tools (installed again with the commands in the README)
+.venv/
+__pycache__/
+build4/node_modules/
+build4/.wrangler/
+
+# Working files: saved web pages, Claude answers, temporary files (rebuilt on the next run)
+cache/
+
+# Own voice recordings of the Build 2 test calls (shown in the demo video only)
+output/calls/
+
+# Empty or leftover test folders
+output/creatives/nvidia_test/
+
+.DS_Store

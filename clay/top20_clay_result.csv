@@ -1,0 +1,21 @@
+rank,company,domain,our_site,our_total,clay_size_range,clay_profiles_found,clay_industry,result
+1,UmweltBank AG,umweltbank.de,360,360,201-500,322,Banking,agrees
+2,Bechtle AG,bechtle.com,190,16500,10001+,8380,IT Services and IT Consulting,agrees
+3,noris network AG,noris.de,350,650,501-1000,392,IT Services and IT Consulting,agrees
+4,Brodos AG,brodos.com,400,450,201-500,244,Telecommunications,agrees
+5,MR Datentechnik Vertriebs- und Service GmbH,mr-daten.de,70,490,501-1000,264,IT Services and IT Consulting,agrees (at the edge)
+6,Corscience,corscience.com,100,,51-200,67,Medical Equipment Manufacturing,agrees
+7,Onlineprinters GmbH,onlineprinters.de,150,1700,1001-5000,144,Printing Services,agrees
+8,Schmitt GmbH,schmitt-engineering.de,145,145,51-200,50,Engineering Services,agrees
+9,Peter Brehm GmbH,peter-brehm.de,160,,51-200,86,Medical Equipment Manufacturing,agrees
+10,Helmreich Gruppe,helmreich-gruppe.de,130,120,51-200,5,Legal Services,agrees
+11,SINTEC Informatik GmbH,sintec.de,160,,51-200,87,IT Services and IT Consulting,agrees
+12,Heinloth Transport GmbH,heinloth.com,400,400,201-500,73,Truck Transportation,agrees
+13,LOBERON,loberon.de,150,,51-200,115,Furniture and Home Furnishings Manufacturing,agrees
+14,PKF Sozietät Dr. Fischer PartmbB,pkf-nuernberg.de,60,60,51-200,26,Business Consulting and Services,agrees
+15,ASTRUM IT GmbH,astrum-it.de,150,140,51-200,83,IT Services and IT Consulting,agrees
+16,Innovationszentrum für Telekommunikationstechnik GmbH IZT,izt-labs.de,50,,51-200,38,Telecommunications,agrees (at the edge)
+17,Emch+Berger GmbH Ingenieure und Planer Nürnberg,emchundberger.de,200,500,201-500,134,Engineering Services,agrees
+18,Helmsauer & Kollegen Assekuranzmakler AG,se-gruppe.de,120,250,201-500,60,Insurance,agrees
+19,Sembach GmbH & Co. KG,sembach.de,200,200,51-200,42,"Glass, Ceramics and Concrete Manufacturing",agrees
+20,immowelt,immowelt.de,320,319,501-1000,325,"Technology, Information and Internet",check

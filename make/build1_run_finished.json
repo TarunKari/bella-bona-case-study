@@ -1,0 +1,140 @@
+{
+ "name": "Build 1 - Run finished email",
+ "flow": [
+  {
+   "id": 1,
+   "module": "gateway:CustomWebHook",
+   "version": 1,
+   "parameters": {
+    "hook": null,
+    "maxResults": 1
+   },
+   "mapper": {},
+   "metadata": {
+    "designer": {
+     "x": 0,
+     "y": 0
+    }
+   }
+  },
+  {
+   "id": 2,
+   "module": "builtin:BasicFeeder",
+   "version": 1,
+   "parameters": {},
+   "mapper": {
+    "array": "{{1.leads}}"
+   },
+   "metadata": {
+    "designer": {
+     "x": 300,
+     "y": 0
+    }
+   }
+  },
+  {
+   "id": 3,
+   "module": "util:TextAggregator",
+   "version": 1,
+   "parameters": {
+    "rowSeparator": "\n",
+    "feeder": 2
+   },
+   "mapper": {
+    "value": "<tr><td><b><a href=\"{{escapeHTML(2.website)}}\">{{escapeHTML(2.company)}}</a></b><br>about {{2.headcount_site}} people on site</td><td>{{2.score}}</td><td>{{escapeHTML(2.why_contact)}}</td><td>{{escapeHTML(2.clay_check)}}</td></tr>"
+   },
+   "metadata": {
+    "designer": {
+     "x": 600,
+     "y": 0
+    }
+   }
+  },
+  {
+   "id": 4,
+   "module": "util:SetVariable2",
+   "version": 1,
+   "parameters": {},
+   "mapper": {
+    "name": "subject",
+    "scope": "roundtrip",
+    "value": "{{ifempty(1.subject; \"Lead engine finished: top companies in \" + 1.city)}}"
+   },
+   "metadata": {
+    "designer": {
+     "x": 900,
+     "y": 0
+    }
+   }
+  },
+  {
+   "id": 5,
+   "module": "util:SetVariable2",
+   "version": 1,
+   "parameters": {},
+   "mapper": {
+    "name": "email",
+    "scope": "roundtrip",
+    "value": "To: YOUR_EMAIL\nSubject: =?UTF-8?B?{{base64(4.subject)}}?=\nMIME-Version: 1.0\nContent-Type: text/html; charset=UTF-8\nContent-Transfer-Encoding: 8bit\n\n{{ifempty(1.html; \"<p>n8n has just finished a run for <b>\" + escapeHTML(1.city) + \"</b>: \" + 1.count + \" rows were written to the lead sheet. These are the best companies. Nothing has been sent to any of them.</p><table border='1' cellpadding='6' style='border-collapse:collapse'><tr><th>Company</th><th>Score</th><th>Why contact them (written by Claude)</th><th>Size check (Clay)</th></tr>\" + 3.text + \"</table><p><a href='https://docs.google.com/spreadsheets/d/1RHSIYCmK0Vsz-V86mjilx9Box4-56Vho5o7YCXP9iyQ/edit'>Open the sheet</a></p>\")}}"
+   },
+   "metadata": {
+    "designer": {
+     "x": 1200,
+     "y": 0
+    }
+   }
+  },
+  {
+   "id": 6,
+   "module": "google-email:makeAnApiCall",
+   "version": 4,
+   "parameters": {
+    "__IMTCONN__": null
+   },
+   "mapper": {
+    "url": "/v1/users/me/messages/send",
+    "method": "POST",
+    "headers": [
+     {
+      "key": "Content-Type",
+      "value": "application/json"
+     }
+    ],
+    "qs": [],
+    "body": "{\"raw\":\"{{replace(replace(base64(5.email); \"/\\+/g\"; \"-\"); \"/\\//g\"; \"_\")}}\"}"
+   },
+   "metadata": {
+    "designer": {
+     "x": 1500,
+     "y": 0
+    },
+    "parameters": [
+     {
+      "name": "__IMTCONN__",
+      "type": "account:google-email",
+      "label": "Connection",
+      "required": true
+     }
+    ]
+   }
+  }
+ ],
+ "metadata": {
+  "instant": true,
+  "version": 1,
+  "scenario": {
+   "roundtrips": 1,
+   "maxErrors": 3,
+   "autoCommit": true,
+   "autoCommitTriggerLast": true,
+   "sequential": false,
+   "confidential": false,
+   "dataloss": false,
+   "dlq": false,
+   "freshVariables": false
+  },
+  "designer": {
+   "orphans": []
+  }
+ }
+}

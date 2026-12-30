@@ -1,0 +1,135 @@
+{
+ "name": "Build 1 - Weekly top 10 email",
+ "flow": [
+  {
+   "id": 1,
+   "module": "google-sheets:filterRows",
+   "version": 2,
+   "parameters": {
+    "__IMTCONN__": null
+   },
+   "mapper": {
+    "from": "drive",
+    "mode": "select",
+    "spreadsheetId": "/1RHSIYCmK0Vsz-V86mjilx9Box4-56Vho5o7YCXP9iyQ",
+    "sheetId": "Leads",
+    "includesHeaders": true,
+    "tableFirstRow": "A1:AZ1",
+    "filter": [
+     [
+      {
+       "a": "B",
+       "o": "exist"
+      }
+     ]
+    ],
+    "orderBy": "C",
+    "sortOrder": "desc",
+    "valueRenderOption": "UNFORMATTED_VALUE",
+    "dateTimeRenderOption": "FORMATTED_STRING",
+    "limit": "10"
+   },
+   "metadata": {
+    "designer": {
+     "x": 0,
+     "y": 0
+    },
+    "parameters": [
+     {
+      "name": "__IMTCONN__",
+      "type": "account:google",
+      "label": "Connection",
+      "required": true
+     }
+    ]
+   }
+  },
+  {
+   "id": 2,
+   "module": "util:TextAggregator",
+   "version": 1,
+   "parameters": {
+    "rowSeparator": "\n",
+    "feeder": 1
+   },
+   "mapper": {
+    "value": "<tr><td>{{1.`31`}}</td><td><b><a href=\"{{1.`22`}}\">{{1.`1`}}</a></b><br>{{1.`6`}}, about {{1.`7`}} people on site</td><td>{{1.`2`}}</td><td>{{1.`15`}}</td><td>{{1.`12`}}<br>{{1.`13`}}</td><td>{{1.`4`}}</td></tr>"
+   },
+   "metadata": {
+    "designer": {
+     "x": 300,
+     "y": 0
+    }
+   }
+  },
+  {
+   "id": 3,
+   "module": "util:SetVariable2",
+   "version": 1,
+   "parameters": {},
+   "mapper": {
+    "name": "email",
+    "scope": "roundtrip",
+    "value": "To: YOUR_EMAIL\nSubject: Top 10 companies to approach this week\nMIME-Version: 1.0\nContent-Type: text/html; charset=UTF-8\nContent-Transfer-Encoding: 8bit\n\n<p>These are the 10 best-scoring companies in the lead sheet. Nothing has been sent to any of them.</p><table border=\"1\" cellpadding=\"6\" style=\"border-collapse:collapse\"><tr><th>City</th><th>Company</th><th>Score</th><th>Buying signal</th><th>Contact</th><th>Status</th></tr>{{2.text}}</table><p><a href=\"https://docs.google.com/spreadsheets/d/1RHSIYCmK0Vsz-V86mjilx9Box4-56Vho5o7YCXP9iyQ/edit\">Open the sheet</a></p>"
+   },
+   "metadata": {
+    "designer": {
+     "x": 600,
+     "y": 0
+    }
+   }
+  },
+  {
+   "id": 4,
+   "module": "google-email:makeAnApiCall",
+   "version": 4,
+   "parameters": {
+    "__IMTCONN__": null
+   },
+   "mapper": {
+    "url": "/v1/users/me/messages/send",
+    "method": "POST",
+    "headers": [
+     {
+      "key": "Content-Type",
+      "value": "application/json"
+     }
+    ],
+    "qs": [],
+    "body": "{\"raw\":\"{{replace(replace(base64(3.email); \"/\\+/g\"; \"-\"); \"/\\//g\"; \"_\")}}\"}"
+   },
+   "metadata": {
+    "designer": {
+     "x": 900,
+     "y": 0
+    },
+    "parameters": [
+     {
+      "name": "__IMTCONN__",
+      "type": "account:google-email",
+      "label": "Connection",
+      "required": true
+     }
+    ]
+   }
+  }
+ ],
+ "metadata": {
+  "instant": false,
+  "version": 1,
+  "scenario": {
+   "roundtrips": 1,
+   "maxErrors": 3,
+   "autoCommit": true,
+   "autoCommitTriggerLast": true,
+   "sequential": false,
+   "confidential": false,
+   "dataloss": false,
+   "dlq": false,
+   "freshVariables": false
+  },
+  "designer": {
+   "orphans": []
+  }
+ }
+}

@@ -1,0 +1,755 @@
+{
+ "id": "bbBuild400000001",
+ "name": "Build 4 - Inbound: lead magnet to CRM and follow-up email",
+ "nodes": [
+  {
+   "id": "step-note-1",
+   "name": "Step note 1",
+   "type": "n8n-nodes-base.stickyNote",
+   "typeVersion": 1,
+   "position": [
+    -420,
+    -200
+   ],
+   "parameters": {
+    "content": "## 0. Public page (outside n8n)\n**https://kantine-oder-lieferung.bb-fallstudie.workers.dev/**\n\nCalculator *Kantine oder Lieferung?* on Cloudflare Workers (free). The visitor gets the result right away; for the full evaluation by email they leave name, company, email and headcount (consent box required).\n\nThe Worker checks the form (spam trap, max. 5 per hour) and keeps the lead in **Cloudflare D1** until n8n fetches it, so nothing is lost while this Mac is off. Ad links carry `utm_content` = creative ID from Build 3.",
+    "width": 340,
+    "height": 500,
+    "color": 7
+   }
+  },
+  {
+   "id": "step-note-2",
+   "name": "Step note 2",
+   "type": "n8n-nodes-base.stickyNote",
+   "typeVersion": 1,
+   "position": [
+    -60,
+    -200
+   ],
+   "parameters": {
+    "content": "## 1. Fetch new leads\nEvery minute n8n asks Cloudflare for new leads (through the local service, so the access key stays in `.env`). Fetched leads are reserved; if this run fails, Cloudflare offers them again after 15 minutes. Nothing new: the run ends here.",
+    "width": 900,
+    "height": 500,
+    "color": 4
+   }
+  },
+  {
+   "id": "every-minute",
+   "name": "Every minute",
+   "type": "n8n-nodes-base.scheduleTrigger",
+   "typeVersion": 1.2,
+   "position": [
+    0,
+    60
+   ],
+   "parameters": {
+    "rule": {
+     "interval": [
+      {
+       "field": "minutes",
+       "minutesInterval": 1
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "cloudflare-new-leads",
+   "name": "Cloudflare: new leads",
+   "type": "n8n-nodes-base.httpRequest",
+   "typeVersion": 4.2,
+   "position": [
+    220,
+    60
+   ],
+   "parameters": {
+    "method": "POST",
+    "url": "http://127.0.0.1:8765/inbound/pending",
+    "sendBody": true,
+    "specifyBody": "json",
+    "jsonBody": "={{ JSON.stringify({}) }}",
+    "options": {
+     "timeout": 30000
+    }
+   }
+  },
+  {
+   "id": "any-new-leads",
+   "name": "Any new leads?",
+   "type": "n8n-nodes-base.if",
+   "typeVersion": 2.2,
+   "position": [
+    440,
+    60
+   ],
+   "parameters": {
+    "conditions": {
+     "options": {
+      "caseSensitive": true,
+      "leftValue": "",
+      "typeValidation": "loose",
+      "version": 2
+     },
+     "conditions": [
+      {
+       "id": "1",
+       "leftValue": "={{ $json.leads.length }}",
+       "rightValue": 0,
+       "operator": {
+        "type": "number",
+        "operation": "gt"
+       }
+      }
+     ],
+     "combinator": "and"
+    },
+    "options": {}
+   }
+  },
+  {
+   "id": "tab-inbound",
+   "name": "Tab Inbound",
+   "type": "n8n-nodes-base.googleSheets",
+   "typeVersion": 4.5,
+   "position": [
+    660,
+    60
+   ],
+   "parameters": {
+    "resource": "sheet",
+    "operation": "create",
+    "documentId": {
+     "__rl": true,
+     "mode": "id",
+     "value": "1RHSIYCmK0Vsz-V86mjilx9Box4-56Vho5o7YCXP9iyQ"
+    },
+    "title": "Inbound",
+    "options": {}
+   },
+   "credentials": {
+    "googleSheetsOAuth2Api": {
+     "id": "hohkEhKiMxEQJCSi",
+     "name": "Google Sheets account"
+    }
+   },
+   "onError": "continueRegularOutput",
+   "executeOnce": true,
+   "alwaysOutputData": true
+  },
+  {
+   "id": "step-note-3",
+   "name": "Step note 3",
+   "type": "n8n-nodes-base.stickyNote",
+   "typeVersion": 1,
+   "position": [
+    860,
+    -200
+   ],
+   "parameters": {
+    "content": "## 2. Match, rate, write\n**Python** looks the company up in Build 1's leads (email domain = website, or same name) and rates it with fixed rules: 50+ people on site (Build 1's minimum), target region, business email, no own canteen. Result: `qualified`, `check` or `not qualified`.\n**Claude** writes a two-sentence note for sales from the facts only. Python writes the German follow-up email with the lead's own numbers. The tasting invitation is only added if they ticked the contact box (UWG §7).",
+    "width": 640,
+    "height": 500,
+    "color": 6
+   }
+  },
+  {
+   "id": "python-claude-match-rate-write-email",
+   "name": "Python + Claude: match, rate, write email",
+   "type": "n8n-nodes-base.httpRequest",
+   "typeVersion": 4.2,
+   "position": [
+    1000,
+    60
+   ],
+   "parameters": {
+    "method": "POST",
+    "url": "http://127.0.0.1:8765/inbound/process",
+    "sendBody": true,
+    "specifyBody": "json",
+    "jsonBody": "={{ JSON.stringify({ leads: $('Cloudflare: new leads').first().json.leads }) }}",
+    "options": {
+     "timeout": 300000
+    }
+   }
+  },
+  {
+   "id": "step-note-4",
+   "name": "Step note 4",
+   "type": "n8n-nodes-base.stickyNote",
+   "typeVersion": 1,
+   "position": [
+    1520,
+    -200
+   ],
+   "parameters": {
+    "content": "## 3. CRM (same Google Sheet as Builds 1 to 3)\n- Tab **Inbound**: one row per lead with the calculation, consent, creative ID, rating, sales note and next step.\n- Tab **Leads**: known companies get only a new **status** and **next step** (Build 1's research stays). New companies are added with `fit = inbound`.\n- Then Cloudflare is told the lead is saved.\n- Tab **Outreach**: if the company was in Build 2's sequence, its open cold messages are set to `stopped: came inbound`.",
+    "width": 1020,
+    "height": 500,
+    "color": 3
+   }
+  },
+  {
+   "id": "one-row-per-lead",
+   "name": "One row per lead",
+   "type": "n8n-nodes-base.code",
+   "typeVersion": 2,
+   "position": [
+    1620,
+    -40
+   ],
+   "parameters": {
+    "jsCode": "return $('Python + Claude: match, rate, write email').first().json.inbound.map(r => ({ json: r }));"
+   }
+  },
+  {
+   "id": "google-sheets-save-to-inbound",
+   "name": "Google Sheets: save to Inbound",
+   "type": "n8n-nodes-base.googleSheets",
+   "typeVersion": 4.5,
+   "position": [
+    1840,
+    -40
+   ],
+   "parameters": {
+    "operation": "appendOrUpdate",
+    "documentId": {
+     "__rl": true,
+     "mode": "id",
+     "value": "1RHSIYCmK0Vsz-V86mjilx9Box4-56Vho5o7YCXP9iyQ"
+    },
+    "sheetName": {
+     "__rl": true,
+     "mode": "name",
+     "value": "Inbound"
+    },
+    "columns": {
+     "mappingMode": "autoMapInputData",
+     "value": {},
+     "matchingColumns": [
+      "inbound_id"
+     ],
+     "schema": []
+    },
+    "options": {
+     "cellFormat": "RAW"
+    }
+   },
+   "credentials": {
+    "googleSheetsOAuth2Api": {
+     "id": "hohkEhKiMxEQJCSi",
+     "name": "Google Sheets account"
+    }
+   }
+  },
+  {
+   "id": "tell-cloudflare-saved",
+   "name": "Tell Cloudflare: saved",
+   "type": "n8n-nodes-base.httpRequest",
+   "typeVersion": 4.2,
+   "position": [
+    2060,
+    -40
+   ],
+   "parameters": {
+    "method": "POST",
+    "url": "http://127.0.0.1:8765/inbound/ack",
+    "sendBody": true,
+    "specifyBody": "json",
+    "jsonBody": "={{ JSON.stringify({ ids: $('Python + Claude: match, rate, write email').first().json.ids }) }}",
+    "options": {
+     "timeout": 30000
+    }
+   },
+   "executeOnce": true
+  },
+  {
+   "id": "one-row-per-company",
+   "name": "One row per company",
+   "type": "n8n-nodes-base.code",
+   "typeVersion": 2,
+   "position": [
+    1620,
+    120
+   ],
+   "parameters": {
+    "jsCode": "return $('Python + Claude: match, rate, write email').first().json.leads.map(r => ({ json: r }));"
+   }
+  },
+  {
+   "id": "google-sheets-status-in-leads",
+   "name": "Google Sheets: status in Leads",
+   "type": "n8n-nodes-base.googleSheets",
+   "typeVersion": 4.5,
+   "position": [
+    1840,
+    120
+   ],
+   "parameters": {
+    "operation": "appendOrUpdate",
+    "documentId": {
+     "__rl": true,
+     "mode": "id",
+     "value": "1RHSIYCmK0Vsz-V86mjilx9Box4-56Vho5o7YCXP9iyQ"
+    },
+    "sheetName": {
+     "__rl": true,
+     "mode": "name",
+     "value": "Leads"
+    },
+    "columns": {
+     "mappingMode": "autoMapInputData",
+     "value": {},
+     "matchingColumns": [
+      "lead_id"
+     ],
+     "schema": []
+    },
+    "options": {}
+   },
+   "credentials": {
+    "googleSheetsOAuth2Api": {
+     "id": "hohkEhKiMxEQJCSi",
+     "name": "Google Sheets account"
+    }
+   }
+  },
+  {
+   "id": "known-from-build-2",
+   "name": "Known from Build 2?",
+   "type": "n8n-nodes-base.if",
+   "typeVersion": 2.2,
+   "position": [
+    1620,
+    280
+   ],
+   "parameters": {
+    "conditions": {
+     "options": {
+      "caseSensitive": true,
+      "leftValue": "",
+      "typeValidation": "loose",
+      "version": 2
+     },
+     "conditions": [
+      {
+       "id": "1",
+       "leftValue": "={{ $('Python + Claude: match, rate, write email').first().json.stop_lead_ids.length }}",
+       "rightValue": 0,
+       "operator": {
+        "type": "number",
+        "operation": "gt"
+       }
+      }
+     ],
+     "combinator": "and"
+    },
+    "options": {}
+   }
+  },
+  {
+   "id": "read-outreach",
+   "name": "Read Outreach",
+   "type": "n8n-nodes-base.googleSheets",
+   "typeVersion": 4.5,
+   "position": [
+    1840,
+    280
+   ],
+   "parameters": {
+    "operation": "read",
+    "documentId": {
+     "__rl": true,
+     "mode": "id",
+     "value": "1RHSIYCmK0Vsz-V86mjilx9Box4-56Vho5o7YCXP9iyQ"
+    },
+    "sheetName": {
+     "__rl": true,
+     "mode": "name",
+     "value": "Outreach"
+    },
+    "options": {}
+   },
+   "credentials": {
+    "googleSheetsOAuth2Api": {
+     "id": "hohkEhKiMxEQJCSi",
+     "name": "Google Sheets account"
+    }
+   },
+   "executeOnce": true
+  },
+  {
+   "id": "python-cold-messages-to-stop",
+   "name": "Python: cold messages to stop",
+   "type": "n8n-nodes-base.httpRequest",
+   "typeVersion": 4.2,
+   "position": [
+    2060,
+    280
+   ],
+   "parameters": {
+    "method": "POST",
+    "url": "http://127.0.0.1:8765/inbound/stop",
+    "sendBody": true,
+    "specifyBody": "json",
+    "jsonBody": "={{ JSON.stringify({ lead_ids: $('Python + Claude: match, rate, write email').first().json.stop_lead_ids, messages: $input.all().map(i => i.json) }) }}",
+    "options": {
+     "timeout": 30000
+    }
+   },
+   "executeOnce": true
+  },
+  {
+   "id": "one-message-each",
+   "name": "One message each",
+   "type": "n8n-nodes-base.splitOut",
+   "typeVersion": 1,
+   "position": [
+    2280,
+    280
+   ],
+   "parameters": {
+    "fieldToSplitOut": "stop",
+    "options": {}
+   }
+  },
+  {
+   "id": "google-sheets-stop-sequence",
+   "name": "Google Sheets: stop sequence",
+   "type": "n8n-nodes-base.googleSheets",
+   "typeVersion": 4.5,
+   "position": [
+    2480,
+    280
+   ],
+   "parameters": {
+    "operation": "update",
+    "documentId": {
+     "__rl": true,
+     "mode": "id",
+     "value": "1RHSIYCmK0Vsz-V86mjilx9Box4-56Vho5o7YCXP9iyQ"
+    },
+    "sheetName": {
+     "__rl": true,
+     "mode": "name",
+     "value": "Outreach"
+    },
+    "columns": {
+     "mappingMode": "autoMapInputData",
+     "value": {},
+     "matchingColumns": [
+      "message_id"
+     ],
+     "schema": []
+    },
+    "options": {}
+   },
+   "credentials": {
+    "googleSheetsOAuth2Api": {
+     "id": "hohkEhKiMxEQJCSi",
+     "name": "Google Sheets account"
+    }
+   }
+  },
+  {
+   "id": "step-note-5",
+   "name": "Step note 5",
+   "type": "n8n-nodes-base.stickyNote",
+   "typeVersion": 1,
+   "position": [
+    1520,
+    500
+   ],
+   "parameters": {
+    "content": "## 4. Automatic follow-up email\nOne email per lead through **Make** (same scenario as Builds 1 and 2). Make sends to **one fixed test inbox** (mine), so during the case study no email can reach a company: emails for any other address arrive as `[TEST]` with the planned recipient on top. The send time and status go back to the tab **Inbound**.",
+    "width": 1500,
+    "height": 380,
+    "color": 5
+   }
+  },
+  {
+   "id": "one-email-per-lead",
+   "name": "One email per lead",
+   "type": "n8n-nodes-base.code",
+   "typeVersion": 2,
+   "position": [
+    1620,
+    680
+   ],
+   "parameters": {
+    "jsCode": "return $('Python + Claude: match, rate, write email').first().json.emails.map(e => ({ json: e }));"
+   }
+  },
+  {
+   "id": "make-follow-up-email",
+   "name": "Make: follow-up email",
+   "type": "n8n-nodes-base.httpRequest",
+   "typeVersion": 4.2,
+   "position": [
+    1840,
+    680
+   ],
+   "parameters": {
+    "method": "POST",
+    "url": "YOUR_MAKE_WEBHOOK_URL",
+    "sendBody": true,
+    "specifyBody": "json",
+    "jsonBody": "={{ JSON.stringify({ subject: $json.subject, html: $json.html, count: 1, city: $json.city, leads: [{}] }) }}",
+    "options": {
+     "response": {
+      "response": {
+       "responseFormat": "text"
+      }
+     },
+     "timeout": 30000
+    }
+   }
+  },
+  {
+   "id": "email-status",
+   "name": "Email status",
+   "type": "n8n-nodes-base.code",
+   "typeVersion": 2,
+   "position": [
+    2060,
+    680
+   ],
+   "parameters": {
+    "jsCode": "// Make answered for every email: note when and where it went\nconst sent = $('One email per lead').all().map(i => i.json);\nconst now = $now.setZone('Europe/Berlin').toFormat('yyyy-MM-dd HH:mm');\nreturn sent.map(e => ({ json: { inbound_id: e.inbound_id, email_sent_at: now,\n  email_status: e.subject.startsWith('[TEST]') ? 'sent to the test inbox (planned recipient on top)' : 'sent' } }));"
+   }
+  },
+  {
+   "id": "google-sheets-email-status",
+   "name": "Google Sheets: email status",
+   "type": "n8n-nodes-base.googleSheets",
+   "typeVersion": 4.5,
+   "position": [
+    2280,
+    680
+   ],
+   "parameters": {
+    "operation": "update",
+    "documentId": {
+     "__rl": true,
+     "mode": "id",
+     "value": "1RHSIYCmK0Vsz-V86mjilx9Box4-56Vho5o7YCXP9iyQ"
+    },
+    "sheetName": {
+     "__rl": true,
+     "mode": "name",
+     "value": "Inbound"
+    },
+    "columns": {
+     "mappingMode": "autoMapInputData",
+     "value": {},
+     "matchingColumns": [
+      "inbound_id"
+     ],
+     "schema": []
+    },
+    "options": {
+     "cellFormat": "RAW"
+    }
+   },
+   "credentials": {
+    "googleSheetsOAuth2Api": {
+     "id": "hohkEhKiMxEQJCSi",
+     "name": "Google Sheets account"
+    }
+   }
+  }
+ ],
+ "connections": {
+  "Every minute": {
+   "main": [
+    [
+     {
+      "node": "Cloudflare: new leads",
+      "type": "main",
+      "index": 0
+     }
+    ]
+   ]
+  },
+  "Cloudflare: new leads": {
+   "main": [
+    [
+     {
+      "node": "Any new leads?",
+      "type": "main",
+      "index": 0
+     }
+    ]
+   ]
+  },
+  "Any new leads?": {
+   "main": [
+    [
+     {
+      "node": "Tab Inbound",
+      "type": "main",
+      "index": 0
+     }
+    ]
+   ]
+  },
+  "Tab Inbound": {
+   "main": [
+    [
+     {
+      "node": "Python + Claude: match, rate, write email",
+      "type": "main",
+      "index": 0
+     }
+    ]
+   ]
+  },
+  "Python + Claude: match, rate, write email": {
+   "main": [
+    [
+     {
+      "node": "One row per lead",
+      "type": "main",
+      "index": 0
+     },
+     {
+      "node": "One row per company",
+      "type": "main",
+      "index": 0
+     },
+     {
+      "node": "Known from Build 2?",
+      "type": "main",
+      "index": 0
+     }
+    ]
+   ]
+  },
+  "One row per lead": {
+   "main": [
+    [
+     {
+      "node": "Google Sheets: save to Inbound",
+      "type": "main",
+      "index": 0
+     }
+    ]
+   ]
+  },
+  "Google Sheets: save to Inbound": {
+   "main": [
+    [
+     {
+      "node": "Tell Cloudflare: saved",
+      "type": "main",
+      "index": 0
+     }
+    ]
+   ]
+  },
+  "One row per company": {
+   "main": [
+    [
+     {
+      "node": "Google Sheets: status in Leads",
+      "type": "main",
+      "index": 0
+     }
+    ]
+   ]
+  },
+  "Known from Build 2?": {
+   "main": [
+    [
+     {
+      "node": "Read Outreach",
+      "type": "main",
+      "index": 0
+     }
+    ]
+   ]
+  },
+  "Read Outreach": {
+   "main": [
+    [
+     {
+      "node": "Python: cold messages to stop",
+      "type": "main",
+      "index": 0
+     }
+    ]
+   ]
+  },
+  "Python: cold messages to stop": {
+   "main": [
+    [
+     {
+      "node": "One message each",
+      "type": "main",
+      "index": 0
+     }
+    ]
+   ]
+  },
+  "One message each": {
+   "main": [
+    [
+     {
+      "node": "Google Sheets: stop sequence",
+      "type": "main",
+      "index": 0
+     }
+    ]
+   ]
+  },
+  "Tell Cloudflare: saved": {
+   "main": [
+    [
+     {
+      "node": "One email per lead",
+      "type": "main",
+      "index": 0
+     }
+    ]
+   ]
+  },
+  "One email per lead": {
+   "main": [
+    [
+     {
+      "node": "Make: follow-up email",
+      "type": "main",
+      "index": 0
+     }
+    ]
+   ]
+  },
+  "Make: follow-up email": {
+   "main": [
+    [
+     {
+      "node": "Email status",
+      "type": "main",
+      "index": 0
+     }
+    ]
+   ]
+  },
+  "Email status": {
+   "main": [
+    [
+     {
+      "node": "Google Sheets: email status",
+      "type": "main",
+      "index": 0
+     }
+    ]
+   ]
+  }
+ },
+ "settings": {
+  "executionOrder": "v1",
+  "timezone": "Europe/Berlin"
+ },
+ "active": false
+}

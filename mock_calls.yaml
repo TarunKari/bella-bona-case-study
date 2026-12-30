@@ -1,0 +1,10 @@
+# Made-up call results for the companies that get no live test call. They show how the CRM looks with different outcomes.
+# They are NOT statements by the companies: every row is marked "mocked" in the sheet. No facts about a company are used here.
+- {outcome: callback, when: "Tuesday, 10:00", summary: "No time now, asked for a call back by a person.", objections: "No time -> offered a call back"}
+- {outcome: follow_up, summary: "Open to the idea, wants to talk to the team first.", people_on_site: "about 80", lunch_today: "everyone brings or orders their own food", decision_maker: "HR together with management", objections: "Too expensive -> explained that the employer decides how much to contribute"}
+- {outcome: not_interested, summary: "Happy with the current solution, said a clear no.", lunch_today: "own canteen", objections: "We already have a canteen -> offered to add to it, still a no"}
+- {outcome: demo_booked, summary: "Booked an online demo.", people_on_site: "about 60", lunch_today: "nothing organised", decision_maker: "office management", objections: "Too expensive -> company pays only for what is ordered"}
+- {outcome: no_result, summary: "Nobody picked up."}
+- {outcome: follow_up, summary: "Asked for written information first.", decision_maker: "someone else in the company", objections: "Send me something -> agreed, a person follows up"}
+- {outcome: do_not_contact, summary: "Asked not to be contacted again."}
+- {outcome: callback, when: "next week", summary: "Interested, but the decision maker is on holiday.", people_on_site: "about 100", decision_maker: "management"}

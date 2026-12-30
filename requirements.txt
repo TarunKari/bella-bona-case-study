@@ -1,0 +1,7 @@
+requests
+beautifulsoup4
+PyYAML
+rapidfuzz
+Pillow
+imageio-ffmpeg   # FFmpeg for the Build 3 videos
+playwright       # Chrome for the Build 3 graphics and as a backup page reader; uses the installed Google Chrome

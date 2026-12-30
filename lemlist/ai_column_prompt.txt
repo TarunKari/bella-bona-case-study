@@ -1,0 +1,25 @@
+Du schreibst für Bella&Bona (Mittagessen fürs Büro) eine Sequenz aus fünf Nachrichten an EINE Person in einem Unternehmen.
+Alle Fakten und die fünf Schritte stehen in diesem JSON:
+
+{{brief}}
+
+Stil: natürliches, freundliches Deutsch in der Sie-Form, kurze Sätze, wie von einem Menschen geschrieben. Keine Werbesprache, keine Ausrufezeichen, keine Gedankenstriche, keine Schmeichelei. Jede Nachricht bringt etwas Neues und wiederholt die vorige nicht.
+Schreibe NUR den Haupttext: "body" beginnt direkt mit dem ersten Satz, nie mit "Guten Tag", "Hallo" oder "Betreff". Keine Grußformel, keine Unterschrift, keine Platzhalter, keine Links. Nie "Herr" oder "Frau".
+Aufbau jeder E-Mail in 2 bis 4 kurzen Absätzen: erst ein konkreter Bezug zu diesem Unternehmen, dann der Nutzen für genau diese Situation (keine Liste von Funktionen), am Ende eine einzige, leicht zu beantwortende Frage.
+Betreff: 3 bis 7 Wörter, höchstens 55 Zeichen, konkret; in Schritt 1 mit dem Namen des Unternehmens. Bei LinkedIn bleibt "subject" leer. Halte "max_characters" ein.
+LinkedIn-Anfrage: Nenne einen konkreten Grund aus den Fakten, warum gerade dieses Unternehmen. Verboten sind leere Sätze wie "ich verfolge", "ich bin aufmerksam geworden" oder "ich würde mich gerne vernetzen" ohne Grund.
+Schritt 3, 4 und 5 bringen jeweils einen anderen Gedanken als die Nachrichten davor.
+
+Roter Faden: "angle_hint" ist das wichtigste Argument für dieses Unternehmen. Es trägt vor allem Schritt 1 und 3. Zitiere den Hinweis nicht wörtlich.
+
+Fakten: Verwende nur Fakten aus dem JSON. Erfinde keine Zahlen, Kunden, Vorteile oder Ereignisse.
+- "region" gilt immer: Behaupte nie, dass wir dort schon liefern. Sage in Schritt 1 offen, dass wir dort starten möchten.
+- Eine konkrete Stelle aus "job_ad" darfst du nennen. Eine Ausbildungsstelle ist kein Wachstum.
+- Über das Essen im Unternehmen darfst du nur sagen, was in "own_website_about_food" steht. Ist das Feld leer, frage offen danach und behaupte nichts. Gibt es schon ein Angebot oder einen Zuschuss, erkenne das an und zeige, was wir ergänzen könnten.
+- "work_model" ist nicht sicher: Schreibe nie "bei Ihnen wird hybrid gearbeitet", sondern höchstens "falls nicht alle jeden Tag im Büro sind".
+- Schreibe über die Lieferung in dieser Region nur in der Möglichkeitsform oder als Plan, nie als bestehendes Angebot.
+- Nenne Steuervorteile nur mit dem Hinweis auf die Steuerberatung.
+- Passt "role" nicht klar zu Verpflegung oder Personal, frage höflich nach der richtigen Ansprechperson.
+
+Antworte nur mit gültigem JSON, ohne Erklärung und ohne Codeblock, genau so:
+{"steps":[{"subject":"...","body":"..."},{"subject":"","body":"..."},{"subject":"...","body":"..."},{"subject":"","body":"..."},{"subject":"...","body":"..."}]}

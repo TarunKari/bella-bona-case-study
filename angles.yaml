@@ -1,0 +1,84 @@
+# Build 3: the angle library. Each angle is a different character, scenario and way of telling the story.
+# The pipeline matches every Top-10 company from Build 1 to one angle (each angle used once) and writes a brief.
+# Edit freely: no code change needed. "voice" is a free Gemini voice (Charon, Kore, Puck, Fenrir, Leda, Algenib, Sulafat, ...).
+angles:
+  - id: A01
+    name: Der Bürokühlschrank packt aus
+    character: Ein alter, müder Bürokühlschrank mit Detektivhut, der alles gesehen hat
+    scenario: Der Kühlschrank ermittelt in "Fällen" wie dem Joghurt ohne Besitzer und merkt, dass um zwölf alle ihn anstarren, obwohl er kein Mittagessen ist
+    story: Krimi in Fällen (Fall eins, Fall zwei, Fall gelöst)
+    hook: Ich habe Dinge gesehen.
+    tone: wie ein müder Detektiv in einem alten Krimi
+    voice: Algenib
+  - id: A02
+    name: Das einsame Schreibtisch-Sandwich
+    character: Ein plattgedrücktes Sandwich in Frischhaltefolie, das jeden Tag neben der Tastatur liegt
+    scenario: Das Sandwich führt Tagebuch über seine Mittagspausen am Schreibtisch, während es von gemeinsamen Mittagessen träumt
+    story: Tagebuch mit Wochentagen
+    hook: Liebes Tagebuch, wieder Schreibtisch.
+    tone: melancholisch, leise, mit Selbstironie
+    voice: Enceladus
+  - id: A03
+    name: Der Gruppenchat um zwölf
+    character: Ein vibrierendes Smartphone mit erschöpftem Gesicht
+    scenario: Jeden Tag um 11:58 explodiert der Chat mit der Frage, wo man essen geht, bis die Pause vorbei ist
+    story: Countdown in Minuten bis zur Mittagspause
+    hook: Wer kommt mit?
+    tone: hektisch, schnell, wie ein Sportreporter
+    voice: Puck
+  - id: A04
+    name: Die überlastete Mikrowelle
+    character: Eine kleine Büromikrowelle mit Stirnband, die sich wie eine Sportlerin vor dem Wettkampf aufwärmt
+    scenario: Um 12:05 bildet sich die Schlange, zehn Dosen, eine Mikrowelle, drei Minuten pro Dose
+    story: Sportübertragung mit Rekorden
+    hook: Zehn Dosen. Eine Mikrowelle.
+    tone: wie eine Sportkommentatorin, atemlos
+    voice: Fenrir
+  - id: A05
+    name: Der Raum, der Kantine werden wollte
+    character: Ein leerer Besprechungsraum mit großen Fenstern als Augen, der von einer Kantine träumt
+    scenario: Für eine eigene Kantine fehlen Küche, Personal und Platz, der Raum träumt trotzdem
+    story: Traum und Wirklichkeit
+    hook: Ich wollte immer Kantine werden.
+    tone: verträumt, warm
+    voice: Sulafat
+  - id: A06
+    name: Der Obstkorb im Bewerbungsgespräch
+    character: Ein Obstkorb mit einer einzigen müden Banane, der sich als Benefit vorstellt
+    scenario: In Stellenanzeigen steht er als Benefit, aber Bewerberinnen fragen nach mehr, zum Beispiel einem echten Mittagessen
+    story: Bewerbungsgespräch, in dem der Benefit sich selbst verteidigt
+    hook: Benefits? Ich bin der Obstkorb.
+    tone: nervös, bemüht, sympathisch
+    voice: Leda
+  - id: A07
+    name: Ein Tisch, vier Wünsche
+    character: Ein runder Konferenztisch als geduldiger Diplomat
+    scenario: Vegan, vegetarisch, glutenfrei, alles egal, ein Team findet nie ein gemeinsames Lokal, bis jede Person einfach selbst wählt
+    story: Friedensverhandlung mit Lösung
+    hook: Vier Wünsche. Ein Tisch.
+    tone: ruhig, diplomatisch, augenzwinkernd
+    voice: Kore
+  - id: A08
+    name: Der Bürostuhl am Dienstag
+    character: Ein treuer Bürostuhl, der wie ein Hund auf seine Leute wartet
+    scenario: Hybrides Arbeiten, mal ist das Büro voll, mal leer. Bestellt wird nur an Bürotagen, bezahlt nur, was bestellt wird
+    story: Warten, Freude, wenn alle kommen
+    hook: Heute kommen sie. Ganz sicher.
+    tone: treu, hoffnungsvoll, ein bisschen aufgeregt
+    voice: Achird
+  - id: A09
+    name: Der Taschenrechner der Lohnbuchhaltung
+    character: Ein nüchterner Taschenrechner mit Brille, der Steuerregeln liebt
+    scenario: Ein Essenszuschuss kann ab 2027 bis zu 7,80 € pro Arbeitstag steuerlich begünstigt sein, eine Rechnung im Monat, Unterlagen für die Lohnbuchhaltung inklusive
+    story: Trockener Vortrag, der überraschend lustig ist
+    hook: Ich rechne gern. Ihr auch?
+    tone: sachlich, trocken, präzise
+    voice: Orus
+  - id: A10
+    name: Die Kaffeemaschine um 15 Uhr
+    character: Eine dampfende Kaffeemaschine, die jeden Nachmittag Überstunden macht
+    scenario: Nach dem Mittag vom Imbiss oder ganz ohne Mittag läuft sie um drei Uhr heiß, mit frischem Essen mittags wird es ruhiger
+    story: Schichtbericht einer Maschine
+    hook: Drei Uhr. Ich glühe.
+    tone: genervt, überarbeitet, liebenswert
+    voice: Zephyr

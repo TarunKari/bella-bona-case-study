@@ -1,0 +1,26 @@
+# What the messages may say about Bella&Bona. Every line comes from bellabona.com (read 2026-12-29).
+facts:
+  - "Mitarbeitende wählen täglich aus 30+ Gerichten, per App oder Browser, auch vegan, vegetarisch und glutenfrei"        # /office-lunch
+  - "Jeden Morgen in eigenen Küchen frisch gekocht und in Mehrwegschalen ins Büro geliefert"                               # /office-lunch
+  - "Mitarbeitende bestellen nur an Tagen, an denen sie im Büro sind; das Unternehmen zahlt nur, was bestellt wird"        # /office-lunch, /tax-benefits
+  - "Geeignet für Teams ab 30 Personen"                                                                                    # /office-lunch
+  - "Ein Gericht kostet meist 7,50 bis 12 €; der Arbeitgeber entscheidet, wie viel er dazugibt"                            # home page
+  - "Ab 2027 kann ein Essenszuschuss von bis zu 7,80 € pro Arbeitstag steuerlich begünstigt sein; das hängt vom Modell ab und gehört mit der Steuerberatung geklärt"   # /tax-benefits
+  - "Eine monatliche Rechnung, Unterlagen für die Lohnbuchhaltung inklusive"                                               # home page
+  - "Keine eigene Küche nötig"                                                                                             # home page
+  - "Mehr als 300 Unternehmen in Deutschland nutzen Bella&Bona"                                                            # home page
+# ASSUMPTION, confirm with Bella&Bona: the website lists Berlin, München, NRW, Augsburg and Potsdam, but not Nürnberg,
+# and the published terms for a free team tasting (up to 15 people) cover München and Berlin only.
+region: "Bella&Bona liefert heute unter anderem in Berlin, München und NRW, noch NICHT in dieser Region. Für die Region werden die ersten Unternehmen gesucht, die das Essen kostenlos und unverbindlich probieren möchten."
+signature: |-
+  Viele Grüße
+  [Ihr Name]
+  Bella&Bona
+
+  Bella & Bona GmbH, Kapellenstraße 12, 85622 Feldkirchen, Amtsgericht München HRB 241190, Geschäftsführer: Matteo Cricco, Niccolò Lapini
+first_email_note: "Ihren Namen habe ich aus öffentlich zugänglichen Quellen. Wenn Sie keine weiteren Nachrichten möchten, genügt eine kurze Antwort."
+later_email_note: "Wenn Sie keine weiteren Nachrichten möchten, genügt eine kurze Antwort."
+
+# News that must not be used in a message, with the reason
+skip_news:
+  noris network: "the new building is a data centre for servers, not offices"

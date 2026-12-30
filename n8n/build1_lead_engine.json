@@ -1,0 +1,586 @@
+{
+  "id": "bbLeadEngine0001",
+  "name": "Build 1 - Lead engine",
+  "nodes": [
+    {
+      "id": "note-start",
+      "name": "Note start",
+      "type": "n8n-nodes-base.stickyNote",
+      "typeVersion": 1,
+      "position": [
+        -60,
+        -160
+      ],
+      "parameters": {
+        "content": "## 1. Start\nType a city, or let it run every Monday.",
+        "width": 480,
+        "height": 560,
+        "color": 7
+      }
+    },
+    {
+      "id": "note-engine",
+      "name": "Note engine",
+      "type": "n8n-nodes-base.stickyNote",
+      "typeVersion": 1,
+      "position": [
+        440,
+        -160
+      ],
+      "parameters": {
+        "content": "## 2. Python + Claude\nFinds companies, reads their websites and gives each one a score.",
+        "width": 300,
+        "height": 560,
+        "color": 4
+      }
+    },
+    {
+      "id": "note-zapier",
+      "name": "Note zapier",
+      "type": "n8n-nodes-base.stickyNote",
+      "typeVersion": 1,
+      "position": [
+        760,
+        -320
+      ],
+      "parameters": {
+        "content": "## 3. Google Sheets + Zapier\nSaves every match. A new company with 60+ points goes to `Alerts`; Zapier sees the row and emails me.",
+        "width": 800,
+        "height": 500,
+        "color": 5
+      }
+    },
+    {
+      "id": "note-top10",
+      "name": "Note top10",
+      "type": "n8n-nodes-base.stickyNote",
+      "typeVersion": 1,
+      "position": [
+        760,
+        200
+      ],
+      "parameters": {
+        "content": "## 4. Claude + Clay\nClaude writes why to contact each of the top 10. Clay gives a second opinion on size.",
+        "width": 800,
+        "height": 440,
+        "color": 6
+      }
+    },
+    {
+      "id": "note-make",
+      "name": "Note make",
+      "type": "n8n-nodes-base.stickyNote",
+      "typeVersion": 1,
+      "position": [
+        1580,
+        200
+      ],
+      "parameters": {
+        "content": "## 5. Google Sheets + Make\nSaves the notes. Make emails me the top 10. No company is ever contacted.",
+        "width": 520,
+        "height": 440,
+        "color": 3
+      }
+    },
+    {
+      "parameters": {
+        "formTitle": "Lead engine",
+        "formDescription": "Finds, enriches and ranks companies for office lunch in any German city.",
+        "formFields": {
+          "values": [
+            {
+              "fieldLabel": "City",
+              "placeholder": "Nuremberg",
+              "requiredField": true
+            },
+            {
+              "fieldLabel": "Radius km",
+              "fieldType": "number",
+              "placeholder": "25"
+            },
+            {
+              "fieldLabel": "Companies to check",
+              "fieldType": "number",
+              "placeholder": "215"
+            }
+          ]
+        },
+        "options": {}
+      },
+      "id": "city-form",
+      "name": "City form",
+      "type": "n8n-nodes-base.formTrigger",
+      "typeVersion": 2.2,
+      "position": [
+        0,
+        0
+      ],
+      "webhookId": "bb-lead-engine"
+    },
+    {
+      "parameters": {
+        "rule": {
+          "interval": [
+            {
+              "field": "weeks",
+              "triggerAtDay": [
+                1
+              ],
+              "triggerAtHour": 7
+            }
+          ]
+        }
+      },
+      "id": "every-monday-7am",
+      "name": "Every Monday 7am",
+      "type": "n8n-nodes-base.scheduleTrigger",
+      "typeVersion": 1.2,
+      "position": [
+        0,
+        200
+      ]
+    },
+    {
+      "parameters": {
+        "assignments": {
+          "assignments": [
+            {
+              "id": "1",
+              "name": "city",
+              "type": "string",
+              "value": "={{ $json['City'] || 'Nuremberg' }}"
+            },
+            {
+              "id": "2",
+              "name": "radius_km",
+              "type": "number",
+              "value": "={{ Number($json['Radius km']) || 25 }}"
+            },
+            {
+              "id": "3",
+              "name": "limit",
+              "type": "number",
+              "value": "={{ Number($json['Companies to check']) || 215 }}"
+            }
+          ]
+        },
+        "options": {}
+      },
+      "id": "run-settings",
+      "name": "Run settings",
+      "type": "n8n-nodes-base.set",
+      "typeVersion": 3.4,
+      "position": [
+        240,
+        100
+      ]
+    },
+    {
+      "parameters": {
+        "fieldToSplitOut": "leads",
+        "options": {}
+      },
+      "id": "one-row-per-company",
+      "name": "One row per company",
+      "type": "n8n-nodes-base.splitOut",
+      "typeVersion": 1,
+      "position": [
+        820,
+        -100
+      ]
+    },
+    {
+      "parameters": {
+        "conditions": {
+          "options": {
+            "caseSensitive": true,
+            "leftValue": "",
+            "typeValidation": "loose",
+            "version": 2
+          },
+          "conditions": [
+            {
+              "id": "a",
+              "leftValue": "={{ $json.is_alert }}",
+              "rightValue": "",
+              "operator": {
+                "type": "boolean",
+                "operation": "true",
+                "singleValue": true
+              }
+            }
+          ],
+          "combinator": "and"
+        },
+        "options": {}
+      },
+      "id": "high-score-only",
+      "name": "High score only",
+      "type": "n8n-nodes-base.filter",
+      "typeVersion": 2.2,
+      "position": [
+        1080,
+        0
+      ]
+    },
+    {
+      "parameters": {
+        "method": "POST",
+        "url": "http://127.0.0.1:8765/run",
+        "sendBody": true,
+        "specifyBody": "json",
+        "jsonBody": "={{ JSON.stringify($json) }}",
+        "options": {
+          "timeout": 3600000
+        }
+      },
+      "id": "find,-enrich-and-score",
+      "name": "Python + Claude: find and score",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [
+        500,
+        100
+      ]
+    },
+    {
+      "parameters": {
+        "operation": "appendOrUpdate",
+        "documentId": {
+          "__rl": true,
+          "mode": "id",
+          "value": "1RHSIYCmK0Vsz-V86mjilx9Box4-56Vho5o7YCXP9iyQ"
+        },
+        "sheetName": {
+          "__rl": true,
+          "mode": "name",
+          "value": "Alerts"
+        },
+        "columns": {
+          "mappingMode": "autoMapInputData",
+          "value": {},
+          "matchingColumns": [
+            "lead_id"
+          ],
+          "schema": []
+        },
+        "options": {}
+      },
+      "id": "save-to-alerts-tab",
+      "name": "Zapier: new row triggers alert",
+      "type": "n8n-nodes-base.googleSheets",
+      "typeVersion": 4.5,
+      "position": [
+        1340,
+        0
+      ],
+      "credentials": {
+        "googleSheetsOAuth2Api": {
+          "id": "hohkEhKiMxEQJCSi",
+          "name": "Google Sheets account"
+        }
+      }
+    },
+    {
+      "parameters": {
+        "operation": "appendOrUpdate",
+        "documentId": {
+          "__rl": true,
+          "mode": "id",
+          "value": "1RHSIYCmK0Vsz-V86mjilx9Box4-56Vho5o7YCXP9iyQ"
+        },
+        "sheetName": {
+          "__rl": true,
+          "mode": "name",
+          "value": "Leads"
+        },
+        "columns": {
+          "mappingMode": "autoMapInputData",
+          "value": {},
+          "matchingColumns": [
+            "lead_id"
+          ],
+          "schema": []
+        },
+        "options": {}
+      },
+      "id": "save-to-leads-tab",
+      "name": "Google Sheets: save all leads",
+      "type": "n8n-nodes-base.googleSheets",
+      "typeVersion": 4.5,
+      "position": [
+        1080,
+        -200
+      ],
+      "credentials": {
+        "googleSheetsOAuth2Api": {
+          "id": "hohkEhKiMxEQJCSi",
+          "name": "Google Sheets account"
+        }
+      }
+    },
+    {
+      "id": "top-10",
+      "name": "Top 10",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        820,
+        360
+      ],
+      "parameters": {
+        "jsCode": "// The engine returns the companies sorted, best first\nconst run = $input.first().json;\nconst leads = run.leads.filter(l => ['yes', 'likely'].includes(l.fit)).slice(0, 10);\nreturn leads.length ? [{ json: { city: run.city, count: run.count, leads } }] : [];"
+      }
+    },
+    {
+      "id": "claude-why-contact-them",
+      "name": "Claude: why contact them",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [
+        1080,
+        360
+      ],
+      "parameters": {
+        "method": "POST",
+        "url": "http://127.0.0.1:8765/claude",
+        "sendBody": true,
+        "specifyBody": "json",
+        "jsonBody": "={{ JSON.stringify($json) }}",
+        "options": {
+          "timeout": 600000
+        }
+      }
+    },
+    {
+      "id": "clay-check-company-size",
+      "name": "Clay: check company size",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [
+        1340,
+        360
+      ],
+      "parameters": {
+        "method": "POST",
+        "url": "http://127.0.0.1:8765/clay",
+        "sendBody": true,
+        "specifyBody": "json",
+        "jsonBody": "={{ JSON.stringify($json) }}",
+        "options": {
+          "timeout": 180000
+        }
+      }
+    },
+    {
+      "id": "one-row-per-top-company",
+      "name": "One row per top company",
+      "type": "n8n-nodes-base.splitOut",
+      "typeVersion": 1,
+      "position": [
+        1680,
+        280
+      ],
+      "parameters": {
+        "fieldToSplitOut": "leads",
+        "options": {}
+      }
+    },
+    {
+      "id": "google-sheets-add-the-notes",
+      "name": "Google Sheets: add the notes",
+      "type": "n8n-nodes-base.googleSheets",
+      "typeVersion": 4.5,
+      "position": [
+        1920,
+        280
+      ],
+      "parameters": {
+        "operation": "appendOrUpdate",
+        "documentId": {
+          "__rl": true,
+          "mode": "id",
+          "value": "1RHSIYCmK0Vsz-V86mjilx9Box4-56Vho5o7YCXP9iyQ"
+        },
+        "sheetName": {
+          "__rl": true,
+          "mode": "name",
+          "value": "Leads"
+        },
+        "columns": {
+          "mappingMode": "autoMapInputData",
+          "value": {},
+          "matchingColumns": [
+            "lead_id"
+          ],
+          "schema": []
+        },
+        "options": {}
+      },
+      "credentials": {
+        "googleSheetsOAuth2Api": {
+          "id": "hohkEhKiMxEQJCSi",
+          "name": "Google Sheets account"
+        }
+      }
+    },
+    {
+      "id": "make-email-me-the-top-10",
+      "name": "Make: email me the top 10",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [
+        1680,
+        480
+      ],
+      "parameters": {
+        "method": "POST",
+        "url": "YOUR_MAKE_WEBHOOK_URL",
+        "sendBody": true,
+        "specifyBody": "json",
+        "jsonBody": "={{ JSON.stringify($json) }}",
+        "options": {
+          "timeout": 30000,
+          "response": {
+            "response": {
+              "responseFormat": "text"
+            }
+          }
+        }
+      },
+      "onError": "continueRegularOutput"
+    }
+  ],
+  "connections": {
+    "City form": {
+      "main": [
+        [
+          {
+            "node": "Run settings",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Every Monday 7am": {
+      "main": [
+        [
+          {
+            "node": "Run settings",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Run settings": {
+      "main": [
+        [
+          {
+            "node": "Python + Claude: find and score",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Python + Claude: find and score": {
+      "main": [
+        [
+          {
+            "node": "One row per company",
+            "type": "main",
+            "index": 0
+          },
+          {
+            "node": "Top 10",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "One row per company": {
+      "main": [
+        [
+          {
+            "node": "Google Sheets: save all leads",
+            "type": "main",
+            "index": 0
+          },
+          {
+            "node": "High score only",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "High score only": {
+      "main": [
+        [
+          {
+            "node": "Zapier: new row triggers alert",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Top 10": {
+      "main": [
+        [
+          {
+            "node": "Claude: why contact them",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Claude: why contact them": {
+      "main": [
+        [
+          {
+            "node": "Clay: check company size",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Clay: check company size": {
+      "main": [
+        [
+          {
+            "node": "One row per top company",
+            "type": "main",
+            "index": 0
+          },
+          {
+            "node": "Make: email me the top 10",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "One row per top company": {
+      "main": [
+        [
+          {
+            "node": "Google Sheets: add the notes",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  },
+  "active": false,
+  "settings": {
+    "executionOrder": "v1",
+    "timezone": "Europe/Berlin"
+  }
+}

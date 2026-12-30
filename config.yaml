@@ -1,0 +1,94 @@
+# Everything you may want to change live is in this file. No code changes needed.
+
+city: Nuremberg          # any German city, in English or German
+radius_km: 25
+max_companies: 215       # companies to enrich (run.py --limit overrides this)
+
+models:
+  discover: sonnet       # a few searches per city for employers of the right size
+  extract: haiku         # reads website and job-ad text
+  research: haiku        # web search, only when headcount or website is missing
+
+double_check_top: 90     # best companies that get a second web check: canteen first, then local headcount, address and contact
+
+workers: {web: 6, ai: 3}
+
+# --- Finding companies: words searched in the public job board -------------
+# The group name says what a match means. "pages" = 100 ads per page.
+search_terms:
+  office_hr_hiring: {pages: 2, terms: [Office Manager, Büromanagement, Empfang, Personalreferent, HR Manager, People Culture, Facility Manager, Workplace]}
+  meal_benefit:     {pages: 1, terms: [Essenszuschuss, Essensgutscheine, Mittagessen Zuschuss]}
+  canteen:          {pages: 3, terms: [Kantine, Betriebsrestaurant, Betriebskantine]}
+  office_move:      {pages: 1, terms: [neues Bürogebäude, neuer Standort Büro, Umzug neue Büroräume, moderne Büroräume]}
+  industry:         {pages: 2, terms: [Softwareentwickler, IT-Consultant, Steuerberater, Wirtschaftsprüfer, Controller, Marketing Manager, Versicherung, Entwicklungsingenieur, Pharma, Medizintechnik, Produktmanager, Redakteur]}
+
+# Titles that count as "hiring for an office or HR role"
+office_hr_title_regex: "office.?manag|büromanag|empfang|front.?desk|personalreferent|personalleit|personalsachbearb|\\bhr\\b|human resources|people\\b.*(culture|partner|manager)|workplace|facility.?manag|assistenz der geschäfts"
+
+# ...but not these: client-facing, sales or trainee roles say little about the office
+office_hr_exclude_regex: "consult|berater|software|entwickl|sales|vertrieb|\\bsap\\b|workday|ausbildung|auszubild|azubi|praxissem|dual|kaufleute|praktik|werkstud"
+
+# --- Finding companies: fields searched on the web -------------------------
+discover_fields:
+  - software, IT services and IT consulting
+  - engineering services, embedded systems and automation
+  - tax advice, audit, law and management consulting
+  - insurance, banking, leasing and financial services
+  - media, publishing, marketing agencies, market research and e-commerce head offices
+  - pharma, medical technology and laboratories
+  - electronics, sensors and electrical engineering companies
+  - mechanical engineering, plastics and industrial manufacturers with offices
+  - head offices of consumer goods, toy, sports and wholesale companies
+  - customer service centres, shared service centres, energy and telecoms companies
+
+# --- Never a customer -------------------------------------------------------
+exclude_name_regex: "personal(management|service|dienst|vermittl|leasing|beratung)|zeitarbeit|arbeitsvermittlung|recruit|\\bhays\\b|randstad|adecco|manpower|ferchau|\\bdis ag|brunel|akkodis|\\bpersonal gmbh|lorenz personal|catering|dussmann|sodexo|aramark|apleona|\\biss\\b|wisag|dorfner|gegenbauer|\\bspie\\b.*facility|facility (service|management)|gebäude(management|reinigung|service)|property.*facility|\\bcompass group|gastro|restaurant|hotel|bäckerei|^stadt |landratsamt|landkreis|bundes(amt|agentur|wehr|polizei)|finanzamt|universität|hochschule|klinik|krankenhaus|pflege|schule|kita|diakon|caritas|\\bawo\\b|kirche|supermarkt|\\blidl\\b|\\baldi\\b|\\brewe\\b|\\bedeka\\b|\\bnorma\\b"
+
+# --- Scoring: 100 points ----------------------------------------------------
+scoring:
+  headcount:             # people at the local site
+    max_points: 25
+    bands:               # [from, to, share of points]
+      - [50, 99, 0.7]
+      - [100, 500, 1.0]
+      - [501, 1000, 0.8]
+      - [1001, 1000000, 0.5]
+    unknown_share: 0.2
+    minimum: 50          # below this the company is excluded
+    confidence: {high: 1.0, medium: 0.85, low: 0.65}
+  canteen:
+    max_points: 20
+    shares: {none_stated: 1.0, meal_benefit: 1.0, no_evidence: 0.6, some_sites: 0.3, reported: 0.0, "yes": 0.0}   # reported = web search says yes, page could not be opened
+    cap_if_yes: 45       # a confirmed canteen can never reach the top 10
+  industry:
+    max_points: 10
+    shares: {tech: 1.0, professional_services: 1.0, finance: 1.0, media: 1.0, pharma: 1.0, industrial: 0.8, other: 0.3}
+  onsite_work:
+    max_points: 10
+    shares: {onsite: 1.0, hybrid: 0.7, unknown: 0.5, remote: 0.0}
+  signals:
+    max_points: 30
+    half_life_days: 60   # a signal loses half its value every 60 days
+    undated_share: 0.5   # value of a signal with no date
+    points:
+      office_hr_hiring: 10
+      headcount_growth: 9
+      office_move: 13
+      new_benefits: 6
+      return_to_office: 9
+      food_provider_change: 13
+      funding: 6
+    growth_min_local_ads: 5   # open local ads that count as headcount growth
+  contact:
+    max_points: 5
+    shares: {buyer: 1.0, management: 0.8, group_board: 0.3, recruiter: 0.3, none: 0.0}
+    group_board_from: 2000   # above this company size, a board member is not a realistic contact
+
+alert_score: 60
+
+# Build 4: inbound leads from the lead magnet. The minimum size is the same as in Build 1 (scoring.headcount.minimum).
+inbound:
+  region:               # places that count as the target region; add a line for a new city in the live round
+    nuernberg: [Nürnberg, Fürth, Erlangen, Schwabach, Zirndorf, Stein, Oberasbach, Feucht, Wendelstein, Schwaig, Lauf an der Pegnitz, Herzogenaurach, Roth, Langenzenn, Cadolzburg, Röthenbach an der Pegnitz]
+    leipzig: [Leipzig, Markkleeberg, Schkeuditz, Taucha, Markranstädt, Borsdorf]
+  freemail: [gmail.com, googlemail.com, web.de, gmx.de, gmx.net, t-online.de, yahoo.com, yahoo.de, outlook.com, outlook.de, hotmail.com, hotmail.de, icloud.com, me.com, aol.com, posteo.de, mail.de, freenet.de, proton.me, protonmail.com]

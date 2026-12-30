@@ -1,0 +1,186 @@
+{
+ "brief": {
+  "brief_id": "C-C5CC",
+  "batch": "custom",
+  "city": "Nürnberg",
+  "lead_id": "",
+  "company": "",
+  "persona": "Office Management",
+  "angle_id": "custom",
+  "angle": "",
+  "character": "eine passende, freundliche Figur aus dem Büroalltag",
+  "scenario": "",
+  "story": "kurze Geschichte mit Pointe",
+  "hook": "",
+  "tone": "trocken-humorvoll",
+  "why": "typed in the form",
+  "targeting": "LinkedIn: company list (Top 10 list) + job functions HR, Administration, Management; Meta: Nürnberg + 25 km, interests HR / office management"
+ },
+ "story": {
+  "character": "A friendly round coffee mug, teal with a cream rim and one handle on the right, two dot eyes, small curved mouth, rosy cheeks, tiny stick arms. A short wisp of steam shows when it is happy, none when it is tired.",
+  "pictures": [
+   {
+    "picture": "The teal mug on an office desk, no steam, looking nervously to the side as three simple faceless figures lean in toward the desk, each with an empty thought bubble."
+   },
+   {
+    "picture": "The tired mug in the middle of the desk, surrounded by floating icons: a pasta fork, a curry pot, a leaf, a wheat ear, a sandwich. Faceless figures point at different ones."
+   },
+   {
+    "picture": "The sleepy mug without steam, half buried behind a small heap of coins, blank crumpled receipts and an open empty wallet on the desk."
+   },
+   {
+    "picture": "The relieved mug, steaming again, beside reusable bowls of warm pasta, curry, a rice bowl and roasted vegetables. Friendly hands share the food."
+   }
+  ],
+  "image": {
+   "headline": "Alle haben Hunger. Und alle fragen mich.",
+   "sub": "Ich bin die Tasse im Office Management. Jeden Mittag wird mein Kaffee kalt.",
+   "post_text": "Gleich Mittag, und alle Blicke gehen Richtung Office Management. Bei Bella&Bona wählen Mitarbeitende selbst aus 30+ Gerichten, per App oder Browser. Für Nürnberg suchen wir die ersten Unternehmen. Meldet euch zum kostenlosen Probeessen."
+  },
+  "carousel": {
+   "slides": [
+    {
+     "headline": "Mittags wird mein Kaffee kalt",
+     "sub": "Ich bin die Tasse im Office Management. Schuld ist immer dieselbe Frage."
+    },
+    {
+     "headline": "„Was essen wir heute?“",
+     "sub": "Einmal Pasta, einmal Curry, einmal glutenfrei. Alles landet an unserem Tisch."
+    },
+    {
+     "headline": "Dann kommt das Kleingeld",
+     "sub": "Wer hat ausgelegt? Wer bekommt noch was? Mein Kaffee hat längst aufgegeben."
+    },
+    {
+     "headline": "Jetzt wählt jede Person selbst",
+     "sub": "Bei Bella&Bona täglich aus 30+ Gerichten, per App oder Browser. Auch vegan, vegetarisch und glutenfrei."
+    },
+    {
+     "headline": "Neue Frage am Tisch: Noch Kaffee?",
+     "sub": "Bella&Bona sucht in Nürnberg die ersten Unternehmen. Probiert das Essen kostenlos und unverbindlich."
+    }
+   ],
+   "post_text": "Eine Tasse packt aus: Mittags wird es eng im Office Management. Bella&Bona kocht jeden Morgen frisch in eigenen Küchen, für Mehrwegschalen statt Zettelchaos. In Nürnberg suchen wir die ersten Unternehmen. Kommt zum kostenlosen Probeessen."
+  },
+  "video": {
+   "scenes": [
+    {
+     "headline": "Mein Kaffee wird kalt",
+     "caption": "Ich bin die Tasse im Office Management. Es ist gleich Mittag."
+    },
+    {
+     "headline": "„Was essen wir heute?“",
+     "caption": "Pasta, Curry, glutenfrei, Kleingeld. Alles landet bei uns."
+    },
+    {
+     "headline": "Jetzt wählen alle selbst",
+     "caption": "Bei Bella&Bona: 30+ Gerichte, per App oder Browser."
+    },
+    {
+     "headline": "Neue Frage: Noch Kaffee?",
+     "caption": "In Nürnberg gesucht: erste Unternehmen zum Probieren."
+    }
+   ],
+   "post_text": "Die Mittagsfrage, erzählt von einer Tasse, die sie zu oft gehört hat. Bei Bella&Bona wählen Mitarbeitende selbst aus 30+ Gerichten. Für Nürnberg suchen wir die ersten Unternehmen. Meldet euch zum kostenlosen Probeessen."
+  },
+  "hook_english": "Everyone is hungry, and everyone asks me. I am the mug in office management, and every lunchtime my coffee goes cold.",
+  "facts_used": [
+   "Mitarbeitende wählen täglich aus 30+ Gerichten, per App oder Browser, auch vegan, vegetarisch und glutenfrei",
+   "Jeden Morgen in eigenen Küchen frisch gekocht und in Mehrwegschalen ins Büro geliefert"
+  ]
+ },
+ "design": {
+  "motif_worried": "<g stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M85 -40C170 -60 175 80 80 82\" fill=\"none\" stroke=\"#f9ffe9\" stroke-width=\"46\"/><path d=\"M85 -40C170 -60 175 80 80 82\" fill=\"none\" stroke=\"#024930\" stroke-width=\"28\"/><path d=\"M-105 50L-150 85M85 92L135 118\" fill=\"none\" stroke=\"#f9ffe9\" stroke-width=\"24\"/><path d=\"M-105 50L-150 85M85 92L135 118\" fill=\"none\" stroke=\"#024930\" stroke-width=\"13\"/><path d=\"M-115 -95H95V60C95 115 55 145 5 145H-25C-75 145 -115 115 -115 60Z\" fill=\"#024930\" stroke=\"#f9ffe9\" stroke-width=\"10\"/><ellipse cx=\"-10\" cy=\"-95\" rx=\"108\" ry=\"24\" fill=\"#f9ffe9\" stroke=\"#024930\" stroke-width=\"5\"/><ellipse cx=\"-10\" cy=\"-95\" rx=\"86\" ry=\"13\" fill=\"#b27a3c\"/><ellipse cx=\"-78\" cy=\"36\" rx=\"18\" ry=\"11\" fill=\"#feaccf\"/><ellipse cx=\"58\" cy=\"36\" rx=\"18\" ry=\"11\" fill=\"#feaccf\"/><circle cx=\"-48\" cy=\"4\" r=\"14\" fill=\"#f9ffe9\"/><circle cx=\"28\" cy=\"4\" r=\"14\" fill=\"#f9ffe9\"/><path d=\"M-70 -28L-34 -46M14 -46L50 -28M-40 55q13 -14 27 0t27 0\" fill=\"none\" stroke=\"#f9ffe9\" stroke-width=\"9\"/><path d=\"M70 -68q22 30 0 40q-22 -10 0 -40z\" fill=\"#ffffff\"/></g>",
+  "motif_happy": "<g stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M85 -40C170 -60 175 80 80 82\" fill=\"none\" stroke=\"#f9ffe9\" stroke-width=\"46\"/><path d=\"M85 -40C170 -60 175 80 80 82\" fill=\"none\" stroke=\"#024930\" stroke-width=\"28\"/><path d=\"M-105 50L-150 85M85 92L135 118\" fill=\"none\" stroke=\"#f9ffe9\" stroke-width=\"24\"/><path d=\"M-105 50L-150 85M85 92L135 118\" fill=\"none\" stroke=\"#024930\" stroke-width=\"13\"/><path d=\"M-115 -95H95V60C95 115 55 145 5 145H-25C-75 145 -115 115 -115 60Z\" fill=\"#024930\" stroke=\"#f9ffe9\" stroke-width=\"10\"/><ellipse cx=\"-10\" cy=\"-95\" rx=\"108\" ry=\"24\" fill=\"#f9ffe9\" stroke=\"#024930\" stroke-width=\"5\"/><ellipse cx=\"-10\" cy=\"-95\" rx=\"86\" ry=\"13\" fill=\"#b27a3c\"/><ellipse cx=\"-78\" cy=\"36\" rx=\"18\" ry=\"11\" fill=\"#feaccf\"/><ellipse cx=\"58\" cy=\"36\" rx=\"18\" ry=\"11\" fill=\"#feaccf\"/><path d=\"M-64 6q16 -24 32 0M12 6q16 -24 32 0\" fill=\"none\" stroke=\"#f9ffe9\" stroke-width=\"10\"/><path d=\"M-48 32Q-10 46 28 32Q18 80 -10 80Q-38 80 -48 32Z\" fill=\"#f9ffe9\"/></g>",
+  "image": {
+   "theme": "lime",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 1000 700\"><g fill=\"#ffffff\" stroke=\"#024930\" stroke-width=\"9\" stroke-linejoin=\"round\"><path d=\"M100 50H310Q350 50 350 90V200Q350 240 310 240H245L195 275L190 240H100Q60 240 60 200V90Q60 50 100 50Z\"/><path d=\"M900 50H690Q650 50 650 90V200Q650 240 690 240H755L805 275L810 240H900Q940 240 940 200V90Q940 50 900 50Z\"/></g><path d=\"M145 85V122Q145 148 170 148Q195 148 195 122V85M170 85V205M245 150V205\" fill=\"none\" stroke=\"#024930\" stroke-width=\"15\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M238 160V80Q280 98 272 160Z\" fill=\"#024930\"/><path d=\"M770 108q-15 -18 0 -34M820 108q-15 -18 0 -34\" fill=\"none\" stroke=\"#8a9a5b\" stroke-width=\"11\" stroke-linecap=\"round\"/><path d=\"M730 158C735 108 855 108 860 158Z\" fill=\"#f5d33f\"/><path d=\"M750 147q35 -30 70 0M785 152q25 -25 55 -3\" fill=\"none\" stroke=\"#d9a35b\" stroke-width=\"8\" stroke-linecap=\"round\"/><circle cx=\"795\" cy=\"128\" r=\"15\" fill=\"#e8553f\"/><path d=\"M715 155H875C870 198 840 218 795 218S720 198 715 155Z\" fill=\"#e8553f\"/><g transform=\"translate(130 590) rotate(14)\" fill=\"#e8553f\"><path d=\"M-75 0V-150C-75 -220 75 -220 75 -150V0Z\"/><circle cy=\"-260\" r=\"56\"/></g><g transform=\"translate(870 590) rotate(-14)\" fill=\"#f2a33a\"><path d=\"M-75 0V-150C-75 -220 75 -220 75 -150V0Z\"/><circle cy=\"-260\" r=\"56\"/></g><use href=\"#m-worried\" transform=\"translate(505 388) scale(1.35)\"/><rect x=\"40\" y=\"590\" width=\"920\" height=\"34\" rx=\"14\" fill=\"#b27a3c\"/><path d=\"M110 624V660M890 624V660\" stroke=\"#024930\" stroke-width=\"26\" stroke-linecap=\"round\"/></svg>"
+  },
+  "slides": [
+   {
+    "theme": "pink",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 1000 700\"><g fill=\"#ffffff\" stroke=\"#024930\" stroke-width=\"8\"><ellipse cx=\"160\" cy=\"120\" rx=\"95\" ry=\"65\"/><circle cx=\"140\" cy=\"214\" r=\"16\"/><ellipse cx=\"380\" cy=\"120\" rx=\"95\" ry=\"65\"/><circle cx=\"350\" cy=\"212\" r=\"16\"/><ellipse cx=\"540\" cy=\"235\" rx=\"85\" ry=\"58\"/><circle cx=\"480\" cy=\"308\" r=\"15\"/></g><g transform=\"translate(105 590) rotate(12)\" fill=\"#024930\"><path d=\"M-62 0V-200C-62 -265 62 -265 62 -200V0Z\"/><circle cy=\"-300\" r=\"48\"/></g><g transform=\"translate(245 590) rotate(20)\" fill=\"#f2a33a\"><path d=\"M-62 0V-190C-62 -255 62 -255 62 -190V0Z\"/><circle cy=\"-290\" r=\"48\"/></g><g transform=\"translate(350 590) rotate(27)\" fill=\"#8a9a5b\"><path d=\"M-58 0V-120C-58 -180 58 -180 58 -120V0Z\"/><circle cy=\"-214\" r=\"45\"/></g><use href=\"#m-worried\" transform=\"translate(735 381) rotate(6) scale(1.38)\"/><path d=\"M900 140l30 -40M935 195l35 -18M855 112l5 -45\" stroke=\"#024930\" stroke-width=\"14\" stroke-linecap=\"round\"/><rect x=\"40\" y=\"590\" width=\"920\" height=\"34\" rx=\"14\" fill=\"#b27a3c\"/><path d=\"M110 624V660M890 624V660\" stroke=\"#024930\" stroke-width=\"26\" stroke-linecap=\"round\"/></svg>"
+   },
+   {
+    "theme": "cream",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 1000 700\"><g transform=\"translate(225 230) rotate(-18)\"><path d=\"M-30 -80V-20Q-30 5 0 5Q30 5 30 -20V-80M0 -80V100\" fill=\"none\" stroke=\"#024930\" stroke-width=\"16\" stroke-linecap=\"round\"/><ellipse cy=\"-30\" rx=\"55\" ry=\"38\" fill=\"#f5d33f\"/><path d=\"M-45 -35q45 -30 90 0M-45 -18q45 25 90 0M-25 -48q30 30 45 45\" fill=\"none\" stroke=\"#d9a35b\" stroke-width=\"9\" stroke-linecap=\"round\"/></g><g transform=\"translate(385 160)\"><path d=\"M-75 -20H75V30Q75 70 35 70H-35Q-75 70 -75 30Z\" fill=\"#e8553f\"/><ellipse cy=\"-20\" rx=\"75\" ry=\"20\" fill=\"#f2a33a\"/><path d=\"M-75 5H-100M75 5H100\" stroke=\"#024930\" stroke-width=\"18\" stroke-linecap=\"round\"/><path d=\"M-25 -55q-18 -20 0 -40M25 -55q-18 -20 0 -40\" fill=\"none\" stroke=\"#8a9a5b\" stroke-width=\"10\" stroke-linecap=\"round\"/></g><g transform=\"translate(565 140)\"><path d=\"M-65 55C-75 -40 10 -75 75 -70C80 10 30 75 -65 55Z\" fill=\"#8a9a5b\"/><path d=\"M-80 72L40 -40\" stroke=\"#024930\" stroke-width=\"11\" stroke-linecap=\"round\"/></g><g transform=\"translate(725 165) rotate(15)\"><path d=\"M0 100V-60\" stroke=\"#b27a3c\" stroke-width=\"12\" stroke-linecap=\"round\"/><g fill=\"#f2a33a\"><ellipse cy=\"-78\" rx=\"15\" ry=\"30\"/><ellipse cx=\"-24\" cy=\"-42\" rx=\"14\" ry=\"30\" transform=\"rotate(-35 -24 -42)\"/><ellipse cx=\"24\" cy=\"-42\" rx=\"14\" ry=\"30\" transform=\"rotate(35 24 -42)\"/><ellipse cx=\"-24\" cy=\"2\" rx=\"14\" ry=\"30\" transform=\"rotate(-35 -24 2)\"/><ellipse cx=\"24\" cy=\"2\" rx=\"14\" ry=\"30\" transform=\"rotate(35 24 2)\"/></g></g><g transform=\"translate(830 295) rotate(8)\" stroke-linejoin=\"round\"><path d=\"M-80 45L0 -65L80 45Z\" fill=\"#d9a35b\" stroke=\"#b27a3c\" stroke-width=\"14\"/><path d=\"M-85 48q20 24 42 0t42 0t43 0t43 0\" fill=\"none\" stroke=\"#8a9a5b\" stroke-width=\"16\"/><path d=\"M-80 68H80\" stroke=\"#e8553f\" stroke-width=\"14\"/><path d=\"M-80 88H80\" stroke=\"#d9a35b\" stroke-width=\"22\"/></g><g fill=\"#e8553f\"><path d=\"M65 590V480C65 420 195 420 195 480V590Z\"/><circle cx=\"130\" cy=\"385\" r=\"46\"/></g><path d=\"M160 465L200 340\" stroke=\"#e8553f\" stroke-width=\"30\" stroke-linecap=\"round\"/><g fill=\"#024930\"><path d=\"M805 590V500C805 440 935 440 935 500V590Z\"/><circle cx=\"875\" cy=\"415\" r=\"44\"/></g><path d=\"M835 480L770 370\" stroke=\"#024930\" stroke-width=\"30\" stroke-linecap=\"round\"/><use href=\"#m-worried\" transform=\"translate(495 420) scale(1.13)\"/><rect x=\"40\" y=\"590\" width=\"920\" height=\"34\" rx=\"14\" fill=\"#b27a3c\"/><path d=\"M110 624V660M890 624V660\" stroke=\"#024930\" stroke-width=\"26\" stroke-linecap=\"round\"/></svg>"
+   },
+   {
+    "theme": "green",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 1000 700\"><g fill=\"#ffffff\"><path d=\"M130 590L110 200l25 -20l25 20l25 -20l25 20l25 -20l25 20l15 390Z\"/><path d=\"M250 590L280 330l22 12l24 -18l22 22l26 -14l-20 258Z\" fill=\"#f9ffe9\"/><path d=\"M730 130l110 25l-25 120l-20 -14l-18 18l-22 -18l-20 10l-24 -20Z\"/></g><use href=\"#m-worried\" transform=\"translate(485 390) rotate(-9) scale(1.4)\"/><g fill=\"#f5d33f\" stroke=\"#b27a3c\" stroke-width=\"7\"><ellipse cx=\"330\" cy=\"573\" rx=\"70\" ry=\"20\"/><ellipse cx=\"455\" cy=\"573\" rx=\"70\" ry=\"20\"/><ellipse cx=\"580\" cy=\"573\" rx=\"70\" ry=\"20\"/><ellipse cx=\"385\" cy=\"543\" rx=\"70\" ry=\"20\"/><ellipse cx=\"515\" cy=\"545\" rx=\"70\" ry=\"20\"/><ellipse cx=\"625\" cy=\"545\" rx=\"60\" ry=\"19\"/><ellipse cx=\"440\" cy=\"515\" rx=\"68\" ry=\"20\"/><ellipse cx=\"320\" cy=\"520\" rx=\"52\" ry=\"18\" transform=\"rotate(-18 320 520)\"/><ellipse cx=\"570\" cy=\"515\" rx=\"55\" ry=\"19\" transform=\"rotate(12 570 515)\"/><circle cx=\"230\" cy=\"560\" r=\"28\"/></g><g stroke=\"#f9ffe9\" stroke-width=\"7\" stroke-linejoin=\"round\"><path d=\"M700 500L890 440L920 520L730 575Z\" fill=\"#b27a3c\"/><path d=\"M680 505H900V590H680Z\" fill=\"#d9a35b\"/><path d=\"M705 525H875\" stroke=\"#043020\" stroke-width=\"16\"/></g><rect x=\"40\" y=\"590\" width=\"920\" height=\"34\" rx=\"14\" fill=\"#b27a3c\"/><path d=\"M110 624V660M890 624V660\" stroke=\"#f9ffe9\" stroke-width=\"26\" stroke-linecap=\"round\"/></svg>"
+   },
+   {
+    "theme": "lime",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 1000 700\"><path d=\"M455 165q-30 -30 0 -60t0 -60M535 165q-30 -30 0 -60t0 -60\" fill=\"none\" stroke=\"#024930\" stroke-width=\"16\" stroke-linecap=\"round\"/><use href=\"#m-happy\" transform=\"translate(505 340) scale(1.3)\"/><g fill=\"none\" stroke=\"#024930\" stroke-width=\"10\" stroke-linecap=\"round\"><path d=\"M140 415q-18 -22 0 -44t0 -44M330 420q-18 -22 0 -44M680 420q-18 -22 0 -44M870 415q-18 -22 0 -44t0 -44\"/></g><g fill=\"#f5d33f\"><path d=\"M65 505C75 420 215 420 225 505Z\"/><path d=\"M90 485q55 -55 110 0M115 500q30 -35 65 0\" fill=\"none\" stroke=\"#d9a35b\" stroke-width=\"10\"/><circle cx=\"145\" cy=\"450\" r=\"22\" fill=\"#e8553f\"/></g><path d=\"M285 505C290 445 440 445 445 505Z\" fill=\"#f2a33a\"/><path d=\"M285 505C285 450 355 440 375 505Z\" fill=\"#ffffff\"/><g fill=\"#024930\"><circle cx=\"390\" cy=\"475\" r=\"12\"/><circle cx=\"415\" cy=\"490\" r=\"10\"/></g><path d=\"M555 505C560 440 710 440 715 505Z\" fill=\"#ffffff\"/><path d=\"M575 495q15 -50 60 -40M595 500q15 -40 55 -38\" fill=\"none\" stroke=\"#8a9a5b\" stroke-width=\"17\" stroke-linecap=\"round\"/><circle cx=\"675\" cy=\"475\" r=\"22\" fill=\"#e8553f\"/><g><circle cx=\"815\" cy=\"485\" r=\"32\" fill=\"#f2a33a\"/><circle cx=\"865\" cy=\"465\" r=\"32\" fill=\"#e8553f\"/><circle cx=\"912\" cy=\"490\" r=\"28\" fill=\"#8a9a5b\"/><rect x=\"840\" y=\"478\" width=\"40\" height=\"34\" rx=\"8\" fill=\"#f5d33f\"/></g><g fill=\"#024930\"><path d=\"M55 500H235C230 565 195 590 145 590S60 565 55 500Z\"/><path d=\"M275 500H455C450 565 415 590 365 590S280 565 275 500Z\" fill=\"#e8553f\"/><path d=\"M545 500H725C720 565 685 590 635 590S550 565 545 500Z\" fill=\"#b27a3c\"/><path d=\"M765 500H945C940 565 905 590 855 590S770 565 765 500Z\"/></g><g stroke-linecap=\"round\" fill=\"none\"><path d=\"M55 345L120 520M945 345L880 520\" stroke=\"#d9a35b\" stroke-width=\"32\"/><path d=\"M55 345L75 400M945 345L925 400\" stroke=\"#feaccf\" stroke-width=\"48\"/><path d=\"M120 520l28 14M880 520l-28 14\" stroke=\"#d9a35b\" stroke-width=\"38\"/></g><rect x=\"40\" y=\"590\" width=\"920\" height=\"34\" rx=\"14\" fill=\"#b27a3c\"/><path d=\"M110 624V660M890 624V660\" stroke=\"#024930\" stroke-width=\"26\" stroke-linecap=\"round\"/></svg>"
+   },
+   {
+    "theme": "green",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 1000 700\"><path d=\"M275 185q-32 -32 0 -65t0 -65M365 185q-32 -32 0 -65t0 -65\" fill=\"none\" stroke=\"#f9ffe9\" stroke-width=\"16\" stroke-linecap=\"round\"/><g fill=\"#feaccf\"><path d=\"M560 590V390C560 315 700 315 700 390V590Z\"/><circle cx=\"630\" cy=\"260\" r=\"55\"/></g><g fill=\"#f2a33a\"><path d=\"M775 590V410C775 335 915 335 915 410V590Z\"/><circle cx=\"845\" cy=\"280\" r=\"55\"/></g><path d=\"M590 420L535 340\" stroke=\"#feaccf\" stroke-width=\"32\" stroke-linecap=\"round\"/><path d=\"M805 430L750 340\" stroke=\"#f2a33a\" stroke-width=\"32\" stroke-linecap=\"round\"/><g fill=\"#ffffff\"><path d=\"M500 285H560V320Q560 345 530 345T500 320Z\"/><path d=\"M715 285H775V320Q775 345 745 345T715 320Z\"/></g><use href=\"#m-happy\" transform=\"translate(310 378) rotate(-4) scale(1.4)\"/><path d=\"M550 520C560 455 690 455 700 520Z\" fill=\"#f5d33f\"/><circle cx=\"625\" cy=\"475\" r=\"20\" fill=\"#e8553f\"/><path d=\"M760 520C770 455 900 455 910 520Z\" fill=\"#ffffff\"/><path d=\"M790 510q15 -42 55 -35\" fill=\"none\" stroke=\"#8a9a5b\" stroke-width=\"18\" stroke-linecap=\"round\"/><circle cx=\"870\" cy=\"495\" r=\"18\" fill=\"#f2a33a\"/><path d=\"M535 515H715C710 570 675 590 625 590S540 570 535 515Z\" fill=\"#e8553f\"/><path d=\"M745 515H925C920 570 885 590 835 590S750 570 745 515Z\" fill=\"#e5ffa6\"/><rect x=\"40\" y=\"590\" width=\"920\" height=\"34\" rx=\"14\" fill=\"#b27a3c\"/><path d=\"M110 624V660M890 624V660\" stroke=\"#f9ffe9\" stroke-width=\"26\" stroke-linecap=\"round\"/></svg>"
+   }
+  ]
+ },
+ "checks": [
+  {
+   "round": 1,
+   "problems": {
+    "image": [
+     "Headline 'Gefragt wird bei uns.' is unclear and the joke does not land. It is read before the reader knows the cup is speaking, so 'uns' sounds like Bella&Bona ('ask us'). The intended meaning is 'Office Management gets all the lunch questions'. Say that directly, for example 'Alle haben Hunger. Und alle fragen mich.', and keep the sub line consistent with it."
+    ]
+   },
+   "design_problems": {
+    "image": [
+     "All three thought bubbles are completely empty and look like unfinished placeholders. The graphic does not show hunger or lunch questions. Put clear icons in them (e.g. fork and knife, a bowl, a question mark), ideally as speech bubbles pointing at the cup.",
+     "The middle bubble's tail dot sits above the cup, so it looks like the cup's own empty thought. The grey figure behind it is almost fully hidden and reads like a shadow. Move that figure clearly to the side of the cup and attach the bubble to it, or remove both."
+    ]
+   },
+   "note": "The stressed coffee cup is a likeable, relatable idea for Office Management, but the empty bubbles and the unclear 'bei uns' hide the joke that everyone asks them about lunch."
+  },
+  {
+   "round": 2,
+   "problems": {
+    "image": [
+     "Post text, first sentence: \"alle schauen ins Office Management\" is not natural German, it sounds like people are looking into a room. Use \"alle schauen zum Office Management\" or \"alle Blicke gehen Richtung Office Management\"."
+    ]
+   },
+   "design_problems": {},
+   "note": "The stressed coffee cup between two hungry colleagues makes the office manager's lunch problem clear at once, though the cold-coffee punchline is mild."
+  },
+  {
+   "round": 3,
+   "problems": {},
+   "design_problems": {},
+   "note": "The stressed coffee mug between two hungry colleagues shows the office manager's lunch problem clearly, but the image itself does not show the solution, which only comes in the post text."
+  }
+ ],
+ "rows": [
+  {
+   "creative_id": "C-C5CC-IMG",
+   "batch": "custom",
+   "city": "Nürnberg",
+   "brief_id": "C-C5CC",
+   "lead_id": "",
+   "target_company": "",
+   "persona": "Office Management",
+   "angle_id": "custom",
+   "angle": "",
+   "character": "eine passende, freundliche Figur aus dem Büroalltag",
+   "hook": "Alle haben Hunger. Und alle fragen mich.",
+   "hook_english": "Everyone is hungry, and everyone asks me. I am the mug in office management, and every lunchtime my coffee goes cold.",
+   "format": "image",
+   "file": "output/creatives/nuernberg_batch_custom/C-C5CC-IMG_.png",
+   "post_text": "Gleich Mittag, und alle Blicke gehen Richtung Office Management. Bei Bella&Bona wählen Mitarbeitende selbst aus 30+ Gerichten, per App oder Browser. Für Nürnberg suchen wir die ersten Unternehmen. Meldet euch zum kostenlosen Probeessen.",
+   "cta": "Kostenloses Probeessen",
+   "all_text": "Alle haben Hunger. Und alle fragen mich. / Ich bin die Tasse im Office Management. Jeden Mittag wird mein Kaffee kalt.",
+   "facts_used": "Mitarbeitende wählen täglich aus 30+ Gerichten, per App oder Browser, auch vegan, vegetarisch und glutenfrei | Jeden Morgen in eigenen Küchen frisch gekocht und in Mehrwegschalen ins Büro geliefert",
+   "quality_check": "passed after fix",
+   "check_notes": "fixed in 2 round(s): Headline 'Gefragt wird bei uns.' is unclear and the joke does not land. It is read before the reader knows the cup is speaking, so 'uns' sounds like Bella&Bona ('ask us'). The intended meaning is 'Office Management gets all the lunch questions'. Say that directly, for example 'Alle haben Hunger. Und alle fragen mich.', and keep the sub line consistent with it.; Post text, first sentence: \"alle schauen ins Office Management\" is not natural German, it sounds like people are looking into a room. Use \"alle schauen zum Office Management\" or \"alle Blicke gehen Richtung Office Management\".",
+   "made_with": "Claude design (vector graphics), no picture model",
+   "seconds": "",
+   "approval": "waiting",
+   "utm_link": "?utm_source=meta_or_linkedin&utm_campaign=bb_nuernberg_bcustom&utm_content=C-C5CC-IMG",
+   "targeting": "LinkedIn: company list (Top 10 list) + job functions HR, Administration, Management; Meta: Nürnberg + 25 km, interests HR / office management",
+   "why_this_angle": "typed in the form",
+   "made_at": "2026-12-30 12:59"
+  }
+ ]
+}

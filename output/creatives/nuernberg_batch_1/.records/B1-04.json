@@ -1,0 +1,256 @@
+{
+ "brief": {
+  "brief_id": "B1-04",
+  "batch": 1,
+  "city": "Nürnberg",
+  "lead_id": "nuernberg:brodos.com",
+  "company": "Brodos AG",
+  "persona": "Geschäftsführung eines Handelsunternehmens für Technik und Elektronik, rund 400 Leute vor Ort, hybrides Arbeiten, mehrere offene Stellen",
+  "angle_id": "A05",
+  "angle": "Der Raum, der Kantine werden wollte",
+  "character": "Ein leerer Besprechungsraum mit großen Fenstern als Augen, der von einer Kantine träumt",
+  "scenario": "Für eine eigene Kantine fehlen Küche, Personal und Platz, der Raum träumt trotzdem",
+  "story": "Traum und Wirklichkeit",
+  "hook": "Darf ich bitte eure Kantine werden?",
+  "tone": "verträumt, warm",
+  "voice": "Sulafat",
+  "why": "It is the largest site on the list at about 400 people with no canteen stated, so a canteen alternative without its own kitchen is most relevant here.",
+  "targeting": "LinkedIn: company list (Brodos AG) + job functions HR, Administration, Management; Meta: Nürnberg + 25 km, interests HR / office management"
+ },
+ "story": {
+  "character": "A friendly empty meeting room shown as a compact cutaway diorama with a face: warm cream walls, two large rounded rectangular windows with dark teal frames as its eyes, each with a dark round pupil-like reflection and soft white roller blinds as eyelids, a curved light oak sideboard below the windows as its mouth, a long oval oak table, sage green chairs, terracotta floor, one small potted plant in the left corner. Gentle, dreamy, likeable expression. No text, no logos.",
+  "voice_style": "Warm, dreamy, lightly dry, gentle wonder, lively natural pace",
+  "pictures": [
+   {
+    "picture": "The meeting room, blinds half lowered like dreamy eyelids, smiling softly. Above the table floats a fluffy thought cloud holding one steaming bowl of food. The table is empty. Warm morning light, no people."
+   },
+   {
+    "picture": "The meeting room looks down, a bit sleepy and wistful, at its table. On the table stand only a small plain kettle and a white chef hat with nobody to wear it. A thin puff of steam rises from the kettle. No people."
+   },
+   {
+    "picture": "The meeting room, windows wide and nervous, while an oversized kitchen stove with a huge cooking pot is stuck in its narrow doorway and cannot get in. Two sage green chairs are pushed aside and tipped against each other. No people."
+   },
+   {
+    "picture": "The meeting room, relieved and happy, blinds relaxed. On the oval table, several hands and forearms pass around reusable lunch bowls filled with colorful fresh food. Only hands and forearms visible, warm midday light. The stove is gone."
+   }
+  ],
+  "image": {
+   "headline": "Darf ich eure Kantine werden?",
+   "sub": "Küche habe ich keine. Träume schon.",
+   "post_text": "Euer Besprechungsraum hat einen Traum. Eine eigene Küche braucht er dafür nicht: Bella&Bona kocht jeden Morgen frisch und liefert in Mehrwegschalen. In Nürnberg noch nicht, hier suchen wir die ersten Teams. Holt euch ein kostenloses Probeessen."
+  },
+  "carousel": {
+   "slides": [
+    {
+     "headline": "Darf ich eure Kantine werden?",
+     "sub": "Euer Besprechungsraum träumt von Suppe."
+    },
+    {
+     "headline": "Meine Küche? Sehr überschaubar",
+     "sub": "Und mein Personal? Die Stelle ist noch offen."
+    },
+    {
+     "headline": "Dann träumte ich zu groß",
+     "sub": "Der Herd passt nicht durch die Tür."
+    },
+    {
+     "headline": "Der Herd darf wieder gehen",
+     "sub": "Jeden Morgen wird woanders frisch gekocht. Mittags kommen Mehrwegschalen zu mir."
+    },
+    {
+     "headline": "Ich nehme die Stelle",
+     "sub": "Mit Bella&Bona geht das ohne eigene Küche. In Nürnberg suchen wir erste Teams."
+    }
+   ],
+   "post_text": "Keine Küche, kein Personal, kein Platz für den Herd. Euer Besprechungsraum träumt trotzdem. Wischt euch durch, es gibt Hoffnung. Für Nürnberg suchen wir die ersten Teams. Ladet uns zum kostenlosen Probeessen ein."
+  },
+  "video": {
+   "scenes": [
+    {
+     "headline": "Darf ich eure Kantine werden?",
+     "voice": "Darf ich bitte eure Kantine werden?"
+    },
+    {
+     "headline": "Küche? Sehr überschaubar.",
+     "voice": "Mir fehlen Küche, Personal und Platz."
+    },
+    {
+     "headline": "Den Herd braucht hier niemand",
+     "voice": "Bella und Bona kocht jeden Morgen in eigenen Küchen. Ich brauche keine."
+    },
+    {
+     "headline": "Endlich Mittag",
+     "voice": "Seid ihr die Ersten beim Probeessen?"
+    }
+   ],
+   "post_text": "Ein Besprechungsraum bewirbt sich als Kantine. Eigene Küche: keine. Chancen: überraschend gut. Für Nürnberg suchen wir die ersten Teams. Holt euch ein kostenloses Probeessen."
+  },
+  "hook_english": "May I please be your canteen?",
+  "facts_used": [
+   "Jeden Morgen in eigenen Küchen frisch gekocht und in Mehrwegschalen ins Büro geliefert",
+   "Keine eigene Küche nötig"
+  ]
+ },
+ "checks": [
+  {
+   "round": 1,
+   "bad_pictures": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "problems": {
+    "image": [
+     "The bottom dark fade and footer area cover the character's mouth, so the face looks cut off and murky. Move the picture up or make the fade lower."
+    ],
+    "carousel": [
+     "Slide 1: the sub text lies over the windows and the soup dream cloud. The cloud is almost hidden although the text is about soup, and the second line is weak to read on the light area. Put the picture below the text, as on slides 2 to 4.",
+     "Slide 2: the text says the staff is a chef's hat ('Die Stelle darunter ist noch offen'), but there is no chef's hat in the picture. Show the hat or change the sub text.",
+     "Slide 3: the text says the stove does not fit through the door, but the picture shows the stove already inside the room and no door.",
+     "Slide 5: the dark fade, logo and region line cover the character's face, which is barely visible."
+    ],
+    "video": [
+     "Scene 3: the headline 'Der Herd darf draußen bleiben' is shown over a picture with the stove inside the room. Use a picture without the stove, for example the delivered bowls.",
+     "Scene 3 voice: 'Bella und Bona kocht ... liefern sie noch nicht' switches from singular to plural. Use for example: 'Bella und Bona kocht in eigenen Küchen. Nach Nürnberg wird noch nicht geliefert.'",
+     "Scene 4: the dark fade, logo and region line cover the food bowls and the character's face, so the lunch payoff is almost invisible. Move the logo block lower or above the picture."
+    ]
+   },
+   "note": "The idea of a meeting room applying to be the canteen is warm and honest about Nürnberg, but the face sits on the table leg under the table instead of using the windows as eyes (redraw all four that way, with the stove outside a door in picture 3, a chef's hat in picture 2, and no bodiless arms in picture 4)."
+  },
+  {
+   "round": 2,
+   "bad_pictures": [
+    2,
+    3
+   ],
+   "problems": {
+    "carousel": [
+     "Slide 2: the headline says the kitchen is a kettle (Wasserkocher), but the picture shows a brown teapot with a white paper-like shape in it, and the thought cloud is empty. Draw a clear electric kettle (picture 2).",
+     "Slide 3: the text promises a stove as big as a small car, but there is no such stove. The picture shows a small pot inside a window and a strange grey machine with a second face and legs, so the room character is not recognisable. Redraw with one huge stove crowding the chairs and the same window eyes (picture 3).",
+     "Slide 3: the top of the face is cut off by the pink text area. Keep the eyes fully visible below the text.",
+     "Slide 5: 'Mit Bella&Bona ohne eigene Küche.' is an incomplete, awkward sentence. Use for example 'Mit Bella&Bona geht das ohne eigene Küche.'"
+    ],
+    "video": [
+     "Scene 2: the headline says 'Wasserkocher', but the picture shows a teapot with a white paper-like shape, not a kettle (picture 2).",
+     "Scene 3: the picture shows a distorted second face on a grey machine with legs and a pot in the other window. The room character looks broken and the stove is not clear (picture 3).",
+     "Scene 4: the voice line 'Werdet ihr die Ersten beim Probeessen?' sounds unnatural in German. Use 'Seid ihr die Ersten beim Probeessen?'.",
+     "Scene 4: the headline says 'Endlich Mittag', but the food is hidden behind the dark fade and the Bella&Bona logo. Move the logo and region line so the bowls stay visible."
+    ]
+   },
+   "note": "The dreaming meeting room is a warm, charming idea that fits a company without a kitchen, but the unclear kettle and the confusing stove picture weaken the middle of the story."
+  },
+  {
+   "round": 3,
+   "bad_pictures": [
+    3
+   ],
+   "problems": {
+    "carousel": [
+     "Slide 1: the thought cloud with the soup is almost invisible behind the dark fade and headline, although the subline says the room dreams of soup. Move the picture down or shorten the fade so the cloud and soup are clearly visible.",
+     "Slide 3: the text says the stove does not fit through the door, but the picture shows the stove fitting neatly inside the doorway, and the character has different eyes and only one window. Redraw raw picture 3 with the stove clearly stuck in a too-narrow door and the same two window eyes as in the other pictures."
+    ],
+    "video": [
+     "Scene 3: the character looks very different (round cartoon eyes, red mouth, only one window). Use a redrawn raw picture 3 with the same two window eyes.",
+     "Scene 4: the headline says 'Endlich Mittag', but the food is hidden behind the dark fade, the Bella&Bona name and the region line. Move the name and region line up into the green area, or weaken the fade, so the bowls are clearly visible."
+    ]
+   },
+   "note": "The dreaming meeting room is a warm, charming idea with honest claims, but the stove scene breaks the character and weakens the joke."
+  }
+ ],
+ "rows": [
+  {
+   "creative_id": "B1-04-IMG",
+   "batch": "1",
+   "city": "Nürnberg",
+   "brief_id": "B1-04",
+   "lead_id": "nuernberg:brodos.com",
+   "target_company": "Brodos AG",
+   "persona": "Geschäftsführung eines Handelsunternehmens für Technik und Elektronik, rund 400 Leute vor Ort, hybrides Arbeiten, mehrere offene Stellen",
+   "angle_id": "A05",
+   "angle": "Der Raum, der Kantine werden wollte",
+   "character": "Ein leerer Besprechungsraum mit großen Fenstern als Augen, der von einer Kantine träumt",
+   "hook": "Darf ich eure Kantine werden?",
+   "hook_english": "May I please be your canteen?",
+   "format": "image",
+   "file": "output/creatives/nuernberg_batch_1/B1-04-IMG_der-raum-der-kantine-werden-wollte.png",
+   "post_text": "Euer Besprechungsraum hat einen Traum. Eine eigene Küche braucht er dafür nicht: Bella&Bona kocht jeden Morgen frisch und liefert in Mehrwegschalen. In Nürnberg noch nicht, hier suchen wir die ersten Teams. Holt euch ein kostenloses Probeessen.",
+   "cta": "Kostenloses Probeessen",
+   "all_text": "Darf ich eure Kantine werden? / Küche habe ich keine. Träume schon.",
+   "facts_used": "Jeden Morgen in eigenen Küchen frisch gekocht und in Mehrwegschalen ins Büro geliefert | Keine eigene Küche nötig",
+   "quality_check": "needs human review",
+   "check_notes": "interrupted on purpose: the files are a first draft in the new design and were not checked; texts in this row are from the earlier version",
+   "seconds": "",
+   "voice": "",
+   "voice_match": "",
+   "approval": "waiting",
+   "utm_link": "?utm_source=meta_or_linkedin&utm_campaign=bb_nuernberg_b1&utm_content=B1-04-IMG",
+   "targeting": "LinkedIn: company list (Brodos AG) + job functions HR, Administration, Management; Meta: Nürnberg + 25 km, interests HR / office management",
+   "why_this_angle": "It is the largest site on the list at about 400 people with no canteen stated, so a canteen alternative without its own kitchen is most relevant here.",
+   "made_at": "2026-12-29 23:23",
+   "made_with": "Claude design, first draft (not checked)"
+  },
+  {
+   "creative_id": "B1-04-CAR",
+   "batch": "1",
+   "city": "Nürnberg",
+   "brief_id": "B1-04",
+   "lead_id": "nuernberg:brodos.com",
+   "target_company": "Brodos AG",
+   "persona": "Geschäftsführung eines Handelsunternehmens für Technik und Elektronik, rund 400 Leute vor Ort, hybrides Arbeiten, mehrere offene Stellen",
+   "angle_id": "A05",
+   "angle": "Der Raum, der Kantine werden wollte",
+   "character": "Ein leerer Besprechungsraum mit großen Fenstern als Augen, der von einer Kantine träumt",
+   "hook": "Darf ich eure Kantine werden?",
+   "hook_english": "May I please be your canteen?",
+   "format": "carousel",
+   "file": "output/creatives/nuernberg_batch_1/B1-04-CAR_der-raum-der-kantine-werden-wollte.pdf",
+   "post_text": "Keine Küche, kein Personal, kein Platz für den Herd. Euer Besprechungsraum träumt trotzdem. Wischt euch durch, es gibt Hoffnung. Für Nürnberg suchen wir die ersten Teams. Ladet uns zum kostenlosen Probeessen ein.",
+   "cta": "Kostenloses Probeessen",
+   "all_text": "Darf ich eure Kantine werden? / Euer Besprechungsraum träumt von Suppe. | Meine Küche? Sehr überschaubar / Und mein Personal? Die Stelle ist noch offen. | Dann träumte ich zu groß / Der Herd passt nicht durch die Tür. | Der Herd darf wieder gehen / Jeden Morgen wird woanders frisch gekocht. Mittags kommen Mehrwegschalen zu mir. | Ich nehme die Stelle / Mit Bella&Bona geht das ohne eigene Küche. In Nürnberg suchen wir erste Teams.",
+   "facts_used": "Jeden Morgen in eigenen Küchen frisch gekocht und in Mehrwegschalen ins Büro geliefert | Keine eigene Küche nötig",
+   "quality_check": "needs human review",
+   "check_notes": "interrupted on purpose: the files are a first draft in the new design and were not checked; texts in this row are from the earlier version",
+   "seconds": "",
+   "voice": "",
+   "voice_match": "",
+   "approval": "waiting",
+   "utm_link": "?utm_source=meta_or_linkedin&utm_campaign=bb_nuernberg_b1&utm_content=B1-04-CAR",
+   "targeting": "LinkedIn: company list (Brodos AG) + job functions HR, Administration, Management; Meta: Nürnberg + 25 km, interests HR / office management",
+   "why_this_angle": "It is the largest site on the list at about 400 people with no canteen stated, so a canteen alternative without its own kitchen is most relevant here.",
+   "made_at": "2026-12-29 23:23",
+   "made_with": "Claude design, first draft (not checked)"
+  },
+  {
+   "creative_id": "B1-04-VID",
+   "batch": "1",
+   "city": "Nürnberg",
+   "brief_id": "B1-04",
+   "lead_id": "nuernberg:brodos.com",
+   "target_company": "Brodos AG",
+   "persona": "Geschäftsführung eines Handelsunternehmens für Technik und Elektronik, rund 400 Leute vor Ort, hybrides Arbeiten, mehrere offene Stellen",
+   "angle_id": "A05",
+   "angle": "Der Raum, der Kantine werden wollte",
+   "character": "Ein leerer Besprechungsraum mit großen Fenstern als Augen, der von einer Kantine träumt",
+   "hook": "Darf ich eure Kantine werden?",
+   "hook_english": "May I please be your canteen?",
+   "format": "video",
+   "file": "output/creatives/nuernberg_batch_1/B1-04-VID_der-raum-der-kantine-werden-wollte.mp4",
+   "post_text": "Ein Besprechungsraum bewirbt sich als Kantine. Eigene Küche: keine. Chancen: überraschend gut. Für Nürnberg suchen wir die ersten Teams. Holt euch ein kostenloses Probeessen.",
+   "cta": "Kostenloses Probeessen",
+   "all_text": "Darf ich bitte eure Kantine werden? | Mir fehlen Küche, Personal und Platz. | Bella und Bona kocht jeden Morgen in eigenen Küchen. Ich brauche keine. | Seid ihr die Ersten beim Probeessen?",
+   "facts_used": "Jeden Morgen in eigenen Küchen frisch gekocht und in Mehrwegschalen ins Büro geliefert | Keine eigene Küche nötig",
+   "quality_check": "needs human review",
+   "check_notes": "interrupted on purpose: the files are a first draft in the new design and were not checked; texts in this row are from the earlier version",
+   "seconds": 12.7,
+   "voice": "macOS Anna (backup)",
+   "voice_match": "",
+   "approval": "waiting",
+   "utm_link": "?utm_source=meta_or_linkedin&utm_campaign=bb_nuernberg_b1&utm_content=B1-04-VID",
+   "targeting": "LinkedIn: company list (Brodos AG) + job functions HR, Administration, Management; Meta: Nürnberg + 25 km, interests HR / office management",
+   "why_this_angle": "It is the largest site on the list at about 400 people with no canteen stated, so a canteen alternative without its own kitchen is most relevant here.",
+   "made_at": "2026-12-29 23:23",
+   "made_with": "Claude design, first draft (not checked)"
+  }
+ ]
+}

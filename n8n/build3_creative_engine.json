@@ -1,0 +1,1366 @@
+{
+ "id": "bbBuild300000001",
+ "name": "Build 3 - Creative engine: brief in, creatives out, test, next batch",
+ "nodes": [
+  {
+   "id": "step-note-1",
+   "name": "Step note 1",
+   "type": "n8n-nodes-base.stickyNote",
+   "typeVersion": 1,
+   "position": [
+    -60,
+    -180
+   ],
+   "parameters": {
+    "content": "## 1. Brief in\nPick the city and what to make:\n- **30 creatives**: one brief per Top-10 company from Build 1\n- **One brief**: type persona, angle, hook and format yourself\n- **Next batch**: the briefs Claude wrote from the test results\n- **Test the approved creatives**: skip making, go straight to step 5\n\nThe three tabs are created in the CRM sheet if they are missing.",
+    "width": 700,
+    "height": 480,
+    "color": 7
+   }
+  },
+  {
+   "id": "step-note-2",
+   "name": "Step note 2",
+   "type": "n8n-nodes-base.stickyNote",
+   "typeVersion": 1,
+   "position": [
+    660,
+    -180
+   ],
+   "parameters": {
+    "content": "## 2. Briefs from Build 1\nReads the Top 10 from the tab **Leads** (same rule as Build 2). Claude gives every company one of the 10 angles in `angles.yaml` (character, scenario, storytelling, hook) and writes the persona and hook. Each angle is used once. The company name is only for LinkedIn targeting, never in the ad.",
+    "width": 1040,
+    "height": 480,
+    "color": 4
+   }
+  },
+  {
+   "id": "start-build-3",
+   "name": "Start Build 3",
+   "type": "n8n-nodes-base.formTrigger",
+   "typeVersion": 2.2,
+   "position": [
+    0,
+    60
+   ],
+   "parameters": {
+    "formTitle": "Bella&Bona: Build 3, creative engine",
+    "formDescription": "Brief in, finished ads out: static image, carousel and 15-second video. Nothing is published or sent.",
+    "formFields": {
+     "values": [
+      {
+       "fieldLabel": "City",
+       "fieldType": "dropdown",
+       "fieldOptions": {
+        "values": [
+         {
+          "option": "Nürnberg"
+         },
+         {
+          "option": "Leipzig"
+         },
+         {
+          "option": "Other city"
+         }
+        ]
+       },
+       "requiredField": true
+      },
+      {
+       "fieldLabel": "What to make",
+       "fieldType": "dropdown",
+       "fieldOptions": {
+        "values": [
+         {
+          "option": "30 creatives: Top 10 companies x 3 formats"
+         },
+         {
+          "option": "One brief (fill in the fields below)"
+         },
+         {
+          "option": "Next batch from the test results"
+         },
+         {
+          "option": "Test the approved creatives and plan the next batch"
+         }
+        ]
+       },
+       "requiredField": true
+      },
+      {
+       "fieldLabel": "Batch number",
+       "placeholder": "1 for the first batch, 2 for the next batch",
+       "fieldType": "number"
+      },
+      {
+       "fieldLabel": "Other city",
+       "placeholder": "only if you chose Other city; run Build 1 for it first"
+      },
+      {
+       "fieldLabel": "Persona",
+       "placeholder": "One brief only, e.g. Office Managerin in einer Kanzlei mit 60 Leuten"
+      },
+      {
+       "fieldLabel": "Angle",
+       "placeholder": "One brief only, e.g. Der Drucker, der um zwölf Hunger hat"
+      },
+      {
+       "fieldLabel": "Hook",
+       "placeholder": "One brief only, e.g. Ich drucke. Ihr hungert."
+      },
+      {
+       "fieldLabel": "Format",
+       "fieldType": "dropdown",
+       "fieldOptions": {
+        "values": [
+         {
+          "option": "All three"
+         },
+         {
+          "option": "Image"
+         },
+         {
+          "option": "Carousel"
+         },
+         {
+          "option": "Video"
+         }
+        ]
+       }
+      }
+     ]
+    },
+    "options": {}
+   },
+   "webhookId": "bb-creatives"
+  },
+  {
+   "id": "tab-creatives",
+   "name": "Tab Creatives",
+   "type": "n8n-nodes-base.googleSheets",
+   "typeVersion": 4.5,
+   "position": [
+    220,
+    60
+   ],
+   "parameters": {
+    "resource": "sheet",
+    "operation": "create",
+    "documentId": {
+     "__rl": true,
+     "mode": "id",
+     "value": "1RHSIYCmK0Vsz-V86mjilx9Box4-56Vho5o7YCXP9iyQ"
+    },
+    "title": "Creatives",
+    "options": {}
+   },
+   "credentials": {
+    "googleSheetsOAuth2Api": {
+     "id": "hohkEhKiMxEQJCSi",
+     "name": "Google Sheets account"
+    }
+   },
+   "onError": "continueRegularOutput",
+   "executeOnce": true,
+   "alwaysOutputData": true
+  },
+  {
+   "id": "tab-creative_tests",
+   "name": "Tab Creative_Tests",
+   "type": "n8n-nodes-base.googleSheets",
+   "typeVersion": 4.5,
+   "position": [
+    360,
+    60
+   ],
+   "parameters": {
+    "resource": "sheet",
+    "operation": "create",
+    "documentId": {
+     "__rl": true,
+     "mode": "id",
+     "value": "1RHSIYCmK0Vsz-V86mjilx9Box4-56Vho5o7YCXP9iyQ"
+    },
+    "title": "Creative_Tests",
+    "options": {}
+   },
+   "credentials": {
+    "googleSheetsOAuth2Api": {
+     "id": "hohkEhKiMxEQJCSi",
+     "name": "Google Sheets account"
+    }
+   },
+   "onError": "continueRegularOutput",
+   "executeOnce": true,
+   "alwaysOutputData": true
+  },
+  {
+   "id": "tab-next_briefs",
+   "name": "Tab Next_Briefs",
+   "type": "n8n-nodes-base.googleSheets",
+   "typeVersion": 4.5,
+   "position": [
+    500,
+    60
+   ],
+   "parameters": {
+    "resource": "sheet",
+    "operation": "create",
+    "documentId": {
+     "__rl": true,
+     "mode": "id",
+     "value": "1RHSIYCmK0Vsz-V86mjilx9Box4-56Vho5o7YCXP9iyQ"
+    },
+    "title": "Next_Briefs",
+    "options": {}
+   },
+   "credentials": {
+    "googleSheetsOAuth2Api": {
+     "id": "hohkEhKiMxEQJCSi",
+     "name": "Google Sheets account"
+    }
+   },
+   "onError": "continueRegularOutput",
+   "executeOnce": true,
+   "alwaysOutputData": true
+  },
+  {
+   "id": "only-test",
+   "name": "Only test?",
+   "type": "n8n-nodes-base.if",
+   "typeVersion": 2.2,
+   "position": [
+    700,
+    260
+   ],
+   "parameters": {
+    "conditions": {
+     "options": {
+      "caseSensitive": true,
+      "leftValue": "",
+      "typeValidation": "strict",
+      "version": 2
+     },
+     "conditions": [
+      {
+       "id": "1",
+       "leftValue": "={{ $('Start Build 3').first().json['What to make'] }}",
+       "rightValue": "Test the approved creatives and plan the next batch",
+       "operator": {
+        "type": "string",
+        "operation": "equals"
+       }
+      }
+     ],
+     "combinator": "and"
+    },
+    "options": {}
+   }
+  },
+  {
+   "id": "one-brief",
+   "name": "One brief?",
+   "type": "n8n-nodes-base.if",
+   "typeVersion": 2.2,
+   "position": [
+    700,
+    60
+   ],
+   "parameters": {
+    "conditions": {
+     "options": {
+      "caseSensitive": true,
+      "leftValue": "",
+      "typeValidation": "strict",
+      "version": 2
+     },
+     "conditions": [
+      {
+       "id": "1",
+       "leftValue": "={{ $('Start Build 3').first().json['What to make'] }}",
+       "rightValue": "One brief (fill in the fields below)",
+       "operator": {
+        "type": "string",
+        "operation": "equals"
+       }
+      }
+     ],
+     "combinator": "and"
+    },
+    "options": {}
+   }
+  },
+  {
+   "id": "next-batch",
+   "name": "Next batch?",
+   "type": "n8n-nodes-base.if",
+   "typeVersion": 2.2,
+   "position": [
+    880,
+    140
+   ],
+   "parameters": {
+    "conditions": {
+     "options": {
+      "caseSensitive": true,
+      "leftValue": "",
+      "typeValidation": "strict",
+      "version": 2
+     },
+     "conditions": [
+      {
+       "id": "1",
+       "leftValue": "={{ $('Start Build 3').first().json['What to make'] }}",
+       "rightValue": "Next batch from the test results",
+       "operator": {
+        "type": "string",
+        "operation": "equals"
+       }
+      }
+     ],
+     "combinator": "and"
+    },
+    "options": {}
+   }
+  },
+  {
+   "id": "read-leads",
+   "name": "Read leads",
+   "type": "n8n-nodes-base.googleSheets",
+   "typeVersion": 4.5,
+   "position": [
+    1060,
+    220
+   ],
+   "parameters": {
+    "operation": "read",
+    "documentId": {
+     "__rl": true,
+     "mode": "id",
+     "value": "1RHSIYCmK0Vsz-V86mjilx9Box4-56Vho5o7YCXP9iyQ"
+    },
+    "sheetName": {
+     "__rl": true,
+     "mode": "name",
+     "value": "Leads"
+    },
+    "options": {}
+   },
+   "credentials": {
+    "googleSheetsOAuth2Api": {
+     "id": "hohkEhKiMxEQJCSi",
+     "name": "Google Sheets account"
+    }
+   },
+   "executeOnce": true
+  },
+  {
+   "id": "top-10",
+   "name": "Top 10",
+   "type": "n8n-nodes-base.code",
+   "typeVersion": 2,
+   "position": [
+    1240,
+    220
+   ],
+   "parameters": {
+    "jsCode": "// Best 10 companies of the chosen city, straight from the Leads tab (same rule as Build 2)\nconst form = { ...$('Start Build 3').first().json };\nif (form.City === 'Other city') form.City = form['Other city'];\nconst names = { nuremberg: 'nürnberg', munich: 'münchen', cologne: 'köln' };\nconst plain = s => String(s || '').trim().toLowerCase().normalize('NFD').replace(/[\\u0300-\\u036f]/g, '').replace(/([aou])e/g, '$1');\nconst city = plain(names[plain(form.City)] || form.City);\nconst score = l => Number(String(l.score).replace(',', '.')) || 0;\nconst leads = $input.all().map(i => i.json)\n  .filter(l => l.lead_id && plain(l.city) === city && ['yes', 'likely'].includes(l.fit))\n  .sort((a, b) => (b.fit === 'yes') - (a.fit === 'yes') || score(b) - score(a)).slice(0, 10)\n  .map(({ contact_name, ...rest }) => rest);   // contact names stay in the CRM\nif (!leads.length) throw new Error('No companies for this city in the Leads tab. Run Build 1 for it first.');\nreturn [{ json: { leads } }];"
+   }
+  },
+  {
+   "id": "claude-one-brief-per-company",
+   "name": "Claude: one brief per company",
+   "type": "n8n-nodes-base.httpRequest",
+   "typeVersion": 4.2,
+   "position": [
+    1420,
+    220
+   ],
+   "parameters": {
+    "method": "POST",
+    "url": "http://127.0.0.1:8765/creative/briefs",
+    "sendBody": true,
+    "specifyBody": "json",
+    "jsonBody": "={{ JSON.stringify({ leads: $json.leads, city: ($('Start Build 3').first().json.City === 'Other city' ? $('Start Build 3').first().json['Other city'] : $('Start Build 3').first().json.City), batch: (Number($('Start Build 3').first().json['Batch number']) || 1) }) }}",
+    "options": {
+     "timeout": 600000
+    }
+   }
+  },
+  {
+   "id": "saved-briefs-of-the-next-batch",
+   "name": "Saved briefs of the next batch",
+   "type": "n8n-nodes-base.httpRequest",
+   "typeVersion": 4.2,
+   "position": [
+    1420,
+    60
+   ],
+   "parameters": {
+    "method": "POST",
+    "url": "http://127.0.0.1:8765/creative/briefs",
+    "sendBody": true,
+    "specifyBody": "json",
+    "jsonBody": "={{ JSON.stringify({ source: 'saved', city: ($('Start Build 3').first().json.City === 'Other city' ? $('Start Build 3').first().json['Other city'] : $('Start Build 3').first().json.City), batch: (Number($('Start Build 3').first().json['Batch number']) || 1) }) }}",
+    "options": {
+     "timeout": 60000
+    }
+   }
+  },
+  {
+   "id": "one-brief-each",
+   "name": "One brief each",
+   "type": "n8n-nodes-base.splitOut",
+   "typeVersion": 1,
+   "position": [
+    1620,
+    140
+   ],
+   "parameters": {
+    "fieldToSplitOut": "briefs",
+    "options": {}
+   }
+  },
+  {
+   "id": "step-note-3",
+   "name": "Step note 3",
+   "type": "n8n-nodes-base.stickyNote",
+   "typeVersion": 1,
+   "position": [
+    1720,
+    -180
+   ],
+   "parameters": {
+    "content": "## 3. Pipeline: brief in, creatives out\nOne brief at a time. **Claude** writes one story in 3 formats, **Python rules** check it (no reviews, customers, superlatives, delivery claims, Sie-form, lengths). **Claude** also designs the graphics: flat vector art (SVG) with the same character in every ad, a fixed template adds text, logo and button. **Chrome** renders image and carousel (PNG + PDF) and records the silent 15-second video frame by frame (animated text and graphics), **FFmpeg** encodes it.\nNo picture model, no voice, no extra account: the only limit is the Claude plan. Column `made_with` says how each ad was made.\n**Quality check:** Claude looks at the finished ads. Bad text is rewritten, bad graphics are redrawn, then checked once more (up to 3 rounds). About 4 to 7 minutes per brief.",
+    "width": 1560,
+    "height": 480,
+    "color": 5
+   }
+  },
+  {
+   "id": "one-brief-at-a-time",
+   "name": "One brief at a time",
+   "type": "n8n-nodes-base.splitInBatches",
+   "typeVersion": 3,
+   "position": [
+    1820,
+    140
+   ],
+   "parameters": {
+    "options": {}
+   }
+  },
+  {
+   "id": "python-claude-make-the-creatives",
+   "name": "Python + Claude: make the creatives",
+   "type": "n8n-nodes-base.httpRequest",
+   "typeVersion": 4.2,
+   "position": [
+    2040,
+    240
+   ],
+   "parameters": {
+    "method": "POST",
+    "url": "http://127.0.0.1:8765/creative/make",
+    "sendBody": true,
+    "specifyBody": "json",
+    "jsonBody": "={{ JSON.stringify({ brief: $json, city: ($('Start Build 3').first().json.City === 'Other city' ? $('Start Build 3').first().json['Other city'] : $('Start Build 3').first().json.City) }) }}",
+    "options": {
+     "timeout": 1500000
+    }
+   }
+  },
+  {
+   "id": "python-claude-make-one-brief",
+   "name": "Python + Claude: make one brief",
+   "type": "n8n-nodes-base.httpRequest",
+   "typeVersion": 4.2,
+   "position": [
+    1840,
+    -40
+   ],
+   "parameters": {
+    "method": "POST",
+    "url": "http://127.0.0.1:8765/creative/one",
+    "sendBody": true,
+    "specifyBody": "json",
+    "jsonBody": "={{ JSON.stringify({ city: ($('Start Build 3').first().json.City === 'Other city' ? $('Start Build 3').first().json['Other city'] : $('Start Build 3').first().json.City), form: { persona: $('Start Build 3').first().json.Persona, angle: $('Start Build 3').first().json.Angle, hook: $('Start Build 3').first().json.Hook, format: $('Start Build 3').first().json.Format || 'All three' } }) }}",
+    "options": {
+     "timeout": 1500000
+    }
+   }
+  },
+  {
+   "id": "one-row-per-creative",
+   "name": "One row per creative",
+   "type": "n8n-nodes-base.splitOut",
+   "typeVersion": 1,
+   "position": [
+    2260,
+    60
+   ],
+   "parameters": {
+    "fieldToSplitOut": "creatives",
+    "options": {}
+   }
+  },
+  {
+   "id": "one-row-per-creative-one-brief",
+   "name": "One row per creative (one brief)",
+   "type": "n8n-nodes-base.splitOut",
+   "typeVersion": 1,
+   "position": [
+    2260,
+    -80
+   ],
+   "parameters": {
+    "fieldToSplitOut": "creatives",
+    "options": {}
+   }
+  },
+  {
+   "id": "google-sheets-save-one-brief",
+   "name": "Google Sheets: save one brief",
+   "type": "n8n-nodes-base.googleSheets",
+   "typeVersion": 4.5,
+   "position": [
+    2460,
+    -80
+   ],
+   "parameters": {
+    "operation": "appendOrUpdate",
+    "documentId": {
+     "__rl": true,
+     "mode": "id",
+     "value": "1RHSIYCmK0Vsz-V86mjilx9Box4-56Vho5o7YCXP9iyQ"
+    },
+    "sheetName": {
+     "__rl": true,
+     "mode": "name",
+     "value": "Creatives"
+    },
+    "columns": {
+     "mappingMode": "autoMapInputData",
+     "value": {},
+     "matchingColumns": [
+      "creative_id"
+     ],
+     "schema": []
+    },
+    "options": {}
+   },
+   "credentials": {
+    "googleSheetsOAuth2Api": {
+     "id": "hohkEhKiMxEQJCSi",
+     "name": "Google Sheets account"
+    }
+   }
+  },
+  {
+   "id": "google-sheets-save-creatives",
+   "name": "Google Sheets: save creatives",
+   "type": "n8n-nodes-base.googleSheets",
+   "typeVersion": 4.5,
+   "position": [
+    2460,
+    60
+   ],
+   "parameters": {
+    "operation": "appendOrUpdate",
+    "documentId": {
+     "__rl": true,
+     "mode": "id",
+     "value": "1RHSIYCmK0Vsz-V86mjilx9Box4-56Vho5o7YCXP9iyQ"
+    },
+    "sheetName": {
+     "__rl": true,
+     "mode": "name",
+     "value": "Creatives"
+    },
+    "columns": {
+     "mappingMode": "autoMapInputData",
+     "value": {},
+     "matchingColumns": [
+      "creative_id"
+     ],
+     "schema": []
+    },
+    "options": {}
+   },
+   "credentials": {
+    "googleSheetsOAuth2Api": {
+     "id": "hohkEhKiMxEQJCSi",
+     "name": "Google Sheets account"
+    }
+   }
+  },
+  {
+   "id": "python-folder-creatives-csv-index-html",
+   "name": "Python: folder, creatives.csv, index.html",
+   "type": "n8n-nodes-base.httpRequest",
+   "typeVersion": 4.2,
+   "position": [
+    2660,
+    60
+   ],
+   "parameters": {
+    "method": "POST",
+    "url": "http://127.0.0.1:8765/creative/finish",
+    "sendBody": true,
+    "specifyBody": "json",
+    "jsonBody": "={{ JSON.stringify({ city: ($('Start Build 3').first().json.City === 'Other city' ? $('Start Build 3').first().json['Other city'] : $('Start Build 3').first().json.City), batch: (Number($('Start Build 3').first().json['Batch number']) || 1) }) }}",
+    "options": {
+     "timeout": 60000
+    }
+   },
+   "executeOnce": true
+  },
+  {
+   "id": "alert-row",
+   "name": "Alert row",
+   "type": "n8n-nodes-base.code",
+   "typeVersion": 2,
+   "position": [
+    2860,
+    60
+   ],
+   "parameters": {
+    "jsCode": "// One row in Alerts: Zapier sees it and emails me that the batch is ready for approval\nconst s = $json;\nreturn [{ json: { lead_id: `creatives:${($('Start Build 3').first().json.City === 'Other city' ? $('Start Build 3').first().json['Other city'] : $('Start Build 3').first().json.City)}:batch${(Number($('Start Build 3').first().json['Batch number']) || 1)}`, city: ($('Start Build 3').first().json.City === 'Other city' ? $('Start Build 3').first().json['Other city'] : $('Start Build 3').first().json.City),\n  company: `Build 3: ${s.count} creatives ready for approval (${s.angles} angles, ${s.formats.join(', ')}; ${s.passed} passed the check, ${s.review} need a look)`,\n  notes: `Folder: ${s.folder} (open index.html). Approve in the tab Creatives, then open: ${$execution.resumeFormUrl}`, status: 'waiting for approval' } }];"
+   }
+  },
+  {
+   "id": "zapier-batch-ready-alert",
+   "name": "Zapier: batch ready alert",
+   "type": "n8n-nodes-base.googleSheets",
+   "typeVersion": 4.5,
+   "position": [
+    3060,
+    60
+   ],
+   "parameters": {
+    "operation": "appendOrUpdate",
+    "documentId": {
+     "__rl": true,
+     "mode": "id",
+     "value": "1RHSIYCmK0Vsz-V86mjilx9Box4-56Vho5o7YCXP9iyQ"
+    },
+    "sheetName": {
+     "__rl": true,
+     "mode": "name",
+     "value": "Alerts"
+    },
+    "columns": {
+     "mappingMode": "autoMapInputData",
+     "value": {},
+     "matchingColumns": [
+      "lead_id"
+     ],
+     "schema": []
+    },
+    "options": {}
+   },
+   "credentials": {
+    "googleSheetsOAuth2Api": {
+     "id": "hohkEhKiMxEQJCSi",
+     "name": "Google Sheets account"
+    }
+   }
+  },
+  {
+   "id": "step-note-4",
+   "name": "Step note 4",
+   "type": "n8n-nodes-base.stickyNote",
+   "typeVersion": 1,
+   "position": [
+    -60,
+    440
+   ],
+   "parameters": {
+    "content": "## 4. STOP: human approval\nThe run waits here. Open the folder `output/creatives/...` (index.html shows all ads with angle, persona and hook) and the tab **Creatives**. Set **approval** to `approved` or `rejected`. Only approved ads go into the test. Nothing is uploaded to Meta or LinkedIn.",
+    "width": 700,
+    "height": 560,
+    "color": 2
+   }
+  },
+  {
+   "id": "step-note-5",
+   "name": "Step note 5",
+   "type": "n8n-nodes-base.stickyNote",
+   "typeVersion": 1,
+   "position": [
+    660,
+    440
+   ],
+   "parameters": {
+    "content": "## 5. Test (results are MOCKED)\nPlan: every approved ad gets the same small budget, Meta for image and video, LinkedIn for the carousel (PDF document ad), targeted at the Top-10 companies and the region. The landing link carries `utm_content = creative_id`, so every lead in the CRM (Build 4 form) belongs to one ad.\n**Winner = lowest cost per qualified lead per angle**, because a single ad gets too few leads to judge. Top 3 angles: scale. Bottom 3: stop.\nHere the numbers are made up and marked `MOCK`; real ones would come from the ad accounts and the CRM.",
+    "width": 1500,
+    "height": 560,
+    "color": 6
+   }
+  },
+  {
+   "id": "step-note-6",
+   "name": "Step note 6",
+   "type": "n8n-nodes-base.stickyNote",
+   "typeVersion": 1,
+   "position": [
+    2180,
+    440
+   ],
+   "parameters": {
+    "content": "## 6. Winners feed the next batch\nClaude reads the ranking and the winning ads and writes 10 new briefs: **7 variations of the 3 winners** (one change each: new hook, character, scenario or story form) and **3 brand-new angles** to keep exploring. They go to the tab **Next_Briefs**. Start this form again with **Next batch** and batch number 2.",
+    "width": 1000,
+    "height": 560,
+    "color": 3
+   }
+  },
+  {
+   "id": "your-approval",
+   "name": "Your approval",
+   "type": "n8n-nodes-base.wait",
+   "typeVersion": 1.1,
+   "position": [
+    140,
+    680
+   ],
+   "parameters": {
+    "resume": "form",
+    "formTitle": "Your approval of the creatives",
+    "formDescription": "1. Open the batch folder in output/creatives (for example nuernberg_batch_1) and its index.html, and look at every ad.\n2. In the tab Creatives, set approval to approved or rejected.\n3. Choose below.",
+    "formFields": {
+     "values": [
+      {
+       "fieldLabel": "Decision",
+       "fieldType": "dropdown",
+       "fieldOptions": {
+        "values": [
+         {
+          "option": "Test the approved creatives (mocked results)"
+         },
+         {
+          "option": "Stop here"
+         }
+        ]
+       },
+       "requiredField": true
+      }
+     ]
+    },
+    "responseMode": "onReceived",
+    "options": {}
+   },
+   "webhookId": "bb-creative-approval"
+  },
+  {
+   "id": "read-creatives",
+   "name": "Read creatives",
+   "type": "n8n-nodes-base.googleSheets",
+   "typeVersion": 4.5,
+   "position": [
+    380,
+    680
+   ],
+   "parameters": {
+    "operation": "read",
+    "documentId": {
+     "__rl": true,
+     "mode": "id",
+     "value": "1RHSIYCmK0Vsz-V86mjilx9Box4-56Vho5o7YCXP9iyQ"
+    },
+    "sheetName": {
+     "__rl": true,
+     "mode": "name",
+     "value": "Creatives"
+    },
+    "options": {}
+   },
+   "credentials": {
+    "googleSheetsOAuth2Api": {
+     "id": "hohkEhKiMxEQJCSi",
+     "name": "Google Sheets account"
+    }
+   },
+   "executeOnce": true
+  },
+  {
+   "id": "approved-only",
+   "name": "Approved only",
+   "type": "n8n-nodes-base.code",
+   "typeVersion": 2,
+   "position": [
+    600,
+    680
+   ],
+   "parameters": {
+    "jsCode": "if ($('Your approval').isExecuted && $('Your approval').first().json.Decision === 'Stop here') return [];\nconst batch = String((Number($('Start Build 3').first().json['Batch number']) || 1));\nconst only = $input.all().map(i => i.json).filter(r => String(r.batch) === batch && String(r.city) === ($('Start Build 3').first().json.City === 'Other city' ? $('Start Build 3').first().json['Other city'] : $('Start Build 3').first().json.City) && String(r.approval).trim().toLowerCase() === 'approved').map(r => r.creative_id);\nif (!only.length) throw new Error('No approved creatives in this batch. Set approval to approved in the tab Creatives, then run again.');\nreturn [{ json: { city: ($('Start Build 3').first().json.City === 'Other city' ? $('Start Build 3').first().json['Other city'] : $('Start Build 3').first().json.City), batch: Number(batch), only, budget: 100 } }];"
+   }
+  },
+  {
+   "id": "python-test-results-mock-and-ranking",
+   "name": "Python: test results (MOCK) and ranking",
+   "type": "n8n-nodes-base.httpRequest",
+   "typeVersion": 4.2,
+   "position": [
+    820,
+    680
+   ],
+   "parameters": {
+    "method": "POST",
+    "url": "http://127.0.0.1:8765/creative/test",
+    "sendBody": true,
+    "specifyBody": "json",
+    "jsonBody": "={{ JSON.stringify($json) }}",
+    "options": {
+     "timeout": 60000
+    }
+   }
+  },
+  {
+   "id": "results-per-creative",
+   "name": "Results per creative",
+   "type": "n8n-nodes-base.code",
+   "typeVersion": 2,
+   "position": [
+    1040,
+    580
+   ],
+   "parameters": {
+    "jsCode": "// Results go next to each creative in the tab Creatives (as plain text, so Google Sheets cannot turn them into dates)\nconst t = v => v === '' || v === null || v === undefined ? '' : String(v);\nreturn $json.creatives.map(c => ({ json: { creative_id: c.creative_id, test_data: c.data, test_channel: c.channel, test_spend_eur: t(c.spend_eur), test_impressions: t(c.impressions),\n  test_clicks: t(c.clicks), test_ctr_pct: t(c.ctr_pct), test_leads: t(c.leads), test_qualified_leads: t(c.qualified_leads), test_cost_per_qualified_eur: t(c.cost_per_qualified_eur) } }));"
+   }
+  },
+  {
+   "id": "google-sheets-results-to-creatives",
+   "name": "Google Sheets: results to Creatives",
+   "type": "n8n-nodes-base.googleSheets",
+   "typeVersion": 4.5,
+   "position": [
+    1260,
+    580
+   ],
+   "parameters": {
+    "operation": "update",
+    "documentId": {
+     "__rl": true,
+     "mode": "id",
+     "value": "1RHSIYCmK0Vsz-V86mjilx9Box4-56Vho5o7YCXP9iyQ"
+    },
+    "sheetName": {
+     "__rl": true,
+     "mode": "name",
+     "value": "Creatives"
+    },
+    "columns": {
+     "mappingMode": "autoMapInputData",
+     "value": {},
+     "matchingColumns": [
+      "creative_id"
+     ],
+     "schema": []
+    },
+    "options": {
+     "cellFormat": "RAW"
+    }
+   },
+   "credentials": {
+    "googleSheetsOAuth2Api": {
+     "id": "hohkEhKiMxEQJCSi",
+     "name": "Google Sheets account"
+    }
+   }
+  },
+  {
+   "id": "ranking-per-angle",
+   "name": "Ranking per angle",
+   "type": "n8n-nodes-base.code",
+   "typeVersion": 2,
+   "position": [
+    1040,
+    780
+   ],
+   "parameters": {
+    "jsCode": "// One row per angle and batch in the tab Creative_Tests\nreturn $json.angles.map(a => ({ json: { test_id: `${($('Start Build 3').first().json.City === 'Other city' ? $('Start Build 3').first().json['Other city'] : $('Start Build 3').first().json.City)}-b${(Number($('Start Build 3').first().json['Batch number']) || 1)}-${a.angle_id}`, city: ($('Start Build 3').first().json.City === 'Other city' ? $('Start Build 3').first().json['Other city'] : $('Start Build 3').first().json.City), batch: (Number($('Start Build 3').first().json['Batch number']) || 1), ...a } }));"
+   }
+  },
+  {
+   "id": "google-sheets-save-ranking",
+   "name": "Google Sheets: save ranking",
+   "type": "n8n-nodes-base.googleSheets",
+   "typeVersion": 4.5,
+   "position": [
+    1260,
+    780
+   ],
+   "parameters": {
+    "operation": "appendOrUpdate",
+    "documentId": {
+     "__rl": true,
+     "mode": "id",
+     "value": "1RHSIYCmK0Vsz-V86mjilx9Box4-56Vho5o7YCXP9iyQ"
+    },
+    "sheetName": {
+     "__rl": true,
+     "mode": "name",
+     "value": "Creative_Tests"
+    },
+    "columns": {
+     "mappingMode": "autoMapInputData",
+     "value": {},
+     "matchingColumns": [
+      "test_id"
+     ],
+     "schema": []
+    },
+    "options": {}
+   },
+   "credentials": {
+    "googleSheetsOAuth2Api": {
+     "id": "hohkEhKiMxEQJCSi",
+     "name": "Google Sheets account"
+    }
+   }
+  },
+  {
+   "id": "claude-next-batch-from-the-winners",
+   "name": "Claude: next batch from the winners",
+   "type": "n8n-nodes-base.httpRequest",
+   "typeVersion": 4.2,
+   "position": [
+    2280,
+    680
+   ],
+   "parameters": {
+    "method": "POST",
+    "url": "http://127.0.0.1:8765/creative/next",
+    "sendBody": true,
+    "specifyBody": "json",
+    "jsonBody": "={{ JSON.stringify({ city: ($('Start Build 3').first().json.City === 'Other city' ? $('Start Build 3').first().json['Other city'] : $('Start Build 3').first().json.City), batch: (Number($('Start Build 3').first().json['Batch number']) || 1) }) }}",
+    "options": {
+     "timeout": 600000
+    }
+   },
+   "executeOnce": true
+  },
+  {
+   "id": "one-next-brief-each",
+   "name": "One next brief each",
+   "type": "n8n-nodes-base.splitOut",
+   "typeVersion": 1,
+   "position": [
+    2500,
+    680
+   ],
+   "parameters": {
+    "fieldToSplitOut": "briefs",
+    "options": {}
+   }
+  },
+  {
+   "id": "google-sheets-save-next-briefs",
+   "name": "Google Sheets: save next briefs",
+   "type": "n8n-nodes-base.googleSheets",
+   "typeVersion": 4.5,
+   "position": [
+    2720,
+    680
+   ],
+   "parameters": {
+    "operation": "appendOrUpdate",
+    "documentId": {
+     "__rl": true,
+     "mode": "id",
+     "value": "1RHSIYCmK0Vsz-V86mjilx9Box4-56Vho5o7YCXP9iyQ"
+    },
+    "sheetName": {
+     "__rl": true,
+     "mode": "name",
+     "value": "Next_Briefs"
+    },
+    "columns": {
+     "mappingMode": "autoMapInputData",
+     "value": {},
+     "matchingColumns": [
+      "brief_id"
+     ],
+     "schema": []
+    },
+    "options": {}
+   },
+   "credentials": {
+    "googleSheetsOAuth2Api": {
+     "id": "hohkEhKiMxEQJCSi",
+     "name": "Google Sheets account"
+    }
+   }
+  }
+ ],
+ "connections": {
+  "Start Build 3": {
+   "main": [
+    [
+     {
+      "node": "Tab Creatives",
+      "type": "main",
+      "index": 0
+     }
+    ]
+   ]
+  },
+  "Tab Creatives": {
+   "main": [
+    [
+     {
+      "node": "Tab Creative_Tests",
+      "type": "main",
+      "index": 0
+     }
+    ]
+   ]
+  },
+  "Tab Creative_Tests": {
+   "main": [
+    [
+     {
+      "node": "Tab Next_Briefs",
+      "type": "main",
+      "index": 0
+     }
+    ]
+   ]
+  },
+  "Tab Next_Briefs": {
+   "main": [
+    [
+     {
+      "node": "Only test?",
+      "type": "main",
+      "index": 0
+     }
+    ]
+   ]
+  },
+  "Only test?": {
+   "main": [
+    [
+     {
+      "node": "Read creatives",
+      "type": "main",
+      "index": 0
+     }
+    ],
+    [
+     {
+      "node": "One brief?",
+      "type": "main",
+      "index": 0
+     }
+    ]
+   ]
+  },
+  "One brief?": {
+   "main": [
+    [
+     {
+      "node": "Python + Claude: make one brief",
+      "type": "main",
+      "index": 0
+     }
+    ],
+    [
+     {
+      "node": "Next batch?",
+      "type": "main",
+      "index": 0
+     }
+    ]
+   ]
+  },
+  "Next batch?": {
+   "main": [
+    [
+     {
+      "node": "Saved briefs of the next batch",
+      "type": "main",
+      "index": 0
+     }
+    ],
+    [
+     {
+      "node": "Read leads",
+      "type": "main",
+      "index": 0
+     }
+    ]
+   ]
+  },
+  "Read leads": {
+   "main": [
+    [
+     {
+      "node": "Top 10",
+      "type": "main",
+      "index": 0
+     }
+    ]
+   ]
+  },
+  "Top 10": {
+   "main": [
+    [
+     {
+      "node": "Claude: one brief per company",
+      "type": "main",
+      "index": 0
+     }
+    ]
+   ]
+  },
+  "Claude: one brief per company": {
+   "main": [
+    [
+     {
+      "node": "One brief each",
+      "type": "main",
+      "index": 0
+     }
+    ]
+   ]
+  },
+  "Saved briefs of the next batch": {
+   "main": [
+    [
+     {
+      "node": "One brief each",
+      "type": "main",
+      "index": 0
+     }
+    ]
+   ]
+  },
+  "One brief each": {
+   "main": [
+    [
+     {
+      "node": "One brief at a time",
+      "type": "main",
+      "index": 0
+     }
+    ]
+   ]
+  },
+  "One brief at a time": {
+   "main": [
+    [
+     {
+      "node": "One row per creative",
+      "type": "main",
+      "index": 0
+     }
+    ],
+    [
+     {
+      "node": "Python + Claude: make the creatives",
+      "type": "main",
+      "index": 0
+     }
+    ]
+   ]
+  },
+  "Python + Claude: make the creatives": {
+   "main": [
+    [
+     {
+      "node": "One brief at a time",
+      "type": "main",
+      "index": 0
+     }
+    ]
+   ]
+  },
+  "Python + Claude: make one brief": {
+   "main": [
+    [
+     {
+      "node": "One row per creative (one brief)",
+      "type": "main",
+      "index": 0
+     }
+    ]
+   ]
+  },
+  "One row per creative (one brief)": {
+   "main": [
+    [
+     {
+      "node": "Google Sheets: save one brief",
+      "type": "main",
+      "index": 0
+     }
+    ]
+   ]
+  },
+  "One row per creative": {
+   "main": [
+    [
+     {
+      "node": "Google Sheets: save creatives",
+      "type": "main",
+      "index": 0
+     }
+    ]
+   ]
+  },
+  "Google Sheets: save creatives": {
+   "main": [
+    [
+     {
+      "node": "Python: folder, creatives.csv, index.html",
+      "type": "main",
+      "index": 0
+     }
+    ]
+   ]
+  },
+  "Python: folder, creatives.csv, index.html": {
+   "main": [
+    [
+     {
+      "node": "Alert row",
+      "type": "main",
+      "index": 0
+     }
+    ]
+   ]
+  },
+  "Alert row": {
+   "main": [
+    [
+     {
+      "node": "Zapier: batch ready alert",
+      "type": "main",
+      "index": 0
+     }
+    ]
+   ]
+  },
+  "Zapier: batch ready alert": {
+   "main": [
+    [
+     {
+      "node": "Your approval",
+      "type": "main",
+      "index": 0
+     }
+    ]
+   ]
+  },
+  "Your approval": {
+   "main": [
+    [
+     {
+      "node": "Read creatives",
+      "type": "main",
+      "index": 0
+     }
+    ]
+   ]
+  },
+  "Read creatives": {
+   "main": [
+    [
+     {
+      "node": "Approved only",
+      "type": "main",
+      "index": 0
+     }
+    ]
+   ]
+  },
+  "Approved only": {
+   "main": [
+    [
+     {
+      "node": "Python: test results (MOCK) and ranking",
+      "type": "main",
+      "index": 0
+     }
+    ]
+   ]
+  },
+  "Python: test results (MOCK) and ranking": {
+   "main": [
+    [
+     {
+      "node": "Results per creative",
+      "type": "main",
+      "index": 0
+     },
+     {
+      "node": "Ranking per angle",
+      "type": "main",
+      "index": 0
+     }
+    ]
+   ]
+  },
+  "Results per creative": {
+   "main": [
+    [
+     {
+      "node": "Google Sheets: results to Creatives",
+      "type": "main",
+      "index": 0
+     }
+    ]
+   ]
+  },
+  "Ranking per angle": {
+   "main": [
+    [
+     {
+      "node": "Google Sheets: save ranking",
+      "type": "main",
+      "index": 0
+     }
+    ]
+   ]
+  },
+  "Google Sheets: save ranking": {
+   "main": [
+    [
+     {
+      "node": "Claude: next batch from the winners",
+      "type": "main",
+      "index": 0
+     }
+    ]
+   ]
+  },
+  "Claude: next batch from the winners": {
+   "main": [
+    [
+     {
+      "node": "One next brief each",
+      "type": "main",
+      "index": 0
+     }
+    ]
+   ]
+  },
+  "One next brief each": {
+   "main": [
+    [
+     {
+      "node": "Google Sheets: save next briefs",
+      "type": "main",
+      "index": 0
+     }
+    ]
+   ]
+  }
+ },
+ "settings": {
+  "executionOrder": "v1",
+  "timezone": "Europe/Berlin"
+ },
+ "active": false
+}

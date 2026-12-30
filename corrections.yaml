@@ -1,0 +1,144 @@
+# Facts looked up by hand (or by Claude in the project chat) after a run. They always beat what the engine found.
+# company  = start of the company name in lower case, without GmbH/AG.   city = optional, only use for this city.
+# canteen  = "yes" or "none_stated"
+# headcount = number, scope = site (people here) | company (whole company, based here) | average (staff / locations) | unknown (no usable local figure)
+# onsite_work = onsite | hybrid | remote
+- {company: adidas, canteen: "yes", checked: 2026-12-29, source: "https://company.adidas.com/de/media/bilder-und-videos"}
+- {company: infoteam, headcount: 298, scope: company, checked: 2026-12-29, source: "https://handelsregister.ai/de/organizations/bubenreuth/erbringung-von-beratungsleistungen-auf-dem-gebiet-der-informationstechnologie/infoteam-software-ag-87b1b4dcc9ba913db3a65ab430e1ee95"}
+- {company: conplement, headcount: 128, scope: company, checked: 2026-12-29, source: "https://www.validatis.de/unternehmen/conplement-ag-796668c7-1114-4e11-acaa-65497a6611ed/"}
+- {company: prisma informatik, headcount: 44, scope: company, checked: 2026-12-29, source: "https://handelsregister.ai/de/organizations/nuernberg/erbringung-von-beratungsleistungen-auf-dem-gebiet-der-informationstechnologie/prisma-informatik-gmbh-19d79c3e9bf699a2ed8f5919819737d3"}
+- {company: sepp med, headcount: 70, scope: company, checked: 2026-12-29, source: "https://die-deutsche-wirtschaft.de/unternehmen/sepp-med-gmbh-roettenbach"}   # other pages say 150; lower figure used
+- {company: solectrix, headcount: 120, scope: company, checked: 2026-12-29, source: "https://www.validatis.de/unternehmen/solectrix-gmbh-bc9490c0-2e1e-4e83-92e3-30ba785fd400/"}
+- {company: umweltbank, headcount: 360, scope: company, checked: 2026-12-29, source: "https://regionalupdate.de/2026/02/25/nuernberg-umweltbank-ergebnis-2025"}
+- {company: hl studios, headcount: 110, scope: company, checked: 2026-12-29, source: "https://xrhub-nue.de/xr-in-der-region/xr-unternehmen/hl-studios"}   # includes a Berlin office
+- {company: schiederwerk, headcount: 200, scope: site, checked: 2026-12-29, source: "https://schiederwerk.de/de/unser-unternehmen/stromversorgungs-produzent-aus-nuernberg"}
+- {company: peter brehm, headcount: 145, scope: company, checked: 2026-12-29, source: "https://www.validatis.de/unternehmen/peter-brehm-gmbh-426a9bb4-bbf2-43a6-bc47-f304a85a4c1d/"}
+- {company: humanoptics, headcount: 131, scope: company, checked: 2026-12-29, source: "https://de.wikipedia.org/wiki/HumanOptics"}   # includes Sankt Augustin
+- {company: corscience, headcount: 90, scope: company, canteen: none_stated, canteen_source: "https://www.kununu.com/de/corscience1/bewertung/30d693e0-52de-425f-bc0f-57e18ce4edd8", checked: 2026-12-29, source: "https://handelsregister.ai/de/organizations/erlangen/herstellung-von-pharmazeutischen-grundstoffen/corscience-gmbh-co-kg-c75f910cb170ad5c89dac72c7db72e20"}
+- {company: forvis mazars, headcount: 192, scope: average, checked: 2026-12-29, source: "https://www.forvismazars.com/de/de/ueber-uns/forvis-mazars-in-deutschland"}   # 2,500 / 13
+- {company: kpmg, headcount: 503, scope: average, checked: 2026-12-29, source: "https://kpmg.com/de/de/ueber-kpmg/kpmg-kompakt.html"}   # 14,100 / 28
+- {company: proleit, headcount: 435, scope: company, canteen: "yes", canteen_source: "https://www.proleit.de/karriere", checked: 2026-12-29, source: "https://www.validatis.de/unternehmen/proleit-gmbh-vormals-proleit-ag-c9e0d120-72f3-4710-be4e-140e82a4e1ea/"}
+- {company: suse, headcount: 415, scope: company, checked: 2026-12-29, source: "https://die-deutsche-wirtschaft.de/unternehmen/suse-software-solutions-germany-gmbh-nuernberg"}   # German company, 2022
+- {company: a eberle, headcount: 156, scope: company, checked: 2026-12-29, source: "https://www.validatis.de/unternehmen/a-eberle-gmbh-und-co-kg-de78d021-9891-4a33-80d9-162f3e7f18d5/"}
+- {company: iba dosimetry, headcount: 172, scope: company, checked: 2026-12-29, source: "https://handelsregister.ai/de/organizations/schwarzenbruck/herstellung-von-bestrahlungs-und-elektrotherapiegeraeten-und-elektromedizinischen-geraeten/iba-dosimetry-gmbh-5ab91c48db2b4065e536941d34888c30"}   # 2023
+# --- second batch. canteen "reported" = staff reviews say there is one; "meal_benefit" = meal subsidy. exclude = never a customer
+- {company: paessler, headcount: 200, scope: site, canteen: reported, checked: 2026-12-29, source: "https://www.kununu.com/de/paessler1"}
+- {company: immowelt, headcount: 320, scope: site, checked: 2026-12-29, source: "https://www.ihk-nuernberg.de/wim-wirtschaft-in-mittelfranken/ihk-magazin-wim-06-072024/details/aviv-germany-digitale-wohnbuchhaltung"}
+- {company: netlogix, headcount: 90, scope: company, checked: 2026-12-29, source: "https://nlx.cloud/ueber-uns/"}
+- {company: noris network, headcount: 500, scope: company, checked: 2026-12-29, source: "https://www.top100.de/noris-network-ag-2024/"}
+- {company: gvs, exclude: "staff work in customers' shops", checked: 2026-12-29, source: "https://www.gvsgroup.de/unternehmen/karriere-ausbildung/marktmitarbeiter-mwd-warenverraeumung-kasse-nuernberg/"}
+- {company: sintec, headcount: 160, scope: company, checked: 2026-12-29, source: "https://www.baramundi.com/partner/partner-finden/detail/sintec-informatik-gmbh", contact_name: Beate Schiler, contact_role: Geschäftsführerin (managing director), contact_kind: management, contact_source: "https://www.sintec.de/impressum"}
+- {company: brodos, headcount: 400, scope: site, canteen: none_stated, checked: 2026-12-29, source: "https://brodos.com/standorte/baiersdorf/", canteen_source: "https://www.kununu.com/de/brodos/kommentare", contact_name: Stefan Vitzithum, contact_role: Vorstandsvorsitzender (CEO), contact_kind: management, contact_source: "https://brodos.com/ueber-uns/management/"}   # one review contradicts
+- {company: mr datentechnik, headcount: 70, scope: average, canteen: none_stated, checked: 2026-12-29, source: "https://mr-daten.de/unternehmen/", canteen_source: "https://www.kununu.com/de/mr-datentechnik-vertriebs-und-service/kommentare", note: "490 staff in 7 towns; Nürnberg is the head office, so the real local number is probably higher"}   # 490 / 7
+- {company: heitec, headcount: 600, scope: site, canteen: some_sites, checked: 2026-12-29, source: "https://www.heitec.de/karriere/benefits"}
+- {company: grey engineering, exclude: staffing firm, checked: 2026-12-29, source: "https://firmendata.com/de/unternehmen/berlin-charlottenburg/HRB229571/grey-engineering-gmbh"}
+- {company: schmitt, headcount: 145, scope: company, checked: 2026-12-29, source: "https://www.schmitt-engineering.de/"}
+- {company: duagon, headcount: 286, scope: company, canteen: "yes", checked: 2026-12-29, source: "https://www.wer-zu-wem.de/firma/men-mikro-elektronik.html"}
+- {company: men mikro, headcount: 286, scope: company, canteen: "yes", checked: 2026-12-29, source: "https://www.wer-zu-wem.de/firma/men-mikro-elektronik.html"}
+- {company: eto sensoric, headcount: 147, scope: company, checked: 2026-12-29, source: "https://www.wer-zu-wem.de/firma/eto-sensoric.html"}
+- {company: gossen metrawatt, headcount: 450, scope: company, checked: 2026-12-29, source: "https://www.wer-zu-wem.de/firma/gossen-metrawatt.html"}   # that page says 575, another database 450
+- {company: fürst und partner, website: "https://www.fuerst-beratung.de", headcount: 70, scope: site, checked: 2026-12-29, source: "https://www.fuerst-beratung.de/content/inhalte/%C3%BCber_uns/standorte/standort_n%C3%BCrnberg/"}
+- {company: psyma, headcount: 130, scope: company, checked: 2026-12-29, source: "https://marktforschungsanbieter.de/forschungsinstitute/psyma-group-ag/"}   # that page says 240, another 130; lower used
+- {company: rogator, headcount: 30, scope: company, checked: 2026-12-29, source: "https://www.rogator.de/unternehmen/"}
+- {company: olympia verlag, headcount: 150, scope: site, canteen: reported, checked: 2026-12-29, source: "https://www.kununu.com/de/olympia-verlag"}
+- {company: müller medien, headcount: 300, scope: company, canteen: reported, checked: 2026-12-29, source: "https://www.kununu.com/de/mueller-x-net"}
+- {company: nürnberger leasing, headcount: 19, scope: company, checked: 2026-12-29, source: "https://handelsregister.ai/de/organizations/schwaig-bei-nuernberg/taetigkeiten-der-grosshandelsvermittlung-von-kraftwagen/nurnberger-leasing-gmbh-d6d1663b264b4b35560f26b018a491c3"}
+- {company: psd bank, headcount: 297, scope: company, checked: 2026-12-29, source: "https://www.psd-nuernberg.de/ihre-psd-bank/ueber-uns/zahlen-fakten.html"}   # seven cities, head office Nürnberg
+- {company: helmreich, headcount: 130, scope: company, checked: 2026-12-29, source: "https://www.helmreich-gruppe.de/facts/"}
+- {company: head watersports, headcount: 36, scope: company, checked: 2026-12-29, source: "https://fusionbase.com/en/data/organization/41abc94da27c14dcfdb356b4031b9213/head-watersports-gmbh"}
+- {company: heumann, headcount: 150, scope: site, canteen: "yes", checked: 2026-12-29, source: "https://heumannpharmagmbhcogenericakg.career.softgarden.de/"}   # subsidised canteen in the Südwestpark
+- {company: excella, headcount: 650, scope: site, canteen: "yes", checked: 2026-12-29, source: "https://www.excella.de/karriere/benefits/"}
+- {company: ziehm, headcount: 550, scope: site, canteen: "yes", checked: 2026-12-29, source: "https://www.ziehm.com/de/karriere"}
+- {company: wavelight, headcount: 150, scope: site, checked: 2026-12-29, source: "https://www.keytobavaria.com/company-details/wavelight-gmbh-8027"}
+- {company: sykatec, headcount: 310, scope: site, canteen: reported, checked: 2026-12-29, source: "https://www.sykatec.de/wp-content/uploads/2024/07/Sykatec-Company-Presentation-2024.pdf", canteen_source: "https://www.kununu.com/de/sykatec-systemekomponenten-anwendungstechnologie"}
+- {company: loberon, headcount: 150, scope: site, canteen: meal_benefit, checked: 2026-12-29, source: "https://de.wikipedia.org/wiki/Loberon", canteen_source: "https://www.akademie-handel.de/abi-go/firmen/loberon-gmbh.php"}
+- {company: cancom, headcount: 110, scope: average, checked: 2026-12-29, source: "https://www.lobbyregister.bundestag.de/media/b1/65/779125/CANCOM_Geschaeftsbericht_2025_de.pdf"}   # 3,405 / 31 towns
+- {company: bertrandt, headcount: 60, scope: site, checked: 2026-12-29, source: "https://www.presseportal.de/pm/14016/4403472"}   # 2019
+- {company: abl, headcount: 115, scope: site, checked: 2026-12-29, source: "https://leadiq.com/c/abl-gmbh/5e218b9d62be9f43ca37943b"}   # older pages say 550; shrank since
+# --- third batch: canteen checks at the biggest companies
+- {company: baumüller, canteen: reported, checked: 2026-12-29, source: "https://www.kununu.com/de/baumueller3"}
+- {company: leistritz, canteen: reported, checked: 2026-12-29, source: "https://www.kununu.com/de/leistritz-group"}
+- {company: emuge, canteen: reported, checked: 2026-12-29, source: "https://www.kununu.com/de/emuge-franken"}
+- {company: lebkuchen schmidt, canteen: reported, checked: 2026-12-29, source: "https://www.kununu.com/de/lebkuchen-schmidt2"}
+- {company: speck pumpen, website: "https://www.speck.de", headcount: 500, scope: site, canteen: "yes", canteen_source: "https://bewerbung.circutec.de/page_8z3zmz/", checked: 2026-12-29, source: "https://www.donaukurier.de/advertorial/24-stunden-24-unternehmen/zeit-fuer-technik"}   # now called Circutec; speck-pumps.com is a different company
+- {company: wolf butterback, website: "https://www.butterback.de", checked: 2026-12-29, source: "https://www.butterback.de/jobs-karriere/benefits"}
+- {company: nokia, headcount: 400, scope: site, checked: 2026-12-29, source: "https://www.nn.de/wirtschaft/handys-waren-einmal-das-machen-die-400-beschaftigten-von-nokia-in-nurnberg-1.14761595"}
+- {company: bechtle, address: "Fürther Straße 248b, 90429 Nürnberg", contact_name: Uwe Dittrich, contact_role: Geschäftsführer (managing director) Bechtle IT-Systemhaus Nürnberg, contact_kind: management, checked: 2026-12-29, source: "https://www.bechtle.com"}   # from the Nürnberg location page
+- {company: ratioplast, headcount: 87, scope: site, canteen: reported, checked: 2026-12-29, source: "https://handelsregister.ai/de/organizations/schwabach/herstellung-von-baubedarfsartikeln-aus-kunststoffen/ratioplast-gmbh-f13b8b1eb4ec39d270e4af8fdf2a1a30", canteen_source: "https://www.kununu.com/de/ratioplast3"}   # 3 of 4 reviews tick canteen; own page only lists weekly subsidised meals
+# --- canteen checks on review pages. Rule: 30% or more of reviewers tick canteen = reported (no fit); 20-29% = stays in, verify
+- {company: infoteam, canteen: "yes", checked: 2026-12-29, canteen_source: "https://www.kununu.com/de/infoteam-software"}
+- {company: solectrix, canteen: "yes", checked: 2026-12-29, canteen_source: "https://www.kununu.com/de/solectrix2"}
+- {company: hl studios, canteen: "yes", checked: 2026-12-29, canteen_source: "https://www.kununu.com/de/hl-studios"}
+- {company: schiederwerk, canteen: "reported", checked: 2026-12-29, canteen_source: "https://www.kununu.com/de/schiederwerk"}
+- {company: sepp med, canteen: "reported", checked: 2026-12-29, canteen_source: "https://www.kununu.com/de/seppmed", note: "33% tick canteen, but one review complains there is none"}
+- {company: suse, canteen: "reported", checked: 2026-12-29, canteen_source: "https://www.kib-gruppe.de/geschaeftskunden/referenzen/gewerbe-referenzen/referenz/details/frankencampus-146-innovatives-buerogebaeude-in-nuernberg/", note: "restaurant in the office building"}
+- {company: eto sensoric, canteen: "some_sites", checked: 2026-12-29, canteen_source: "https://www.kununu.com/de/eto-sensoric"}
+- {company: kpmg, canteen: "some_sites", checked: 2026-12-29, canteen_source: "https://www.kununu.com/de/kpmgwirtschaftspruefungsgesellschaft"}
+- {company: datagroup, canteen: "none_stated", checked: 2026-12-29, canteen_source: "https://www.kununu.com/de/datagroup", note: "one job board tags the Nürnberg office with a canteen"}
+- {company: develop, checked: 2026-12-29, canteen_source: "https://www.kununu.com/de/develop-group2", note: "24% of about 28 reviews tick canteen; own page says free lunch once a week"}
+- {company: loberon, checked: 2026-12-29, canteen_source: "https://www.kununu.com/de/loberon9", note: "23% of 31 reviews tick canteen; may mean the free breakfast and snacks"}
+- {company: gossen metrawatt, checked: 2026-12-29, canteen_source: "https://www.kununu.com/de/gossen-metrawatt", note: "29% of 31 reviews tick canteen; may mean restaurants in the Südwestpark"}
+- {company: bechtle, checked: 2026-12-29, canteen_source: "https://www.kununu.com/de/bechtle", note: "some Nürnberg job ads tag a canteen; Bechtle itself names a staff restaurant only in Neckarsulm"}
+- {company: computacenter, checked: 2026-12-29, canteen_source: "https://www.kununu.com/de/computacenter", note: "8% on one review page, 35% on an older one, all towns together"}
+- {company: wavelight, checked: 2026-12-29, canteen_source: "https://www.kununu.com/de/wavelight5", note: "reviews mention a bistro and wish for a canteen"}
+- {company: wolf butterback, canteen: "yes", checked: 2026-12-29, canteen_source: "https://www.stepstone.de/stellenangebote--Industriemechaniker-Betriebsschlosser-m-w-d-Fuerth-Wolf-ButterBack-KG--14015398-inline.html"}
+- {company: nokia, canteen: "yes", checked: 2026-12-29, canteen_source: "https://www.nue-news.de/nokia-will-schnellere-und-sicherere-daten/"}
+- {company: abl, canteen: "reported", checked: 2026-12-29, canteen_source: "https://www.kununu.com/de/abl"}
+- {company: a eberle, canteen: "none_stated", checked: 2026-12-29, canteen_source: "https://www.kununu.com/de/a-eberle2/kommentare"}
+- {company: ben buchele, canteen: "none_stated", checked: 2026-12-29, canteen_source: "https://www.kununu.com/de/ben-buchele-elektromotorenwerke", note: "review from 2020"}
+- {company: pkf sozietät, canteen: "meal_benefit", checked: 2026-12-29, canteen_source: "https://www.kununu.com/de/pkf-sozietaet-dr-fischer3"}
+- {company: peter brehm, canteen: "meal_benefit", checked: 2026-12-29, canteen_source: "https://www.kununu.com/de/peter-brehm2"}
+- {company: nürnberger treuhand, canteen: "meal_benefit", checked: 2026-12-29, canteen_source: "https://www.kununu.com/de/nuernberger-treuhand"}
+- {company: peiler, checked: 2026-12-29, canteen_source: "https://www.kununu.com/de/peiler-klein", note: "one reviewer ticks canteen, others do not"}
+- {company: max bringmann, checked: 2026-12-29, canteen_source: "https://www.kununu.com/de/max-bringmann1", note: "about 4 of 24 reviewers tick canteen; the 200 staff may be spread over two sites"}
+- {company: munkert, checked: 2026-12-29, canteen_source: "https://www.kununu.com/de/munkert-partner-steuerberater-wirtschaftspruefer-rechtsanwaelte1", note: "own site mentions an office bistro, probably a break room"}
+- {company: iba dosimetry, checked: 2026-12-29, canteen_source: "https://www.kununu.com/de/iba-ev1", note: "a 2018 review says no canteen, about 6 of 78 reviewers tick one"}
+- {company: psd bank, checked: 2026-12-29, canteen_source: "https://www.kununu.com/de/psd-bank-nuernberg-eg1", note: "297 staff are spread over seven cities; 5% of reviewers tick canteen"}
+- {company: capgemini, checked: 2026-12-29, canteen_source: "https://www.kununu.com/de/capgemini", note: "20% of reviewers tick canteen, all German towns together"}
+- {company: schmitt, checked: 2026-12-29, canteen_source: "https://www.kununu.com/de/schmitt3", note: "engineering service provider: some staff may work at client sites"}
+# --- outside the target industries
+- {company: dr steger, exclude: "outside target industries: medical practice", checked: 2026-12-29}
+- {company: dres schwenk, exclude: "outside target industries: dental practice", checked: 2026-12-29}
+- {company: autohaus tauwald, exclude: "outside target industries: car dealer", checked: 2026-12-29}
+- {company: omega sorg, exclude: "outside target industries: food wholesaler", checked: 2026-12-29}
+# --- employers added by hand (add = full name, needs a city)
+- {company: mid, add: MID GmbH, city: Nürnberg, website: "https://mid.de", headcount: 170, scope: company, checked: 2026-12-29, source: "https://mid.de/karriere/work-at-mid", canteen_source: "https://www.kununu.com/de/mid"}   # also small offices elsewhere
+- {company: exasol, add: Exasol AG, city: Nürnberg, website: "https://www.exasol.com", headcount: 120, scope: company, checked: 2026-12-29, source: "https://ir.exasol.com/media/document/97fd249c-34a8-4a09-9f2d-0b1d15ff4eae/assets/agm2026_40_annual_financial_statements_2025_of_exasol_ag.pdf", canteen_source: "https://www.kununu.com/de/exasol"}
+- {company: adorsys, add: adorsys GmbH & Co. KG, city: Nürnberg, website: "https://adorsys.com", headcount: 126, scope: company, checked: 2026-12-29, source: "https://handelsregister.ai/de/o/adorsys-gmbh-co-kg-5fc8d66f6d5b57fcbcb9431d87412082", canteen_source: "https://www.kununu.com/de/adorsys"}
+- {company: iso software, add: ISO Software Systeme GmbH, city: Nürnberg, website: "https://www.iso-gruppe.com", headcount: 285, scope: company, checked: 2026-12-29, source: "https://handelsregister.ai/de/organizations/nuernberg/erbringung-von-beratungsleistungen-auf-dem-gebiet-der-informationstechnologie/iso-software-systeme-gmbh-709d97e4786e9bf7c4a2699bc3f83a06", canteen_source: "https://www.kununu.com/de/iso-gruppe", note: "285 staff include offices in other cities"}
+- {company: onlineprinters, headcount: 150, scope: site, checked: 2026-12-29, source: "https://www.fuerthwiki.de/wiki/index.php/Onlineprinters", canteen_source: "https://www.kununu.com/de/onlineprinters-diedruckereide1", note: "Fürth figure is from 2021"}
+# --- addresses and contacts completed by hand
+- {company: peter brehm, address: "Am Mühlberg 30, 91085 Weisendorf", headcount: 160, scope: site, checked: 2026-12-29, source: "https://www.peter-brehm.de/unternehmen"}
+- {company: forvis mazars, address: "Längenstraße 14, 90491 Nürnberg", checked: 2026-12-29}
+- {company: computacenter, address: "Lina-Ammon-Straße 9, 90471 Nürnberg", checked: 2026-12-29}
+- {company: bridgingit, address: "Frankenstraße 146, 90461 Nürnberg", canteen: reported, checked: 2026-12-29, canteen_source: "https://www.kib-gruppe.de/geschaeftskunden/referenzen/gewerbe-referenzen/referenz/details/frankencampus-146-innovatives-buerogebaeude-in-nuernberg/", note: "restaurant in the office building"}
+- {company: schauenburg, contact_name: Hans-Peter Niederwald, contact_role: Geschäftsführer (CEO), contact_kind: management, headcount: 139, scope: company, checked: 2026-12-29, source: "https://www.schauenburg-industrietechnik.com/impressum"}   # 139 staff (2022) from app.implisense.com
+- {company: mid, city: Nürnberg, contact_name: Dr. Martin Müller, contact_role: Vorsitzender der Geschäftsführung (CEO), contact_kind: management, checked: 2026-12-29, note: "170 staff include small offices elsewhere; one directory lists only 60"}
+- {company: exasol, address: "Neumeyerstraße 22-26, 90411 Nürnberg", checked: 2026-12-29}
+- {company: capgemini, address: "Bahnhofstraße 30, 90402 Nürnberg", checked: 2026-12-29}
+# --- spare companies, added by hand
+- {company: emch berger, add: Emch+Berger GmbH Ingenieure und Planer Nürnberg, city: Nürnberg, website: "https://www.emchundberger.de", address: "Am Plärrer 33, 90443 Nürnberg", headcount: 183, scope: company, contact_name: Klaus Prüßner, contact_role: Geschäftsführer (managing director), contact_kind: management, checked: 2026-12-29, source: "https://www.emchundberger.de/emch-berger-nuernberg", canteen_source: "https://www.kununu.com/de/emchberger-ingenieure-und-planer-nuernberg", note: "183 staff probably include branches in other cities"}
+- {company: helmsauer, add: Helmsauer & Kollegen Assekuranzmakler AG, city: Nürnberg, website: "https://www.se-gruppe.de", address: "Dürrenhofstraße 4, 90402 Nürnberg", headcount: 120, scope: site, contact_name: Marco Gerhardt, contact_role: Vorstand (board member), contact_kind: management, checked: 2026-12-29, source: "https://helmsauer-gruppe.de/ueber-helmsauer/karriere/standort-nuernberg", canteen_source: "https://www.kununu.com/de/helmsauer-kollegen-assekuranzmakler", note: "120 is from before the June 2026 split and covers several firms at this address"}
+- {company: softgate, add: softgate GmbH, city: Nürnberg, website: "https://www.soft-gate.de", address: "Allee am Röthelheimpark 43, 91052 Erlangen", headcount: 100, scope: company, contact_name: Frank Ponndorf, contact_role: Geschäftsführer (managing director), contact_kind: management, checked: 2026-12-29, source: "https://www.soft-gate.de/karriere", canteen_source: "https://www.kununu.com/de/softgate", note: "directories show 85-90 staff"}
+- {company: ecovis, add: ECOVIS BLB Steuerberatungsgesellschaft mbH, city: Nürnberg, website: "https://www.ecovis.com/nuernberg", address: "Marienstraße 8, 90402 Nürnberg", headcount: 55, scope: site, contact_name: Dr. Bernd Dobmann, contact_role: Head of HR ECOVIS Süd, contact_kind: buyer, checked: 2026-12-29, source: "https://www.smartexperts.de/profil/ecovis-nuernberg/8bbd6dd3-942a-49ed-994b-fc40c5596746", canteen_source: "https://www.kununu.com/de/ecovis10", note: "55 seems to cover all four ECOVIS firms here"}
+- {company: ancud, add: Ancud IT-Beratung GmbH, city: Nürnberg, website: "https://ancud.de", address: "Glockenhofstr. 47, 90478 Nürnberg", headcount: 60, scope: site, contact_name: Konstantin Böhm, contact_role: Geschäftsführer (managing director), contact_kind: management, checked: 2026-12-29, source: "https://ancud.de/karriere", canteen_source: "https://www.kununu.com/de/ancud-it2", note: "the register lists Glockenhofstr. 51 since October 2026"}
+- {company: sembach, add: Sembach GmbH & Co. KG, city: Nürnberg, website: "https://www.sembach.de", address: "Oskar-Sembach-Straße 15, 91207 Lauf an der Pegnitz", headcount: 200, scope: site, contact_name: Anna Sembach, contact_role: Geschäftsführung (managing director), contact_kind: management, checked: 2026-12-29, source: "https://www.nuernberger-land.de/ausbildungsbetriebe/detail/sembach-gmbh-co-kg", canteen_source: "https://www.kununu.com/de/sembach2"}
+- {company: guggenberger aschenauer, add: Guggenberger-Aschenauer Metallveredelungswerk GmbH, city: Nürnberg, website: "https://www.guggasch.de", address: "Hans-Vogel-Straße 123, 90765 Fürth", headcount: 110, scope: company, contact_name: Michael Hunger, contact_role: Geschäftsführer (managing director), contact_kind: management, checked: 2026-12-29, source: "https://www.zvo.org/aktuelles/detailansicht/zvo-neumitglied-guggenberger-aschenauer-metallveredelungswerk", canteen_source: "https://www.kununu.com/de/guggenberger-aschenauer-metallveredelungswerk", note: "canteen evidence is thin (2 reviews); another directory says 80 staff"}
+- {company: arsmedium, add: arsmedium Aktiengesellschaft, city: Nürnberg, website: "https://www.arsmedium.com", address: "Bucher Straße 103, 90419 Nürnberg", headcount: 86, scope: company, contact_name: Albert Hans Haeckl, contact_role: Vorstand (executive board), contact_kind: management, checked: 2026-12-29, source: "https://die-deutsche-wirtschaft.de/unternehmen/arsmedium-aktiengesellschaft-nuernberg/", canteen_source: "https://www.kununu.com/de/arsmedium2", note: "86 includes a Munich office, split unknown"}
+
+# --- Leipzig test run
+- {company: be terna, city: Leipzig, headcount: 235, scope: company, checked: 2026-12-29, source: "https://firmendata.com/de/unternehmen/leipzig/HRB15694/be-terna-gmbh", note: "includes branches in Chemnitz and Erfurt"}
+- {company: famicord, city: Leipzig, headcount: 106, scope: company, checked: 2026-12-29, source: "https://ir.famicord.com/wp-content/uploads/2026/04/FamiCord_AG_Einzelabschluss_2025_HGB_30.04.2026-new.pdf"}   # the group has 742 worldwide
+- {company: deutsche telekom mms, city: Leipzig, headcount: 104, scope: site, checked: 2026-12-29, source: "https://www.telekom-mms.com/ueber-uns/aktuelles/news/artikel/detail/projektbueros-leipzig-und-rostock-werden-zu-offiziellen-mms-standorten", note: "Leipzig figure is from 2022"}
+
+# --- top 10 check, Nürnberg (later entries win over the earlier ones)
+- {company: umweltbank, contact_name: Julia Wälzlein, contact_role: Personalleiterin und Prokuristin (head of HR), contact_kind: buyer, contact_source: "https://www.xing.com/profile/Julia_Waelzlein", checked: 2026-12-29}   # since October 2026; the earlier contact now leads private banking
+- {company: bechtle, city: Nürnberg, canteen: none_stated, canteen_source: "https://www.bechtle.com/karriere/benefits", contact_source: "https://www.bechtle.com/ueber-bechtle/unternehmen/standorte/bechtle-it-systemhaus-nuernberg", checked: 2026-12-29, note: "Bechtle names a staff restaurant only in Neckarsulm, other sites use delivery services or restaurants nearby; a few Nürnberg job ads still tag a canteen"}
+- {company: corscience, headcount: 90, scope: site, checked: 2026-12-29, note: "90 staff in the register, LinkedIn shows 60 to 70"}
+- {company: schmitt, scope: unknown, checked: 2026-12-29, source: "https://www.schmitt-engineering.de/karriere/jobs.php", note: "145 staff in total, but many work at client sites across Germany; number in the Erlangen office unknown"}
+- {company: helmreich, headcount: 26, scope: average, checked: 2026-12-29, source: "https://www.helmreich-gruppe.de/", note: "130 staff in 5 offices in 4 towns; size of the Nürnberg office unknown"}   # 130 / 5
+- {company: sintec, onsite_work: remote, checked: 2026-12-29, note: "managing director on kununu: up to 100% home office for most staff; some work at client sites"}
+- {company: peter brehm, contact_name: Achim Spallek, contact_role: Leiter Personalwesen (head of HR), contact_kind: buyer, contact_source: "https://www.kununu.com/de/peter-brehm2/kommentare", canteen_source: "https://www.kununu.com/de/peter-brehm2/kommentare", checked: 2026-12-29}   # meal benefit = monthly givve prepaid card
+- {company: heinloth, headcount: 210, scope: site, checked: 2026-12-29, source: "https://transportjournal.com/de/2022/10/25/heinloth-seit-30-jahren-am-standort-roth-bei-nuernberg/", note: "210 in Roth is from 2022 and may include drivers"}
+- {company: loberon, canteen_source: "https://www.loberon.de/Jobs/", checked: 2026-12-29, note: "free breakfast and subsidised lunch; reviews mention a cook two days a week, so there is already a food offer"}
+- {company: noris network, checked: 2026-12-29, note: "the new building Nürnberg Süd BA3 is a data centre for customers' servers, not new offices"}
