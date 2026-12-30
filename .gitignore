@@ -18,3 +18,6 @@ output/calls/
 output/creatives/nvidia_test/
 
 .DS_Store
+
+# My own recording script (not public)
+plan/demo_script.md
