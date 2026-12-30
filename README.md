@@ -5,9 +5,9 @@ Every build is its own n8n workflow. Python does the heavy work on a local servi
 
 | | Link |
 |---|---|
-| Demo video (max. 15 min) | _add link_ |
+| Demo video | https://www.loom.com/share/d2abb668eb83417c86b30b383a23ae24 |
 | Numbers page and 30-day plan | [`plan/numbers_30_day_plan.pdf`](plan/numbers_30_day_plan.pdf) (source: [HTML](plan/numbers_30_day_plan.html)) |
-| CRM (Google Sheet, read only) | https://docs.google.com/spreadsheets/d/1RHSIYCmK0Vsz-V86mjilx9Box4-56Vho5o7YCXP9iyQ |
+| CRM (Google Sheet, read only) | https://docs.google.com/spreadsheets/d/1RHSIYCmK0Vsz-V86mjilx9Box4-56Vho5o7YCXP9iyQ/edit?usp=sharing |
 | Build 4 lead magnet (live) | https://kantine-oder-lieferung.bb-fallstudie.workers.dev |
 | n8n workflows (import into any n8n) | [`n8n/`](n8n/) |
 
