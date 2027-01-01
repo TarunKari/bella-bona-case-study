@@ -10,6 +10,7 @@ Every build is its own n8n workflow. Python does the heavy work on a local servi
 | CRM (Google Sheet, read only) | https://docs.google.com/spreadsheets/d/1RHSIYCmK0Vsz-V86mjilx9Box4-56Vho5o7YCXP9iyQ/edit?usp=sharing |
 | Build 4 lead magnet (live) | https://kantine-oder-lieferung.bb-fallstudie.workers.dev |
 | n8n workflows (import into any n8n) | [`n8n/`](n8n/) |
+| How it was built (AI session transcript, Claude Code) | [`docs/session_transcript.md`](docs/session_transcript.md) |
 
 **Nothing was sent to any company.** Emails go only to a test inbox, Lemlist sequences use fake addresses, the voice agent runs as a browser call
 with me as the prospect, and no ad was published. Mocked parts are labelled `MOCK` in the data and listed under [What is mocked](#what-is-mocked).
